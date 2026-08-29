@@ -1,0 +1,115 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440003",
+  "slug": "vinagre-jerez-gran-reserva",
+  "category": "vinegar",
+  "type": "gran_reserva",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Vinagre de Jerez Gran Reserva",
+      "shortDescription": "La máxima expresión del Vinagre de Jerez: más de 10 años de crianza en solera, acidez mínima de 80 g/L. Producto de lujo para alta cocina, usado en gotas como condimento de acabado.",
+      "fullDescription": "[EDITORIAL] El Vinagre de Jerez Gran Reserva representa la cúspide de la pirámide de calidad de la DOP. Con una crianza obligatoria superior a 10 años —y frecuentemente alcanzando los 20, 30 o incluso 50 años en las soleras más antiguas—, este vinagre trasciende su función como mero acidificante para convertirse en un condimento de lujo comparable a los mejores acetos balsámicos tradicionales. La acidez mínima exigida de 80 g/L (superior a las otras categorías) se percibe paradójicamente más suave y redonda gracias a la extrema concentración y complejidad desarrollada durante décadas de crianza. Las botas centenarias, impregnadas de generaciones de vinos de Jerez, aportan una profundidad aromática imposible de replicar. Es un producto para usar con cuentagotas, literalmente: unas pocas gotas transforman un plato.",
+      "tastingNotes": {
+        "appearance": "Color caoba muy oscuro, casi negro en el centro de la copa, con reflejos yodados y ambarinos en el borde. Extraordinariamente brillante y limpio. Lágrima muy densa, casi siruposa, que desciende con extrema lentitud, evidenciando la concentración alcanzada tras décadas de evaporación controlada.",
+        "nose": "Nariz de extraordinaria complejidad y profundidad. Capas superpuestas de aromas: frutos secos muy tostados (nuez añeja, almendra garrapiñada), especias orientales (canela, clavo, nuez moscada), notas balsámicas (regaliz, incienso), recuerdos de café tostado, cacao, dátiles y pasas. Fondo de madera noble muy evolucionada y un toque avinagrado elegantísimo, casi imperceptible, completamente integrado.",
+        "palate": "A pesar de su acidez de 80+ g/L, la sensación en boca es de una untuosidad casi oleosa. La acidez está tan integrada que se percibe como frescor más que como agresión. Sabores de frutos secos caramelizados, especias dulces, madera noble y un larguísimo retrogusto que evoluciona durante minutos. Final extraordinariamente persistente con recuerdos de Pedro Ximénez añejo, café y regaliz."
+      },
+      "pairings": {
+        "dishes": [
+          "Foie gras fresco a la plancha (gotas de acabado)",
+          "Helado de vainilla de Madagascar",
+          "Fresas con nata",
+          "Queso Parmigiano Reggiano 36 meses",
+          "Tartar de gamba roja de Huelva",
+          "Carpaccio de vieira con trufa",
+          "Risotto de setas con lascas de foie",
+          "Chocolate negro 70% (maridaje de contraste)"
+        ],
+        "cuisineTechniques": [
+          "Acabado en gotas sobre platos terminados",
+          "Maridaje con postres (helados, frutas, chocolate)",
+          "Contrapunto ácido en platos muy grasos",
+          "Realce de quesos curados de larga maduración",
+          "Toque final en cremas y veloutés",
+          "Decoración y sabor en platos de autor",
+          "Cata como digestivo (unas gotas)",
+          "Reducción mínima para salsas de extrema concentración"
+        ],
+        "ingredients": [
+          "Foie gras fresco",
+          "Helados artesanales de vainilla",
+          "Fresas y frutos rojos maduros",
+          "Quesos de larga maduración (Parmigiano, Manchego añejo)",
+          "Mariscos crudos de máxima calidad",
+          "Chocolate negro de origen",
+          "Trufa negra y blanca",
+          "Caviar"
+        ]
+      },
+      "serviceNotes": "[EDITORIAL] Producto de lujo que requiere tratamiento especial. Servir a temperatura ambiente, nunca frío. Usar cuentagotas o pipeta para dosificar con precisión. En cata profesional, depositar 2-3 gotas en cuchara de degustación. NUNCA calentar ni usar en cocciones prolongadas: el calor destruye su complejidad. Reservar exclusivamente para acabados en crudo o maridajes con postres.",
+      "culinaryUses": "[EDITORIAL] Este no es un vinagre para cocinar, sino un condimento de acabado de máximo lujo. Su uso correcto es en gotas: 3-5 gotas sobre un plato terminado, un postre o un queso. Aplicaciones estrella: gotas sobre foie gras recién marcado, sobre helado de vainilla, sobre fresas maduras, sobre lascas de Parmigiano. También excepcional como digestivo: unas gotas en cuchara tras una comida copiosa. Precio elevado justificado por décadas de crianza; usar con la misma reverencia que un aceto balsámico tradizionale de Módena."
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": null,
+    "acidity": {
+      "min": 80
+    },
+    "residualSugar": null,
+    "agingType": "solera",
+    "minimumAging": "Más de 10 años",
+    "grapeVarieties": ["Palomino Fino", "Pedro Ximénez", "Moscatel"],
+    "baseWine": "Vinos del Marco de Jerez"
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 18,
+      "max": 22,
+      "ideal": 20
+    },
+    "glassType": "Cuchara de degustación o cuentagotas; nunca verter directamente del envase",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Prácticamente indefinida si se conserva bien cerrado, en lugar fresco y oscuro"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.vinagredejerez.org",
+      "Consejo Regulador DOP Vinagre de Jerez"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440001",
+      "550e8400-e29b-41d4-a716-446655440002"
+    ],
+    "parentType": null
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "vinegar": {
+    "grade": "gran_reserva",
+    "infusion": null,
+    "acidityLevel": 80
+  }
+}

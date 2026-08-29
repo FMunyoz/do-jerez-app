@@ -1,0 +1,123 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440007",
+  "slug": "moscatel",
+  "category": "sherry",
+  "type": "moscatel",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Moscatel",
+      "shortDescription": "Vino dulce natural elaborado con uvas Moscatel de Alejandría pasificadas. Aromático, floral y afrutado, con menor densidad que el Pedro Ximénez.",
+      "fullDescription": "El Moscatel de Jerez es un vino dulce natural elaborado con la variedad Moscatel de Alejandría (también llamada Moscatel Gordo o Moscatel de Chipiona), cultivada principalmente en las zonas costeras del Marco, especialmente en Chipiona. Al igual que el Pedro Ximénez, las uvas se someten a pasificación al sol ('soleo') para concentrar sus azúcares, aunque el proceso suele ser más breve debido a las características de la variedad. El Moscatel conserva el carácter aromático distintivo de la uva: intensamente floral y afrutado, con notas de azahar, rosa, uva fresca y cítricos que lo diferencian claramente del PX. Tras la fermentación parcial y el encabezado, envejece en el sistema de criaderas y soleras, desarrollando complejidad mientras mantiene su frescura aromática característica. Es un vino dulce más ligero y fresco que el Pedro Ximénez, ideal para quienes buscan dulzor con mayor vivacidad.",
+      "tastingNotes": {
+        "appearance": "Color ámbar dorado a caoba, más claro que el Pedro Ximénez. Brillante y luminoso, con reflejos cobrizos. Lágrima densa y glicérica, aunque menos viscosa que el PX.",
+        "nose": "Nariz intensamente aromática y floral, distintiva de la variedad Moscatel. Notas de azahar, rosa, jazmín y flores blancas. Fondo de uva pasa, miel de azahar, naranja confitada, melocotón seco y especias suaves. Más fresco y menos tostado que el Pedro Ximénez.",
+        "palate": "Entrada dulce y untuosa, pero con mayor frescura y vivacidad que el PX. Cuerpo medio-alto. Sabor de uva pasa, miel, cítricos confitados y flores. Acidez más presente que en el PX, aportando equilibrio y longitud. Final largo y aromático, con persistente recuerdo floral y afrutado."
+      },
+      "pairings": {
+        "dishes": [
+          "Tarta de frutas frescas",
+          "Bizcocho de naranja",
+          "Pastel de almendras",
+          "Frutas frescas de temporada (melocotón, albaricoque, uva)",
+          "Sorbete de limón o naranja",
+          "Queso fresco con miel",
+          "Foie gras con compota de naranja",
+          "Crepes suzette",
+          "Panacota con coulis de frutas",
+          "Turrón de Jijona",
+          "Pestiños y roscos de vino"
+        ],
+        "cuisineTechniques": [
+          "Postres con cítricos y frutas",
+          "Marinados dulces con notas florales",
+          "Salsas para postres de frutas",
+          "Acompañamiento de helados de frutas",
+          "[EDITORIAL] Coctelería con base de Moscatel",
+          "Reducciones para postres ligeros"
+        ],
+        "ingredients": [
+          "Frutas frescas y confitadas",
+          "Cítricos (naranja, limón, pomelo)",
+          "Miel de azahar",
+          "Almendras y mazapán",
+          "Quesos frescos y cremosos",
+          "Foie gras",
+          "Flores comestibles",
+          "Especias suaves (vainilla, canela)"
+        ]
+      },
+      "serviceNotes": "Servir fresco: 10-12°C para resaltar su frescura aromática. Copa pequeña tipo copita de licor o copa de vino dulce. Muy estable tras la apertura: puede conservarse meses o años. Servir en cantidades moderadas (40-60 ml). Excelente como aperitivo dulce o con postres de frutas. Alternativa más ligera y fresca al Pedro Ximénez para quienes prefieren dulzores menos intensos."
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 15,
+      "max": 22,
+      "typical": 17
+    },
+    "residualSugar": {
+      "category": "very_sweet",
+      "gPerLiter": {
+        "min": 160,
+        "max": 400
+      }
+    },
+    "agingType": "oxidative",
+    "minimumAging": "2 años en sistema de criaderas y soleras",
+    "grapeVarieties": ["Moscatel de Alejandría"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 10,
+      "max": 12,
+      "ideal": 11
+    },
+    "glassType": "Copa pequeña tipo copita de licor o copa de vino dulce",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Meses a años; muy estable debido a su concentración de azúcar"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/moscatel",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440006",
+      "550e8400-e29b-41d4-a716-446655440008"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "dulce_natural",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": false,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

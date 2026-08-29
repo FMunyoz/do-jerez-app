@@ -1,0 +1,144 @@
+{
+  "$schema": "../../schemas/producer-card.schema.json",
+  "_meta": {
+    "version": "1.0.0",
+    "createdAt": "2026-08-28",
+    "createdBy": "agente-conocimiento-do-jerez",
+    "basedOn": "producers-mapping.json v0.2.0"
+  },
+
+  "id": "prod-007-xeranthia",
+  "slug": "xeranthia",
+  "name": "Xeranthia Artisan Wines",
+  "shortName": "Xeranthia",
+  "foundedYear": 2017,
+
+  "location": {
+    "city": "jerez",
+    "address": "C/ Camino Cruz del Canto, Nº3 Pta 7, 11408 Jerez de la Frontera, Cádiz",
+    "coordinates": null
+  },
+
+  "denominations": ["Jerez-Xérès-Sherry"],
+
+  "i18n": {
+    "es": {
+      "description": "Bodega joven fundada en 2017 por el enólogo Antonio José Bustillo Pérez, especializada en vermouth artesanal de alta calidad elaborado con vinos de Jerez como base. Además de su línea principal de vermouths, produce una selección limitada de vinos de Jerez con Denominación de Origen (Oloroso, Pedro Ximénez, Cream).",
+      
+      "history": "Xeranthia nace en 2017 a partir de las raíces vitivinícolas de la familia del fundador, dedicada al viñedo generación tras generación desde finales del siglo XIX en la finca 'Nuestra Señora de Palomares', ubicada en el prestigioso Pago de Añina. El proyecto representa la continuidad de una tradición familiar centenaria con una visión contemporánea, apostando por productos artesanales de alta calidad que reinterpretan el legado del Marco de Jerez.",
+      
+      "philosophy": "Bodega joven que apuesta por la comercialización de vinos de alta calidad aportando nuevos matices a los vinos del Marco de Jerez. El proyecto incluye un reconocimiento especial a las mujeres de la familia que han aportado con su trabajo al cultivo de la vid durante décadas, honrando así la memoria de generaciones de viticultoras."
+    }
+  },
+
+  "productLines": {
+    "sherry": [
+      "oloroso",
+      "pedro-ximenez",
+      "cream"
+    ],
+    "brandy": [],
+    "vinegar": [],
+    "vermouth": [
+      "vermouth-blanco",
+      "vermouth-rojo",
+      "vermouth-reserva"
+    ]
+  },
+
+  "_productLinesNotes": {
+    "sherry": "Produce vinos de Jerez con DO: Oloroso, Pedro Ximénez y Cream. Producción limitada, no es su línea principal.",
+    "brandy": "No produce Brandy de Jerez.",
+    "vinegar": "No produce Vinagre de Jerez.",
+    "vermouth": "PRODUCTO PRINCIPAL. Especializada en vermouth artesanal de alta calidad: Blanco, Rojo y Reserva. IMPORTANTE: El vermouth NO tiene Denominación de Origen, aunque se elabora con vino de Jerez como base.",
+    "vineyard": "Viñedo propio de 4 hectáreas en el Pago de Añina."
+  },
+
+  "_vermouthDisclaimer": {
+    "es": "El vermouth de Xeranthia se elabora utilizando vino de Jerez como base, pero el vermouth como categoría de producto NO está amparado por ninguna Denominación de Origen. Esta distinción es importante: mientras los vinos de Jerez (Oloroso, Pedro Ximénez, Cream) que produce Xeranthia sí están protegidos por la DO 'Jerez-Xérès-Sherry', sus vermouths son productos de calidad sin protección de DO."
+  },
+
+  "assets": {
+    "logo": null,
+    "heroImage": null,
+    "gallery": []
+  },
+
+  "_assetsNotes": "Pendiente de obtener imágenes con derechos verificados. No se utilizan imágenes generadas por IA para logos o etiquetas de marca.",
+
+  "meta": {
+    "website": "https://xeranthia.com",
+    "visitInfo": {
+      "visitable": null,
+      "bookingRequired": null,
+      "bookingUrl": null
+    },
+    "verifiedAt": "2026-08-28T00:00:00Z",
+    "verificationSources": [
+      "xeranthia.com",
+      "docs/verificacion-taxonomia.md"
+    ],
+    "status": "verified"
+  },
+
+  "_verificationDetails": {
+    "status": "verificado",
+    "verifiedAt": "2026-08-28",
+    "verifiedBy": "agente-verificacion-fuentes",
+    "source": "xeranthia.com",
+    "confirmedData": [
+      "Año de fundación: 2017",
+      "Ubicación: C/ Camino Cruz del Canto, Nº3 Pta 7, 11408 Jerez de la Frontera",
+      "Fundador: Antonio José Bustillo Pérez (enólogo)",
+      "Produce vinos de Jerez con DO: Oloroso, Pedro Ximénez, Cream",
+      "Especializada en vermouth artesanal (sin DO)",
+      "Viñedo propio: 4 hectáreas en Pago de Añina",
+      "Finca familiar: 'Nuestra Señora de Palomares'",
+      "Historia familiar vitivinícola desde finales del siglo XIX"
+    ],
+    "pendingVerification": [
+      "Coordenadas exactas de la bodega",
+      "Información de visitas",
+      "Nombres comerciales específicos de cada vermouth"
+    ],
+    "corrections": [
+      "CORRECCIÓN APLICADA: La taxonomía inicial presentaba a Xeranthia como productor EXCLUSIVO de vermouth sin ningún producto DO. Esto era INCORRECTO. Xeranthia SÍ produce vinos de Jerez con DO (Oloroso, Pedro Ximénez, Cream), aunque su especialización y producto principal es el vermouth."
+    ]
+  },
+
+  "_editorialNotes": {
+    "targetAudience": "Sommeliers y chefs profesionales",
+    "toneGuidelines": "Profesional, técnico, orientado a servicio y maridaje. Destacar el carácter artesanal y la historia familiar.",
+    "i18nStatus": {
+      "es": "completo",
+      "en": "pendiente",
+      "fr": "pendiente",
+      "de": "pendiente",
+      "pt": "pendiente",
+      "it": "pendiente",
+      "zh": "pendiente",
+      "ja": "pendiente"
+    },
+    "keyMessage": "Xeranthia representa la nueva generación de productores del Marco de Jerez: jóvenes, con raíces familiares profundas, que reinterpretan la tradición con productos artesanales de alta calidad."
+  },
+
+  "characteristics": {
+    "es": {
+      "distinctive": [
+        "Bodega de nueva generación fundada en 2017 con raíces familiares centenarias",
+        "Especialización en vermouth artesanal de alta calidad (producto principal)",
+        "También produce vinos de Jerez con DO: Oloroso, Pedro Ximénez, Cream",
+        "Viñedo propio de 4 hectáreas en el prestigioso Pago de Añina",
+        "Proyecto con fuerte componente de memoria familiar y reconocimiento a las mujeres viticultoras",
+        "Fundada por enólogo (Antonio José Bustillo Pérez), garantía de rigor técnico",
+        "Finca histórica 'Nuestra Señora de Palomares' con tradición desde finales del siglo XIX"
+      ],
+      "forSommeliers": "Xeranthia ofrece una propuesta diferenciada para cartas de vinos y coctelería. Sus vermouths artesanales (Blanco, Rojo, Reserva) son ideales para establecimientos que buscan productos de autor con historia y calidad excepcional. El Vermouth Reserva, envejecido en bota, es especialmente interesante para servicio de sobremesa o como base de cócteles premium. Los vinos de Jerez (Oloroso, PX, Cream) complementan la oferta con opciones de producción limitada.",
+      "forChefs": "Los vermouths de Xeranthia abren posibilidades creativas tanto en coctelería como en cocina. El Vermouth Blanco puede utilizarse en preparaciones de mariscos y pescados; el Rojo en salsas para carnes y guisos; el Reserva como ingrediente de postres o en reducciones. Los vinos de Jerez de la casa (especialmente el PX) son excelentes para aplicaciones dulces y como acompañamiento de quesos curados."
+    }
+  },
+
+  "_importantClarification": {
+    "vermouthAndDO": "Xeranthia es un caso especial en el proyecto: es la única bodega cuyo PRODUCTO PRINCIPAL (vermouth) no tiene DO, aunque también produce vinos de Jerez con DO. En todas las comunicaciones debe quedar claro que: (1) Sus vermouths son productos de alta calidad elaborados con vino de Jerez, pero SIN DO; (2) Sus vinos de Jerez (Oloroso, PX, Cream) SÍ están amparados por la DO 'Jerez-Xérès-Sherry'."
+  }
+}

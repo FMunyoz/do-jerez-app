@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440011",
+  "slug": "vos",
+  "category": "sherry",
+  "type": "vos",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "VOS (Vinum Optimum Signatum)",
+      "shortDescription": "Mención de calidad para vinos de Jerez con más de 20 años de edad media certificada. Aplica a Amontillado, Oloroso, Palo Cortado y Pedro Ximénez.",
+      "fullDescription": "VOS (Vinum Optimum Signatum, o 'Very Old Sherry' en su versión anglófona) es una mención de calidad certificada por el Consejo Regulador que garantiza una edad media superior a 20 años en el sistema de criaderas y soleras. Esta certificación solo puede aplicarse a cuatro tipos de vino: Amontillado, Oloroso, Palo Cortado y Pedro Ximénez. La verificación de la edad se realiza mediante análisis de carbono-14 y otros métodos científicos, además de la trazabilidad documental de las soleras. Los vinos VOS representan el escalón superior de calidad en el Marco de Jerez, solo superados por los VORS (30+ años). Son vinos de extraordinaria complejidad, concentración y profundidad, donde décadas de crianza oxidativa han desarrollado capas de aromas y sabores imposibles de replicar. Cada tipo (Amontillado VOS, Oloroso VOS, Palo Cortado VOS, Pedro Ximénez VOS) mantiene su carácter distintivo pero elevado a su máxima expresión.",
+      "tastingNotes": {
+        "appearance": "Varía según el tipo base: desde ámbar oscuro intenso (Amontillado VOS) hasta negro azabache (Pedro Ximénez VOS). Todos muestran extraordinaria concentración, con lágrimas densas y lentas. Brillo profundo con ribetes que pueden mostrar tonos verdosos (oxidación noble) o yodados.",
+        "nose": "Complejidad aromática extraordinaria, imposible de describir exhaustivamente. Capas superpuestas de aromas que evolucionan constantemente en copa. Notas comunes: frutos secos muy tostados, cuero viejo, tabaco de pipa, especias antiguas, barniz noble, incienso, cera de abeja. Cada tipo añade sus notas distintivas: el Amontillado VOS mantiene su elegancia punzante; el Oloroso VOS su potencia de nuez; el Palo Cortado VOS su dualidad; el PX VOS su concentración de pasificación.",
+        "palate": "Entrada de extraordinaria concentración y complejidad. Texturas que van desde la sedosidad (Amontillado VOS) hasta la untuosidad extrema (PX VOS). Sabores profundos, largos, con múltiples capas que se despliegan en el paladar. Final interminable, de varios minutos de persistencia, con retrogusto que evoluciona y revela nuevos matices. Equilibrio magistral entre todos los elementos."
+      },
+      "pairings": {
+        "dishes": [
+          "[EDITORIAL] Vinos de meditación: maridaje consigo mismos",
+          "Quesos azules de larga curación (Cabrales añejo, Roquefort)",
+          "Foie gras de máxima calidad",
+          "Chocolate negro de origen (70%+)",
+          "Habanos y puros premium (maridaje tradicional)",
+          "Frutos secos de calidad excepcional",
+          "Jamón ibérico de bellota de gran reserva (solo con VOS secos)",
+          "Postres de alta pastelería con frutos secos y especias"
+        ],
+        "cuisineTechniques": [
+          "[EDITORIAL] Uso excepcional en alta cocina: gotas de acabado",
+          "Reducciones mínimas para salsas de autor",
+          "Maridajes de contemplación gastronómica",
+          "Cierres de menú degustación"
+        ],
+        "ingredients": [
+          "Ingredientes de máxima calidad y maduración",
+          "Quesos azules añejos",
+          "Foie gras",
+          "Chocolate negro de origen",
+          "Frutos secos premium",
+          "Especias nobles",
+          "Trufa negra (con VOS secos)"
+        ]
+      },
+      "serviceNotes": "Servir a temperatura ambiente o ligeramente fresco: 16-18°C para los secos (Amontillado, Oloroso, Palo Cortado VOS), 14-16°C para el Pedro Ximénez VOS. Copa amplia tipo Borgoña o copa de coñac para apreciar la complejidad aromática. Servir cantidades pequeñas (30-50 ml): son vinos de contemplación, no de consumo abundante. Dejar airear en copa varios minutos antes de catar. Extremadamente estables: pueden conservarse años tras la apertura. Precio elevado justificado por décadas de crianza."
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 17,
+      "max": 22,
+      "typical": 19
+    },
+    "residualSugar": {
+      "category": "dry",
+      "gPerLiter": {
+        "min": 0,
+        "max": 4
+      }
+    },
+    "agingType": "oxidative",
+    "minimumAging": "Más de 20 años de edad media certificada",
+    "grapeVarieties": ["Palomino Fino", "Pedro Ximénez"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 14,
+      "max": 18,
+      "ideal": 16
+    },
+    "glassType": "Copa amplia tipo Borgoña, copa de coñac o catavinos grande",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Años; prácticamente indefinido"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/special-categories",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440003",
+      "550e8400-e29b-41d4-a716-446655440004",
+      "550e8400-e29b-41d4-a716-446655440005",
+      "550e8400-e29b-41d4-a716-446655440006",
+      "550e8400-e29b-41d4-a716-446655440012"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": false,
+    "fortified": true,
+    "vosVors": "VOS",
+    "enRama": false
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "$schema": "../../schemas/producer-card.schema.json",
+  "_meta": {
+    "version": "1.1.0",
+    "createdAt": "2026-08-28",
+    "updatedAt": "2026-08-28",
+    "createdBy": "agente-conocimiento-do-jerez",
+    "updatedBy": "orquestador (corrección con datos confirmados por Federico Muñoz)",
+    "basedOn": "producers-mapping.json v0.2.0"
+  },
+
+  "id": "prod-001-dios-baco",
+  "slug": "dios-baco",
+  "name": "Dios Baco",
+  "shortName": "Dios Baco",
+  "foundedYear": 1848,
+  "_foundedYearNote": "Raíces históricas: bodega Palomino & Vergara fundada en 1848. Adquirida en 1992 por José Páez Morilla. La empresa mantiene continuidad histórica desde 1848.",
+
+  "location": {
+    "city": "jerez",
+    "address": null,
+    "coordinates": null
+  },
+
+  "denominations": ["Jerez-Xérès-Sherry"],
+
+  "i18n": {
+    "es": {
+      "description": "Bodega familiar con sede en Jerez de la Frontera, con raíces históricas que se remontan a 1848. Elabora vinos de Jerez, brandy y vermouth, representando la tradición vitivinícola jerezana con una visión contemporánea.",
+      
+      "history": "Con raíces que se remontan a 1848 (bodega histórica Palomino & Vergara), adquirida en 1992 por José Páez Morilla. La empresa mantiene continuidad desde sus orígenes históricos, preservando el legado de la elaboración tradicional de vinos de Jerez y combinando el respeto por los métodos ancestrales con una visión contemporánea del mercado. La marca comercial Palomino y Vergara forma parte de su portfolio.",
+      
+      "philosophy": "Compromiso con la elaboración de vinos de Jerez auténticos, manteniendo las técnicas tradicionales del sistema de criaderas y soleras que han definido la identidad del Marco de Jerez durante siglos."
+    }
+  },
+
+  "productLines": {
+    "sherry": [
+      "fino",
+      "fino-en-rama",
+      "amontillado",
+      "oloroso",
+      "palo-cortado",
+      "pedro-ximenez",
+      "cream"
+    ],
+    "brandy": [
+      "solera-reserva",
+      "solera-gran-reserva"
+    ],
+    "vinegar": [],
+    "vermouth": [
+      "vermouth-rojo"
+    ]
+  },
+
+  "_productLinesNotes": {
+    "sherry": "Gama completa de vinos generosos verificada: Fino, Fino en Rama, Amontillado, Oloroso, Palo Cortado, Pedro Ximénez y Cream.",
+    "brandy": "Produce Brandy de Jerez. Categorías exactas en desarrollo pendiente de verificación detallada.",
+    "vinegar": "No verificado. No aparece en la web oficial de la bodega.",
+    "vermouth": "Produce vermouth elaborado con vino de Jerez como base. IMPORTANTE: El vermouth NO tiene Denominación de Origen.",
+    "moscatel": "[PENDIENTE DE VERIFICAR] No aparece en la web oficial."
+  },
+
+  "assets": {
+    "logo": null,
+    "heroImage": null,
+    "gallery": []
+  },
+
+  "_assetsNotes": "Pendiente de obtener imágenes con derechos verificados. No se utilizan imágenes generadas por IA para logos o etiquetas de marca.",
+
+  "meta": {
+    "website": "https://palominoyvergara.com",
+    "visitInfo": {
+      "visitable": null,
+      "bookingRequired": null,
+      "bookingUrl": null
+    },
+    "verifiedAt": "2026-08-28T00:00:00Z",
+    "verificationSources": [
+      "palominoyvergara.com",
+      "akatavino.es (30 aniversario, 2022)",
+      "Confirmación directa de Federico Muñoz (dueño de la marca)",
+      "docs/verificacion-taxonomia.md"
+    ],
+    "status": "verified"
+  },
+
+  "_verificationDetails": {
+    "status": "parcialmente_verificado",
+    "verifiedAt": "2026-08-28",
+    "verifiedBy": "agente-verificacion-fuentes",
+    "source": "palominoyvergara.com",
+    "confirmedData": [
+      "Raíces históricas: 1848 (bodega Palomino & Vergara)",
+      "Adquisición: 1992 por José Páez Morilla (confirmado por Federico Muñoz, dueño)",
+      "Continuidad histórica desde 1848 (no refundación, sino adquisición)",
+      "Ubicación: Jerez de la Frontera",
+      "Produce Fino, Fino en Rama, Amontillado, Oloroso, Palo Cortado, PX, Cream",
+      "Produce Brandy de Jerez",
+      "Produce Vermouth"
+    ],
+    "pendingVerification": [
+      "Produce Moscatel - NO VERIFICADO (no aparece en web)",
+      "Produce Vinagre - NO VERIFICADO (no aparece en web)",
+      "Dirección exacta de la bodega",
+      "Información de visitas"
+    ]
+  },
+
+  "_editorialNotes": {
+    "targetAudience": "Sommeliers y chefs profesionales",
+    "toneGuidelines": "Profesional, técnico, orientado a servicio y maridaje",
+    "i18nStatus": {
+      "es": "completo",
+      "en": "pendiente",
+      "fr": "pendiente",
+      "de": "pendiente",
+      "pt": "pendiente",
+      "it": "pendiente",
+      "zh": "pendiente",
+      "ja": "pendiente"
+    }
+  },
+
+  "characteristics": {
+    "es": {
+      "distinctive": [
+        "Raíces históricas que se remontan a 1848 (bodega Palomino & Vergara)",
+        "Continuidad empresarial desde 1992 bajo dirección de José Páez Morilla",
+        "Bodega familiar que mantiene métodos tradicionales de elaboración",
+        "Amplia gama de vinos generosos que abarca todos los estilos clásicos del Jerez",
+        "Elaboración de Fino en Rama, embotellado con mínima intervención",
+        "Producción diversificada: vinos DO, brandy y vermouth"
+      ],
+      "forSommeliers": "Bodega versátil con una gama completa que permite ofrecer opciones para cualquier momento de servicio, desde el aperitivo (Fino, Fino en Rama) hasta el postre (Pedro Ximénez, Cream). El Fino en Rama es especialmente interesante para clientes que buscan expresiones más auténticas y menos filtradas.",
+      "forChefs": "La diversidad de estilos permite múltiples aplicaciones culinarias: el Fino para deglasar y salsas ligeras, el Oloroso para guisos y carnes, el Pedro Ximénez para reducciones y postres. El vermouth puede utilizarse tanto en coctelería como en preparaciones culinarias."
+    }
+  }
+}

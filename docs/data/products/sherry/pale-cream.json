@@ -1,0 +1,124 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440010",
+  "slug": "pale-cream",
+  "category": "sherry",
+  "type": "pale_cream",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Pale Cream",
+      "shortDescription": "Vino generoso de licor dulce pero de color pálido, elaborado a partir de Fino o Manzanilla con adición de mosto concentrado. Fresco, ligero y accesible.",
+      "fullDescription": "El Pale Cream es una innovación relativamente reciente en el Marco de Jerez, creada para satisfacer la demanda de vinos dulces pero con el color pálido y la frescura de los vinos de crianza biológica. Se elabora partiendo de un Fino (o Manzanilla) al que se añade mosto concentrado rectificado (MCR), que aporta dulzor sin modificar significativamente el color. El resultado es un vino que conserva el aspecto visual del Fino —pálido, brillante, con reflejos verdosos— pero con un perfil gustativo dulce. Mantiene parte de las notas almendradas y la frescura del Fino, combinadas con un dulzor suave y accesible. El Pale Cream es especialmente popular como vino de iniciación y en mercados donde se prefieren vinos dulces pero ligeros. También funciona bien como base para cócteles y combinados.",
+      "tastingNotes": {
+        "appearance": "Color amarillo pajizo pálido, similar al Fino, con reflejos dorados y verdosos. Brillante y limpio. Lágrima de densidad media, más glicérica que el Fino seco pero sin la viscosidad de los Creams oscuros.",
+        "nose": "Nariz que combina las notas del Fino (almendra, levadura, aceitunas) con toques dulces del mosto concentrado (uva fresca, miel suave, flores blancas). Menos compleja que el Cream, pero fresca y agradable. Fondo ligeramente floral y afrutado.",
+        "palate": "Entrada dulce pero ligera, con el dulzor bien integrado y refrescante. Cuerpo ligero a medio. Sabor de almendra dulce, uva, miel suave y un toque cítrico. Acidez presente que aporta frescura y evita el empalago. Final medio, limpio y agradable, con retrogusto de frutos blancos y almendra."
+      },
+      "pairings": {
+        "dishes": [
+          "Frutas frescas (melón, uvas, pera)",
+          "Macedonia de frutas",
+          "Tarta de frutas con crema",
+          "Bizcocho de limón",
+          "Queso fresco con miel",
+          "Foie gras con manzana",
+          "Ensalada de endivias con queso de cabra y nueces",
+          "Sorbete de frutas",
+          "Crepes con frutas frescas",
+          "Aperitivo con frutos secos suaves"
+        ],
+        "cuisineTechniques": [
+          "Postres ligeros de frutas",
+          "Aperitivos frescos",
+          "Combinados y cócteles",
+          "[EDITORIAL] Spritz con Pale Cream",
+          "Maridajes con quesos frescos",
+          "Preparaciones con cítricos"
+        ],
+        "ingredients": [
+          "Frutas frescas de temporada",
+          "Quesos frescos y cremosos",
+          "Miel suave",
+          "Almendras frescas",
+          "Cítricos",
+          "Cremas y natillas",
+          "Bizcochos y masas ligeras"
+        ]
+      },
+      "serviceNotes": "Servir muy frío: 6-8°C, como el Fino. Copa de vino blanco o catavinos. Menos estable que el Cream tras la apertura debido a su base de crianza biológica: consumir en 1-2 semanas refrigerado. Excelente como aperitivo dulce o con postres ligeros de frutas. Funciona muy bien en coctelería: base para spritz, combinados con tónica, etc. Ideal para clientes que buscan dulzor sin la intensidad de los vinos oscuros."
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 15.5,
+      "max": 22,
+      "typical": 17
+    },
+    "residualSugar": {
+      "category": "sweet",
+      "gPerLiter": {
+        "min": 45,
+        "max": 115
+      }
+    },
+    "agingType": "biological",
+    "minimumAging": "2 años (el Fino base)",
+    "grapeVarieties": ["Palomino Fino"],
+    "baseWine": "Fino o Manzanilla + mosto concentrado rectificado"
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 6,
+      "max": 8,
+      "ideal": 7
+    },
+    "glassType": "Copa de vino blanco o catavinos",
+    "decanting": false,
+    "shelfLifeAfterOpening": "1-2 semanas refrigerado"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/pale-cream",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440001",
+      "550e8400-e29b-41d4-a716-446655440002",
+      "550e8400-e29b-41d4-a716-446655440008",
+      "550e8400-e29b-41d4-a716-446655440009"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso_licor",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": true,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

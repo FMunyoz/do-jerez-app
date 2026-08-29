@@ -1,0 +1,148 @@
+{
+  "$schema": "../../schemas/producer-card.schema.json",
+  "_meta": {
+    "version": "1.1.0",
+    "createdAt": "2026-08-28",
+    "updatedAt": "2026-08-28",
+    "createdBy": "agente-conocimiento-do-jerez",
+    "updatedBy": "orquestador (corrección con datos verificados de diezmerito.com/en/historia)",
+    "basedOn": "producers-mapping.json v0.2.0"
+  },
+
+  "id": "prod-002-diez-merito",
+  "slug": "diez-merito",
+  "name": "Diez Mérito",
+  "shortName": "Diez Mérito",
+  "foundedYear": 1876,
+
+  "_foundedYearNote": "Fundación del negocio vinícola en 1876 por los hermanos Díez y Pérez de Muñoz. Fusión en 1979 con Bodegas Marqués del Mérito que dio origen al grupo Díez-Mérito actual. Incorpora las antiguas bodegas Bertola fundadas en 1919.",
+
+  "location": {
+    "city": "jerez",
+    "address": "Calle Clavel, Jerez de la Frontera",
+    "coordinates": null
+  },
+
+  "denominations": ["Jerez-Xérès-Sherry"],
+
+  "i18n": {
+    "es": {
+      "description": "Bodega histórica de Jerez de la Frontera fundada en 1876, reconocida por la calidad excepcional de sus Olorosos y su línea de brandies. Conserva uno de los cascos bodegueros más emblemáticos de Jerez, con una arquitectura abovedada de espléndidos arcos que testimonia siglos de tradición vinícola.",
+      
+      "history": "Fundada en 1876 por los hermanos Díez y Pérez de Muñoz, la bodega tiene casi 150 años de historia en el Marco de Jerez. En 1979 se fusionó con Bodegas Marqués del Mérito, dando origen al grupo Díez-Mérito actual. Incorpora las antiguas bodegas Bertola (fundadas en 1919), sumando así diferentes legados históricos bajo un mismo proyecto. Sus instalaciones en la Calle Clavel de Jerez albergan algunas de las soleras más antiguas y prestigiosas de la región.",
+      
+      "philosophy": "Vinos cumbre de calidad, complejos e interesantes, únicos pero abiertos, frescos pero con experiencia. Bodegueros en la flor de la vida. Esta filosofía se traduce en una búsqueda constante de la excelencia, respetando la tradición mientras se mantiene una visión contemporánea del vino de Jerez."
+    }
+  },
+
+  "productLines": {
+    "sherry": [
+      "manzanilla",
+      "fino",
+      "amontillado",
+      "palo-cortado",
+      "oloroso",
+      "cream",
+      "medium",
+      "pale-cream",
+      "pedro-ximenez"
+    ],
+    "brandy": [
+      "solera",
+      "solera-reserva",
+      "solera-gran-reserva"
+    ],
+    "vinegar": [
+      "vinagre-jerez"
+    ],
+    "vermouth": [
+      "vermouth-rojo"
+    ]
+  },
+
+  "_productLinesNotes": {
+    "sherry": "Gama excepcionalmente completa que incluye todos los estilos de vinos de Jerez. Destacan las líneas VORS: Amontillado Fino Imperial, Oloroso Victoria Regina y PX Vieja Solera.",
+    "brandy": "Línea importante bajo la marca 'Brandys Mérito'. Categorías en desarrollo pendiente de verificación detallada de gamas específicas.",
+    "vinegar": "Produce Vinagre de Jerez DOP.",
+    "vermouth": "Produce vermouth elaborado con vino de Jerez como base. IMPORTANTE: El vermouth NO tiene Denominación de Origen.",
+    "moscatel": "[PENDIENTE DE VERIFICAR] No aparece explícitamente en la web oficial.",
+    "vorsLines": "Líneas VORS verificadas: Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera."
+  },
+
+  "assets": {
+    "logo": null,
+    "heroImage": null,
+    "gallery": []
+  },
+
+  "_assetsNotes": "Pendiente de obtener imágenes con derechos verificados. No se utilizan imágenes generadas por IA para logos o etiquetas de marca.",
+
+  "meta": {
+    "website": "https://diezmerito.com",
+    "visitInfo": {
+      "visitable": null,
+      "bookingRequired": null,
+      "bookingUrl": null
+    },
+    "verifiedAt": "2026-08-28T00:00:00Z",
+    "verificationSources": [
+      "diezmerito.com/en/historia",
+      "docs/verificacion-taxonomia.md"
+    ],
+    "status": "verified"
+  },
+
+  "_verificationDetails": {
+    "status": "parcialmente_verificado",
+    "verifiedAt": "2026-08-28",
+    "verifiedBy": "agente-verificacion-fuentes",
+    "source": "diezmerito.com",
+    "confirmedData": [
+      "Fundación: 1876 por hermanos Díez y Pérez de Muñoz (diezmerito.com/en/historia)",
+      "Fusión: 1979 con Bodegas Marqués del Mérito (origen del grupo actual)",
+      "Ubicación: Jerez de la Frontera, Calle Clavel",
+      "Gama completa de sherries incluyendo Manzanilla",
+      "Produce Brandy (marca 'Brandys Mérito')",
+      "Produce Vinagre de Jerez",
+      "Produce Vermouth",
+      "Líneas VORS: Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera"
+    ],
+    "pendingVerification": [
+      "Produce Moscatel - NO VERIFICADO (no aparece explícitamente)",
+      "Coordenadas exactas de la bodega",
+      "Información de visitas"
+    ]
+  },
+
+  "_editorialNotes": {
+    "targetAudience": "Sommeliers y chefs profesionales",
+    "toneGuidelines": "Profesional, técnico, orientado a servicio y maridaje",
+    "i18nStatus": {
+      "es": "completo",
+      "en": "pendiente",
+      "fr": "pendiente",
+      "de": "pendiente",
+      "pt": "pendiente",
+      "it": "pendiente",
+      "zh": "pendiente",
+      "ja": "pendiente"
+    }
+  },
+
+  "characteristics": {
+    "es": {
+      "distinctive": [
+        "Fundada en 1876 por los hermanos Díez y Pérez de Muñoz, casi 150 años de historia",
+        "Fusión en 1979 con Bodegas Marqués del Mérito (origen del grupo actual)",
+        "Soleras centenarias con algunos de los vinos más antiguos del Marco de Jerez",
+        "Arquitectura bodeguera emblemática: estructura abovedada con espléndidos arcos",
+        "Líneas VORS de excepcional calidad: Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera",
+        "Gama completa que abarca todos los estilos de vinos de Jerez, incluyendo Manzanilla",
+        "Producción diversificada: vinos DO, brandy, vinagre DOP y vermouth",
+        "Herencia de las bodegas Bertola (fundadas 1919)"
+      ],
+      "forSommeliers": "Bodega de referencia para vinos de alta gama y larga crianza. Las líneas VORS (Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera) son piezas de colección para cartas de vinos premium. La gama completa permite construir una selección coherente desde vinos de entrada hasta joyas enológicas centenarias. Ideal para maridajes de alta cocina y momentos de celebración.",
+      "forChefs": "La diversidad de estilos y la profundidad de las líneas VORS abren posibilidades excepcionales en cocina de autor. Los Olorosos añejos aportan complejidad a salsas y reducciones para carnes de caza y guisos. El PX Vieja Solera es extraordinario para postres y como ingrediente en helados y cremas. El vinagre de Jerez de la casa complementa la oferta para aplicaciones culinarias."
+    }
+  }
+}

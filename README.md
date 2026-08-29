@@ -24,4 +24,22 @@ Este repositorio incluye en `.opencode/agents/` la configuración de los 12 agen
 
 ## Estado del proyecto
 
-Este es el esqueleto inicial generado con `create-expo-app` (plantilla `blank-typescript`), sin contenido ni pantallas todavía. El siguiente paso natural es que el agente `conocimiento-do-jerez` defina la taxonomía de contenido, y que `mobile-react-native` empiece a construir la navegación y las pantallas base.
+**Fase 0 completada (2026-08-28):** Taxonomía de contenido definida por el agente `conocimiento-do-jerez`.
+
+### Alcance de contenido definido
+
+- **7 bodegas/marcas:** Dios Baco, Diez Mérito, Bodegas Tradición, Maestro Sierra, Yuste, Hidalgo, Xeranthia
+- **2 Denominaciones de Origen:** Jerez-Xérès-Sherry, Manzanilla-Sanlúcar de Barrameda
+- **4 categorías de producto:** Vinos de Jerez (DO), Brandy de Jerez (DO), Vinagre de Jerez (DOP), Vermouth de Jerez (sin DO)
+- **8 idiomas:** ES, EN, FR, DE, PT, IT, ZH, JA
+
+### Documentación de taxonomía
+
+- [`docs/FASE-0-RESUMEN.md`](./docs/FASE-0-RESUMEN.md) — Resumen ejecutivo
+- [`docs/taxonomia-contenido.md`](./docs/taxonomia-contenido.md) — Taxonomía completa
+- [`docs/schemas/`](./docs/schemas/) — JSON Schemas de fichas de producto y bodega
+- [`docs/data/producers-mapping.json`](./docs/data/producers-mapping.json) — Mapeo bodegas → productos
+
+### Siguiente paso
+
+Fase 1: El agente `verificacion-fuentes` debe contrastar los datos marcados como `[VERIFICAR]` contra fuentes oficiales (Consejo Regulador, webs de bodegas).

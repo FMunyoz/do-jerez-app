@@ -1,0 +1,124 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440009",
+  "slug": "medium",
+  "category": "sherry",
+  "type": "medium",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Medium",
+      "shortDescription": "Vino generoso de licor semidulce, elaborado a partir de Amontillado con adición de vino dulce. Equilibrado entre la complejidad seca y el dulzor suave.",
+      "fullDescription": "El Medium es un vino generoso de licor que ocupa el espacio intermedio entre los vinos secos y los dulces del Marco de Jerez. Se elabora partiendo de un Amontillado al que se añade vino dulce natural (Pedro Ximénez, Moscatel) o mosto concentrado rectificado, en proporción menor que en el Cream. El resultado es un vino semidulce (entre 5 y 115 g/L de azúcar residual) que conserva la elegancia y complejidad del Amontillado —sus notas de avellana, su acidez equilibrada, su carácter punzante— pero con un toque de dulzor que lo hace más accesible y versátil. El Medium es especialmente apreciado en mercados anglosajones y nórdicos, donde se consume tanto como aperitivo como con postres no excesivamente dulces. Su perfil equilibrado lo convierte en un excelente vino de transición para quienes se inician en el mundo del Jerez.",
+      "tastingNotes": {
+        "appearance": "Color ámbar dorado a caoba claro, brillante y luminoso. Tonos cobrizos y anaranjados. Lágrima de densidad media, más fluida que el Cream pero más glicérica que el Amontillado seco.",
+        "nose": "Nariz que combina la elegancia del Amontillado (avellana, almendra tostada, notas etéreas) con toques dulces de pasificación (pasas, higos, miel). Fondo de caramelo suave, vainilla, especias y un punto de naranja confitada. Complejo pero accesible.",
+        "palate": "Entrada semidulce, con el dulzor bien integrado y nunca dominante. Cuerpo medio, con buena estructura heredada del Amontillado. Sabor de frutos secos, caramelo suave y especias, con acidez presente que aporta frescura y equilibrio. Final medio-largo, con retrogusto de avellana y un toque dulce persistente."
+      },
+      "pairings": {
+        "dishes": [
+          "Paté de hígado de pato",
+          "Foie gras mi-cuit con pan brioche",
+          "Queso Comté o Gruyère añejo",
+          "Pollo asado con miel y especias",
+          "Cerdo glaseado con mostaza y miel",
+          "Tarta de almendras",
+          "Bizcocho de especias",
+          "Frutas asadas con especias",
+          "Queso Manchego semicurado con membrillo",
+          "Ensalada de endivias con nueces y queso azul"
+        ],
+        "cuisineTechniques": [
+          "Asados con glaseados agridulces",
+          "Salsas de mostaza y miel",
+          "Preparaciones con especias dulces",
+          "Postres de frutos secos no muy dulces",
+          "[EDITORIAL] Coctelería con perfil equilibrado",
+          "Maridajes de transición (entre salado y dulce)"
+        ],
+        "ingredients": [
+          "Foie gras y patés",
+          "Quesos semicurados y curados",
+          "Aves de corral con preparaciones dulces",
+          "Cerdo con glaseados",
+          "Frutos secos",
+          "Miel y mostaza",
+          "Especias dulces",
+          "Frutas de hueso"
+        ]
+      },
+      "serviceNotes": "Servir fresco: 10-12°C. Copa de vino blanco o catavinos. Estable tras la apertura: puede conservarse semanas. El Medium es versátil: funciona como aperitivo, con entrantes ricos, o con postres ligeros. Excelente opción para clientes que buscan un punto medio entre seco y dulce. En carta, posicionarlo como alternativa al Amontillado para paladares que prefieren algo de dulzor."
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 15,
+      "max": 22,
+      "typical": 17
+    },
+    "residualSugar": {
+      "category": "medium",
+      "gPerLiter": {
+        "min": 5,
+        "max": 115
+      }
+    },
+    "agingType": "mixed",
+    "minimumAging": "Según el Amontillado base (mínimo 2 años de crianza biológica + oxidativa)",
+    "grapeVarieties": ["Palomino Fino", "Pedro Ximénez"],
+    "baseWine": "Amontillado + vino dulce"
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 10,
+      "max": 12,
+      "ideal": 11
+    },
+    "glassType": "Copa de vino blanco o catavinos",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Semanas a meses; estable"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/medium",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440003",
+      "550e8400-e29b-41d4-a716-446655440008",
+      "550e8400-e29b-41d4-a716-446655440010"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso_licor",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": true,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

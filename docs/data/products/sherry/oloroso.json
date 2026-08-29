@@ -1,0 +1,443 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440004",
+  "slug": "oloroso",
+  "category": "sherry",
+  "type": "oloroso",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Oloroso",
+      "shortDescription": "Vino generoso seco de crianza exclusivamente oxidativa. Potente, estructurado y complejo, con intensas notas de nuez y frutos secos tostados.",
+      "fullDescription": "El Oloroso es el gran vino de crianza oxidativa del Marco de Jerez. Desde el momento de su clasificación en bodega, se encabeza hasta 17% vol. o más, graduación que impide el desarrollo del velo de flor. Así, el vino envejece en contacto directo con el aire, en botas de roble americano que no se llenan completamente, permitiendo una lenta oxidación controlada. Este proceso, que se desarrolla durante años en el sistema de criaderas y soleras, produce vinos de extraordinaria concentración y complejidad. El nombre 'Oloroso' hace referencia a su intenso y penetrante aroma. A diferencia del Fino, el Oloroso gana cuerpo y concentración con el tiempo, pudiendo alcanzar graduaciones de hasta 22% vol. por evaporación natural. Los Olorosos muy viejos (VOS, VORS) son considerados entre los vinos más complejos del mundo.",
+      "tastingNotes": {
+        "appearance": "Color ámbar oscuro a caoba intenso, con reflejos cobrizos y anaranjados. Brillante y profundo. Lágrima densa, glicérica y lenta, que evidencia su cuerpo y concentración. Los muy viejos pueden mostrar tonos casi de caramelo quemado.",
+        "nose": "Nariz intensa, profunda y envolvente. Dominan las notas de nuez, especialmente nuez tostada y nuez rancia. Fondo de frutos secos (avellana, almendra tostada), cuero curtido, tabaco de pipa, especias (clavo, canela), café tostado y cacao. En Olorosos muy viejos aparecen notas de barniz noble, incienso, dátiles y una complejidad casi infinita.",
+        "palate": "Entrada seca pero con sensación de volumen y untuosidad. Cuerpo pleno y estructurado, el más potente de los vinos generosos secos. Sabor intenso de nuez y frutos secos tostados, con notas de caramelo seco, especias y madera noble. Taninos suaves pero presentes. Final muy largo, cálido y persistente, con retrogusto de nuez y tabaco."
+      },
+      "pairings": {
+        "dishes": [
+          "Rabo de toro estofado",
+          "Carrilleras de cerdo ibérico al Pedro Ximénez",
+          "Caza mayor (venado, jabalí)",
+          "Cordero asado al horno de leña",
+          "Quesos azules (Cabrales, Roquefort, Stilton)",
+          "Queso Manchego muy curado",
+          "Foie gras con reducción de Oloroso",
+          "Setas de temporada (boletus, trompetas)",
+          "Chocolate negro 70%+",
+          "Frutos secos tostados y caramelizados",
+          "Dátiles Medjool"
+        ],
+        "cuisineTechniques": [
+          "Estofados y braseados largos",
+          "Asados de carnes rojas y caza",
+          "Reducciones y salsas oscuras",
+          "Glaseados con jerez",
+          "Confitados de carne",
+          "Maridajes con chocolate y postres de frutos secos"
+        ],
+        "ingredients": [
+          "Carnes rojas y caza",
+          "Cordero y cabrito",
+          "Cerdo ibérico",
+          "Setas y trufas",
+          "Quesos azules y muy curados",
+          "Chocolate negro",
+          "Frutos secos tostados",
+          "Dátiles e higos secos",
+          "Especias cálidas (canela, clavo, nuez moscada)"
+        ]
+      },
+      "serviceNotes": "Servir a temperatura de bodega: 14-16°C. Copa amplia tipo Borgoña o copa de cata INAO para apreciar su complejidad aromática. El Oloroso es muy estable tras la apertura: puede conservarse meses sin pérdida significativa de cualidades. Los Olorosos VOS y VORS pueden servirse ligeramente más templados (16-18°C) y benefician de aireación en copa. Excelente como vino de meditación o para cerrar una comida con quesos potentes."
+    },
+    "en": {
+      "name": "Oloroso",
+      "shortDescription": "Dry generoso wine with exclusively oxidative aging. Powerful, structured and complex, with intense notes of walnut and toasted nuts.",
+      "fullDescription": "Oloroso is the great oxidatively aged wine of the Marco de Jerez. From the moment of its classification in the cellar, it is fortified to 17% ABV or more, an alcohol level that prevents the development of flor. Thus, the wine ages in direct contact with air, in American oak casks that are not completely filled, allowing slow controlled oxidation. This process, which develops over years in the criaderas and soleras system, produces wines of extraordinary concentration and complexity. The name 'Oloroso' refers to its intense and penetrating aroma. Unlike Fino, Oloroso gains body and concentration over time, potentially reaching up to 22% ABV through natural evaporation. Very old Olorosos (VOS, VORS) are considered among the most complex wines in the world.",
+      "tastingNotes": {
+        "appearance": "Dark amber to intense mahogany color, with coppery and orange reflections. Bright and deep. Dense, glyceric and slow tears, evidencing its body and concentration. Very old ones may show almost burnt caramel tones.",
+        "nose": "Intense, deep and enveloping nose. Dominated by walnut notes, especially toasted and rancio walnut. Background of nuts (hazelnut, toasted almond), tanned leather, pipe tobacco, spices (clove, cinnamon), roasted coffee and cocoa. In very old Olorosos appear notes of noble varnish, incense, dates and an almost infinite complexity.",
+        "palate": "Dry entry but with sensation of volume and unctuousness. Full and structured body, the most powerful of dry generoso wines. Intense flavor of walnut and toasted nuts, with notes of dry caramel, spices and noble wood. Soft but present tannins. Very long, warm and persistent finish, with aftertaste of walnut and tobacco."
+      },
+      "pairings": {
+        "dishes": [
+          "Braised oxtail",
+          "Iberian pork cheeks with Pedro Ximénez",
+          "Big game (venison, wild boar)",
+          "Wood-fired roasted lamb",
+          "Blue cheeses (Cabrales, Roquefort, Stilton)",
+          "Very aged Manchego cheese",
+          "Foie gras with Oloroso reduction",
+          "Seasonal mushrooms (porcini, trumpets)",
+          "Dark chocolate 70%+",
+          "Toasted and caramelized nuts",
+          "Medjool dates"
+        ],
+        "cuisineTechniques": [
+          "Long stews and braises",
+          "Roasted red meats and game",
+          "Reductions and dark sauces",
+          "Sherry glazes",
+          "Meat confits",
+          "Pairings with chocolate and nut desserts"
+        ],
+        "ingredients": [
+          "Red meats and game",
+          "Lamb and kid",
+          "Iberian pork",
+          "Mushrooms and truffles",
+          "Blue and very aged cheeses",
+          "Dark chocolate",
+          "Toasted nuts",
+          "Dates and dried figs",
+          "Warm spices (cinnamon, clove, nutmeg)"
+        ]
+      },
+      "serviceNotes": "Serve at cellar temperature: 14-16°C. Wide Burgundy-type glass or INAO tasting glass to appreciate its aromatic complexity. Oloroso is very stable after opening: can be kept for months without significant loss of qualities. VOS and VORS Olorosos can be served slightly warmer (16-18°C) and benefit from aeration in the glass. Excellent as a meditation wine or to close a meal with powerful cheeses."
+    },
+    "fr": {
+      "name": "Oloroso",
+      "shortDescription": "Vin generoso sec à élevage exclusivement oxydatif. Puissant, structuré et complexe, avec d'intenses notes de noix et fruits secs grillés.",
+      "fullDescription": "L'Oloroso est le grand vin d'élevage oxydatif du Marco de Jerez. Dès sa classification en cave, il est muté jusqu'à 17% vol. ou plus, un degré alcoolique qui empêche le développement du voile de flor. Ainsi, le vin vieillit en contact direct avec l'air, dans des fûts de chêne américain qui ne sont pas complètement remplis, permettant une lente oxydation contrôlée. Ce processus, qui se développe pendant des années dans le système de criaderas et soleras, produit des vins d'extraordinaire concentration et complexité. Le nom 'Oloroso' fait référence à son arôme intense et pénétrant. Contrairement au Fino, l'Oloroso gagne en corps et concentration avec le temps, pouvant atteindre jusqu'à 22% vol. par évaporation naturelle. Les Olorosos très vieux (VOS, VORS) sont considérés parmi les vins les plus complexes du monde.",
+      "tastingNotes": {
+        "appearance": "Couleur ambre foncé à acajou intense, avec des reflets cuivrés et orangés. Brillant et profond. Larme dense, glycérique et lente, témoignant de son corps et sa concentration. Les très vieux peuvent montrer des tons presque de caramel brûlé.",
+        "nose": "Nez intense, profond et enveloppant. Dominé par les notes de noix, spécialement noix grillée et noix rancio. Fond de fruits secs (noisette, amande grillée), cuir tanné, tabac de pipe, épices (clou de girofle, cannelle), café torréfié et cacao. Dans les Olorosos très vieux apparaissent des notes de vernis noble, encens, dattes et une complexité presque infinie.",
+        "palate": "Attaque sèche mais avec sensation de volume et onctuosité. Corps plein et structuré, le plus puissant des vins generosos secs. Saveur intense de noix et fruits secs grillés, avec des notes de caramel sec, épices et bois noble. Tanins doux mais présents. Finale très longue, chaleureuse et persistante, avec rétro-olfaction de noix et tabac."
+      },
+      "pairings": {
+        "dishes": [
+          "Queue de bœuf braisée",
+          "Joues de porc ibérique au Pedro Ximénez",
+          "Grand gibier (cerf, sanglier)",
+          "Agneau rôti au feu de bois",
+          "Fromages bleus (Cabrales, Roquefort, Stilton)",
+          "Manchego très affiné",
+          "Foie gras avec réduction d'Oloroso",
+          "Champignons de saison (cèpes, trompettes)",
+          "Chocolat noir 70%+",
+          "Fruits secs grillés et caramélisés",
+          "Dattes Medjool"
+        ],
+        "cuisineTechniques": [
+          "Ragoûts et braisés longs",
+          "Rôtis de viandes rouges et gibier",
+          "Réductions et sauces sombres",
+          "Glaçages au jerez",
+          "Confits de viande",
+          "Accords avec chocolat et desserts aux fruits secs"
+        ],
+        "ingredients": [
+          "Viandes rouges et gibier",
+          "Agneau et chevreau",
+          "Porc ibérique",
+          "Champignons et truffes",
+          "Fromages bleus et très affinés",
+          "Chocolat noir",
+          "Fruits secs grillés",
+          "Dattes et figues sèches",
+          "Épices chaudes (cannelle, clou de girofle, noix de muscade)"
+        ]
+      },
+      "serviceNotes": "Servir à température de cave : 14-16°C. Verre large type Bourgogne ou verre de dégustation INAO pour apprécier sa complexité aromatique. L'Oloroso est très stable après ouverture : peut se conserver des mois sans perte significative de qualités. Les Olorosos VOS et VORS peuvent être servis légèrement plus tempérés (16-18°C) et bénéficient d'aération en verre. Excellent comme vin de méditation ou pour clore un repas avec des fromages puissants."
+    },
+    "de": {
+      "name": "Oloroso",
+      "shortDescription": "Trockener Generoso-Wein mit ausschließlich oxidativer Reifung. Kraftvoll, strukturiert und komplex, mit intensiven Noten von Walnuss und gerösteten Nüssen.",
+      "fullDescription": "Oloroso ist der große oxidativ gereifte Wein des Marco de Jerez. Vom Moment seiner Klassifizierung im Keller an wird er auf 17% Vol. oder mehr aufgespritet, ein Alkoholgehalt, der die Entwicklung der Flor verhindert. So reift der Wein in direktem Kontakt mit Luft, in amerikanischen Eichenfässern, die nicht vollständig gefüllt sind, was eine langsame kontrollierte Oxidation ermöglicht. Dieser Prozess, der sich über Jahre im Criaderas- und Soleras-System entwickelt, produziert Weine von außergewöhnlicher Konzentration und Komplexität. Der Name 'Oloroso' bezieht sich auf sein intensives und durchdringendes Aroma. Im Gegensatz zu Fino gewinnt Oloroso mit der Zeit an Körper und Konzentration und kann durch natürliche Verdunstung bis zu 22% Vol. erreichen. Sehr alte Olorosos (VOS, VORS) gelten als einige der komplexesten Weine der Welt.",
+      "tastingNotes": {
+        "appearance": "Dunkle Bernstein- bis intensive Mahagonifarbe, mit kupferfarbenen und orangefarbenen Reflexen. Brillant und tief. Dichte, glycerische und langsame Tränen, die seinen Körper und seine Konzentration zeigen. Sehr alte können fast verbrannte Karamell-Töne zeigen.",
+        "nose": "Intensive, tiefe und umhüllende Nase. Dominiert von Walnussnoten, besonders geröstete und ranzige Walnuss. Hintergrund von Nüssen (Haselnuss, geröstete Mandel), gegerbtes Leder, Pfeifentabak, Gewürze (Nelke, Zimt), gerösteter Kaffee und Kakao. Bei sehr alten Olorosos erscheinen Noten von edlem Lack, Weihrauch, Datteln und eine fast unendliche Komplexität.",
+        "palate": "Trockener Einstieg, aber mit Gefühl von Volumen und Fülle. Voller und strukturierter Körper, der kraftvollste der trockenen Generoso-Weine. Intensiver Geschmack von Walnuss und gerösteten Nüssen, mit Noten von trockenem Karamell, Gewürzen und edlem Holz. Weiche, aber präsente Tannine. Sehr langer, warmer und anhaltender Abgang, mit Nachgeschmack von Walnuss und Tabak."
+      },
+      "pairings": {
+        "dishes": [
+          "Geschmorter Ochsenschwanz",
+          "Iberico-Schweinebäckchen mit Pedro Ximénez",
+          "Großwild (Hirsch, Wildschwein)",
+          "Holzofengebratenes Lamm",
+          "Blauschimmelkäse (Cabrales, Roquefort, Stilton)",
+          "Sehr gereifter Manchego-Käse",
+          "Foie gras mit Oloroso-Reduktion",
+          "Saisonale Pilze (Steinpilze, Trompeten)",
+          "Dunkle Schokolade 70%+",
+          "Geröstete und karamellisierte Nüsse",
+          "Medjool-Datteln"
+        ],
+        "cuisineTechniques": [
+          "Lange Schmor- und Schmorgerichte",
+          "Gebratenes rotes Fleisch und Wild",
+          "Reduktionen und dunkle Saucen",
+          "Sherry-Glasuren",
+          "Fleischconfits",
+          "Paarungen mit Schokolade und Nussdesserts"
+        ],
+        "ingredients": [
+          "Rotes Fleisch und Wild",
+          "Lamm und Zicklein",
+          "Iberico-Schwein",
+          "Pilze und Trüffel",
+          "Blauschimmel- und sehr gereifte Käse",
+          "Dunkle Schokolade",
+          "Geröstete Nüsse",
+          "Datteln und getrocknete Feigen",
+          "Warme Gewürze (Zimt, Nelke, Muskatnuss)"
+        ]
+      },
+      "serviceNotes": "Bei Kellertemperatur servieren: 14-16°C. Breites Burgunder-Glas oder INAO-Verkostungsglas, um seine aromatische Komplexität zu schätzen. Oloroso ist nach dem Öffnen sehr stabil: kann monatelang ohne signifikanten Qualitätsverlust aufbewahrt werden. VOS- und VORS-Olorosos können etwas wärmer serviert werden (16-18°C) und profitieren von Belüftung im Glas. Ausgezeichnet als Meditationswein oder zum Abschluss einer Mahlzeit mit kräftigen Käsen."
+    },
+    "pt": {
+      "name": "Oloroso",
+      "shortDescription": "Vinho generoso seco de criação exclusivamente oxidativa. Potente, estruturado e complexo, com intensas notas de noz e frutos secos torrados.",
+      "fullDescription": "O Oloroso é o grande vinho de criação oxidativa do Marco de Jerez. Desde o momento da sua classificação em adega, é fortificado até 17% vol. ou mais, graduação que impede o desenvolvimento do véu de flor. Assim, o vinho envelhece em contacto direto com o ar, em botas de carvalho americano que não se enchem completamente, permitindo uma lenta oxidação controlada. Este processo, que se desenvolve durante anos no sistema de criaderas e soleras, produz vinhos de extraordinária concentração e complexidade. O nome 'Oloroso' faz referência ao seu intenso e penetrante aroma. Ao contrário do Fino, o Oloroso ganha corpo e concentração com o tempo, podendo alcançar graduações de até 22% vol. por evaporação natural. Os Olorosos muito velhos (VOS, VORS) são considerados entre os vinhos mais complexos do mundo.",
+      "tastingNotes": {
+        "appearance": "Cor âmbar escuro a mogno intenso, com reflexos cúpricos e alaranjados. Brilhante e profundo. Lágrima densa, glicérica e lenta, que evidencia o seu corpo e concentração. Os muito velhos podem mostrar tons quase de caramelo queimado.",
+        "nose": "Nariz intenso, profundo e envolvente. Dominam as notas de noz, especialmente noz torrada e noz rançosa. Fundo de frutos secos (avelã, amêndoa torrada), couro curtido, tabaco de cachimbo, especiarias (cravinho, canela), café torrado e cacau. Em Olorosos muito velhos aparecem notas de verniz nobre, incenso, tâmaras e uma complexidade quase infinita.",
+        "palate": "Entrada seca mas com sensação de volume e untuosidade. Corpo pleno e estruturado, o mais potente dos vinhos generosos secos. Sabor intenso de noz e frutos secos torrados, com notas de caramelo seco, especiarias e madeira nobre. Taninos suaves mas presentes. Final muito longo, quente e persistente, com retrogosto de noz e tabaco."
+      },
+      "pairings": {
+        "dishes": [
+          "Rabo de touro estufado",
+          "Bochechas de porco ibérico ao Pedro Ximénez",
+          "Caça maior (veado, javali)",
+          "Cordeiro assado em forno a lenha",
+          "Queijos azuis (Cabrales, Roquefort, Stilton)",
+          "Queijo Manchego muito curado",
+          "Foie gras com redução de Oloroso",
+          "Cogumelos da época (boletus, trombetas)",
+          "Chocolate negro 70%+",
+          "Frutos secos torrados e caramelizados",
+          "Tâmaras Medjool"
+        ],
+        "cuisineTechniques": [
+          "Estufados e braseados longos",
+          "Assados de carnes vermelhas e caça",
+          "Reduções e molhos escuros",
+          "Glaceados com jerez",
+          "Confitados de carne",
+          "Harmonizações com chocolate e sobremesas de frutos secos"
+        ],
+        "ingredients": [
+          "Carnes vermelhas e caça",
+          "Cordeiro e cabrito",
+          "Porco ibérico",
+          "Cogumelos e trufas",
+          "Queijos azuis e muito curados",
+          "Chocolate negro",
+          "Frutos secos torrados",
+          "Tâmaras e figos secos",
+          "Especiarias quentes (canela, cravinho, noz-moscada)"
+        ]
+      },
+      "serviceNotes": "Servir a temperatura de adega: 14-16°C. Copo amplo tipo Borgonha ou copo de prova INAO para apreciar a sua complexidade aromática. O Oloroso é muito estável após a abertura: pode conservar-se meses sem perda significativa de qualidades. Os Olorosos VOS e VORS podem servir-se ligeiramente mais temperados (16-18°C) e beneficiam de arejamento no copo. Excelente como vinho de meditação ou para fechar uma refeição com queijos potentes."
+    },
+    "it": {
+      "name": "Oloroso",
+      "shortDescription": "Vino generoso secco con invecchiamento esclusivamente ossidativo. Potente, strutturato e complesso, con intense note di noce e frutta secca tostata.",
+      "fullDescription": "L'Oloroso è il grande vino di invecchiamento ossidativo del Marco de Jerez. Dal momento della sua classificazione in cantina, viene fortificato fino al 17% vol. o più, una gradazione che impedisce lo sviluppo del velo di flor. Così, il vino invecchia a contatto diretto con l'aria, in botti di rovere americano che non vengono riempite completamente, permettendo una lenta ossidazione controllata. Questo processo, che si sviluppa per anni nel sistema di criaderas e soleras, produce vini di straordinaria concentrazione e complessità. Il nome 'Oloroso' si riferisce al suo intenso e penetrante aroma. A differenza del Fino, l'Oloroso guadagna corpo e concentrazione con il tempo, potendo raggiungere gradazioni fino al 22% vol. per evaporazione naturale. Gli Olorosos molto vecchi (VOS, VORS) sono considerati tra i vini più complessi del mondo.",
+      "tastingNotes": {
+        "appearance": "Colore ambra scuro a mogano intenso, con riflessi ramati e arancioni. Brillante e profondo. Lacrima densa, glicerica e lenta, che evidenzia il suo corpo e concentrazione. I molto vecchi possono mostrare toni quasi di caramello bruciato.",
+        "nose": "Naso intenso, profondo e avvolgente. Dominano le note di noce, specialmente noce tostata e noce rancio. Fondo di frutta secca (nocciola, mandorla tostata), cuoio conciato, tabacco da pipa, spezie (chiodi di garofano, cannella), caffè tostato e cacao. Negli Olorosos molto vecchi appaiono note di vernice nobile, incenso, datteri e una complessità quasi infinita.",
+        "palate": "Entrata secca ma con sensazione di volume e untuosità. Corpo pieno e strutturato, il più potente dei vini generosos secchi. Sapore intenso di noce e frutta secca tostata, con note di caramello secco, spezie e legno nobile. Tannini morbidi ma presenti. Finale molto lungo, caldo e persistente, con retrogusto di noce e tabacco."
+      },
+      "pairings": {
+        "dishes": [
+          "Coda di bue brasata",
+          "Guance di maiale iberico al Pedro Ximénez",
+          "Selvaggina da pelo (cervo, cinghiale)",
+          "Agnello arrosto al forno a legna",
+          "Formaggi erborinati (Cabrales, Roquefort, Stilton)",
+          "Manchego molto stagionato",
+          "Foie gras con riduzione di Oloroso",
+          "Funghi di stagione (porcini, trombette)",
+          "Cioccolato fondente 70%+",
+          "Frutta secca tostata e caramellata",
+          "Datteri Medjool"
+        ],
+        "cuisineTechniques": [
+          "Stufati e brasati lunghi",
+          "Arrosti di carni rosse e selvaggina",
+          "Riduzioni e salse scure",
+          "Glassature con sherry",
+          "Confits di carne",
+          "Abbinamenti con cioccolato e dessert di frutta secca"
+        ],
+        "ingredients": [
+          "Carni rosse e selvaggina",
+          "Agnello e capretto",
+          "Maiale iberico",
+          "Funghi e tartufi",
+          "Formaggi erborinati e molto stagionati",
+          "Cioccolato fondente",
+          "Frutta secca tostata",
+          "Datteri e fichi secchi",
+          "Spezie calde (cannella, chiodi di garofano, noce moscata)"
+        ]
+      },
+      "serviceNotes": "Servire a temperatura di cantina: 14-16°C. Calice ampio tipo Borgogna o calice da degustazione INAO per apprezzare la sua complessità aromatica. L'Oloroso è molto stabile dopo l'apertura: può conservarsi mesi senza perdita significativa di qualità. Gli Olorosos VOS e VORS possono essere serviti leggermente più temperati (16-18°C) e beneficiano di aerazione nel calice. Eccellente come vino da meditazione o per chiudere un pasto con formaggi potenti."
+    },
+    "zh": {
+      "name": "奥罗索雪莉酒 (Oloroso)",
+      "shortDescription": "完全氧化陈酿的干型加强型葡萄酒。强劲、结构化、复杂,带有强烈的核桃和烤坚果香气。",
+      "fullDescription": "奥罗索是赫雷斯产区伟大的氧化陈酿葡萄酒。从在酒窖分类的那一刻起,它就被加强至17%酒精度或更高,这一酒精度阻止了酒花的发展。因此,葡萄酒在与空气直接接触中陈酿,在未完全装满的美国橡木桶中,允许缓慢的受控氧化。这一过程在克里亚德拉斯和索莱拉系统中持续多年,产生了具有非凡浓度和复杂性的葡萄酒。'奥罗索'这个名字指的是其强烈而穿透的香气。与菲诺不同,奥罗索随着时间的推移获得酒体和浓度,通过自然蒸发可能达到22%的酒精度。非常陈年的奥罗索(VOS、VORS)被认为是世界上最复杂的葡萄酒之一。",
+      "tastingNotes": {
+        "appearance": "深琥珀色至浓郁的红褐色,带有铜色和橙色反光。明亮而深邃。浓稠、甘油状、缓慢的酒泪,显示其酒体和浓度。非常陈年的可能显示出几乎焦糖的色调。",
+        "nose": "强烈、深沉、包裹性的香气。以核桃香气为主,尤其是烤核桃和陈年核桃。坚果(榛子、烤杏仁)、鞣制皮革、烟斗烟草、香料(丁香、肉桂)、烤咖啡和可可的背景。在非常陈年的奥罗索中出现高贵清漆、熏香、椰枣的香气和几乎无限的复杂性。",
+        "palate": "干爽的入口但有体积感和丰满感。饱满而结构化的酒体,是干型加强型葡萄酒中最强劲的。核桃和烤坚果的强烈风味,带有干焦糖、香料和高贵木材的香气。柔和但存在的单宁。非常悠长、温暖、持久的尾韵,带有核桃和烟草的余韵。"
+      },
+      "pairings": {
+        "dishes": [
+          "炖牛尾",
+          "佩德罗-希梅内斯伊比利亚猪颊肉",
+          "大型猎物(鹿肉、野猪)",
+          "柴火烤羊肉",
+          "蓝纹奶酪(卡布拉莱斯、洛克福、斯蒂尔顿)",
+          "非常陈年的曼切戈奶酪",
+          "奥罗索浓缩鹅肝",
+          "时令蘑菇(牛肝菌、号角菇)",
+          "70%+黑巧克力",
+          "烤和焦糖坚果",
+          "梅德约尔椰枣"
+        ],
+        "cuisineTechniques": [
+          "长时间炖煮和焖烧",
+          "红肉和猎物烤制",
+          "浓缩和深色酱汁",
+          "雪莉酒釉",
+          "肉类油封",
+          "巧克力和坚果甜点搭配"
+        ],
+        "ingredients": [
+          "红肉和猎物",
+          "羊肉和小山羊",
+          "伊比利亚猪肉",
+          "蘑菇和松露",
+          "蓝纹和非常陈年的奶酪",
+          "黑巧克力",
+          "烤坚果",
+          "椰枣和干无花果",
+          "温暖香料(肉桂、丁香、肉豆蔻)"
+        ]
+      },
+      "serviceNotes": "在酒窖温度下供应:14-16°C。宽口勃艮第型杯或INAO品鉴杯以欣赏其芳香复杂性。奥罗索在开瓶后非常稳定:可以保存数月而不会显著失去品质。VOS和VORS奥罗索可以稍微温暖一些供应(16-18°C),并受益于在杯中醒酒。作为冥想葡萄酒或用强劲奶酪结束餐食的绝佳选择。"
+    },
+    "ja": {
+      "name": "オロロソ (Oloroso)",
+      "shortDescription": "完全に酸化熟成された辛口酒精強化ワイン。力強く、構造的で複雑、強烈なクルミとローストナッツの香り。",
+      "fullDescription": "オロロソは、ヘレス産区の偉大な酸化熟成ワインです。セラーでの分類の瞬間から、17%アルコール度数以上まで酒精強化され、この度数はフロールの発達を妨げます。したがって、ワインは空気と直接接触して熟成し、完全には満たされていないアメリカンオーク樽で、ゆっくりとした制御された酸化を可能にします。このプロセスは、クリアデラスとソレラシステムで何年にもわたって発展し、並外れた濃度と複雑さのワインを生み出します。'オロロソ'という名前は、その強烈で貫通する香りを指します。フィノとは異なり、オロロソは時間とともにボディと濃度を増し、自然蒸発により最大22%のアルコール度数に達する可能性があります。非常に古いオロロソ(VOS、VORS)は、世界で最も複雑なワインの一つと考えられています。",
+      "tastingNotes": {
+        "appearance": "濃い琥珀色から濃いマホガニー色、銅色とオレンジ色の反射。輝きがあり深い。濃く、グリセリン質で遅い涙で、そのボディと濃度を示す。非常に古いものは、ほとんど焦げたキャラメルの色調を示すことがある。",
+        "nose": "強烈で、深く、包み込むような香り。クルミの香りが支配的、特にローストクルミとランシオクルミ。ナッツ(ヘーゼルナッツ、ローストアーモンド)、なめし革、パイプタバコ、スパイス(クローブ、シナモン)、ローストコーヒー、カカオの背景。非常に古いオロロソでは、高貴なニス、お香、ナツメヤシの香りとほぼ無限の複雑さが現れる。",
+        "palate": "辛口のアタックだが、ボリューム感と豊満さの感覚。フルで構造的なボディ、辛口酒精強化ワインの中で最も力強い。クルミとローストナッツの強烈な風味、ドライキャラメル、スパイス、高貴な木材の香り。柔らかいが存在感のあるタンニン。非常に長く、温かく、持続的なフィニッシュ、クルミとタバコの余韻。"
+      },
+      "pairings": {
+        "dishes": [
+          "牛テールの煮込み",
+          "ペドロ・ヒメネスのイベリコ豚頬肉",
+          "大型ジビエ(鹿肉、イノシシ)",
+          "薪窯ローストラム",
+          "ブルーチーズ(カブラレス、ロックフォール、スティルトン)",
+          "非常に熟成したマンチェゴチーズ",
+          "オロロソ還元フォアグラ",
+          "季節のキノコ(ポルチーニ、トランペット)",
+          "ダークチョコレート70%+",
+          "ローストとキャラメリゼナッツ",
+          "メジュールデーツ"
+        ],
+        "cuisineTechniques": [
+          "長時間の煮込みと蒸し焼き",
+          "赤身肉とジビエのロースト",
+          "還元と濃いソース",
+          "シェリーグレーズ",
+          "肉のコンフィ",
+          "チョコレートとナッツデザートのペアリング"
+        ],
+        "ingredients": [
+          "赤身肉とジビエ",
+          "ラムと子ヤギ",
+          "イベリコ豚",
+          "キノコとトリュフ",
+          "ブルーチーズと非常に熟成したチーズ",
+          "ダークチョコレート",
+          "ローストナッツ",
+          "ナツメヤシと乾燥イチジク",
+          "温かいスパイス(シナモン、クローブ、ナツメグ)"
+        ]
+      },
+      "serviceNotes": "セラー温度で提供:14〜16°C。幅広いブルゴーニュタイプのグラスまたはINAO試飲グラスで、その芳香の複雑さを味わう。オロロソは開栓後非常に安定:品質の大幅な損失なしに数ヶ月保存可能。VOSおよびVORSオロロソはやや温かく提供でき(16〜18°C)、グラスでの空気接触から恩恵を受ける。瞑想ワインとして、または力強いチーズで食事を締めくくるのに最適。"
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 17,
+      "max": 22,
+      "typical": 18
+    },
+    "residualSugar": {
+      "category": "dry",
+      "gPerLiter": {
+        "min": 0,
+        "max": 4
+      }
+    },
+    "agingType": "oxidative",
+    "minimumAging": "2 años (mínimo legal); calidad comercial típicamente 8+ años",
+    "grapeVarieties": ["Palomino Fino"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 14,
+      "max": 16,
+      "ideal": 15
+    },
+    "glassType": "Copa amplia tipo Borgoña o copa de cata INAO/ISO",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Meses a temperatura ambiente; prácticamente indefinido"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T18:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/oloroso",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440003",
+      "550e8400-e29b-41d4-a716-446655440005",
+      "550e8400-e29b-41d4-a716-446655440008",
+      "550e8400-e29b-41d4-a716-446655440011"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": false,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

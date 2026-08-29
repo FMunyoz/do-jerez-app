@@ -1,0 +1,443 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440003",
+  "slug": "amontillado",
+  "category": "sherry",
+  "type": "amontillado",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Amontillado",
+      "shortDescription": "Vino generoso seco de doble crianza: primero biológica bajo velo de flor, después oxidativa. Combina la finura del Fino con la complejidad de la oxidación.",
+      "fullDescription": "El Amontillado representa uno de los estilos más fascinantes y complejos del Marco de Jerez. Su nombre deriva de Montilla (Córdoba), región con la que comparte tradición vinícola, aunque el auténtico Amontillado solo puede elaborarse en el Marco de Jerez. Su singularidad reside en su doble crianza: comienza su vida como un Fino, bajo velo de flor, desarrollando las características notas almendradas y la finura de la crianza biológica. Posteriormente, ya sea por decisión del capataz o por pérdida natural del velo, el vino se encabeza hasta 17-17,5% vol. y continúa su envejecimiento en contacto con el aire (crianza oxidativa). Esta combinación única produce un vino que conserva la elegancia punzante del Fino en nariz, pero desarrolla en boca la estructura, profundidad y notas de frutos secos tostados propias de la oxidación. Los Amontillados muy viejos (VOS, VORS) alcanzan niveles de complejidad extraordinarios.",
+      "tastingNotes": {
+        "appearance": "Color ámbar dorado, desde tonos topacio en los más jóvenes hasta ámbar oscuro con ribetes caoba en los muy viejos. Brillante y limpio. Lágrima más densa y glicérica que el Fino, evidenciando mayor cuerpo y concentración.",
+        "nose": "Nariz compleja y evolutiva. Primera impresión punzante heredada de la crianza biológica: almendra, avellana, notas etéreas. Segundo plano de crianza oxidativa: nuez, tabaco rubio, caramelo tostado, especias dulces (canela, vainilla). En Amontillados viejos aparecen notas de cuero, barniz noble, frutos secos tostados y un característico aroma a 'solera antigua'.",
+        "palate": "Entrada seca y elegante, con acidez viva que aporta frescura. Cuerpo medio-alto, más estructurado que el Fino. Sabor complejo donde conviven la almendra amarga, la avellana tostada, el caramelo seco y un punto salino. Final largo y persistente, con retrogusto de frutos secos y madera noble. Equilibrio magistral entre frescura y profundidad."
+      },
+      "pairings": {
+        "dishes": [
+          "Consomé de ave con jerez",
+          "Sopa de almendras",
+          "Foie gras mi-cuit",
+          "Jamón ibérico de bellota (piezas con más curación)",
+          "Quesos curados de oveja (Manchego, Zamorano)",
+          "Pollo asado con hierbas",
+          "Codornices escabechadas",
+          "Setas salteadas (boletus, níscalos)",
+          "Risotto de setas porcini",
+          "Atún rojo en tataki",
+          "Anchoas del Cantábrico"
+        ],
+        "cuisineTechniques": [
+          "Asados de aves y carnes blancas",
+          "Escabeches tradicionales",
+          "Reducciones y salsas con jerez",
+          "Salteados de setas y hongos",
+          "Confitados a baja temperatura",
+          "Ahumados suaves"
+        ],
+        "ingredients": [
+          "Aves de corral y caza menor",
+          "Setas y hongos silvestres",
+          "Frutos secos (almendras, avellanas, nueces)",
+          "Jamón ibérico curado",
+          "Quesos curados de oveja",
+          "Foie gras",
+          "Anchoas y salazones",
+          "Azafrán",
+          "Trufa negra"
+        ]
+      },
+      "serviceNotes": "Servir fresco pero no frío: 12-14°C para apreciar toda su complejidad aromática. Copa de vino blanco amplia o copa tipo INAO. El Amontillado es mucho más estable que el Fino tras la apertura: puede conservarse varias semanas bien tapado. Los Amontillados VOS y VORS pueden servirse ligeramente más templados (14-16°C) y benefician de unos minutos de aireación en copa. Excelente para maridajes gastronómicos complejos."
+    },
+    "en": {
+      "name": "Amontillado",
+      "shortDescription": "Dry generoso wine with double aging: first biological under flor, then oxidative. Combines the finesse of Fino with the complexity of oxidation.",
+      "fullDescription": "Amontillado represents one of the most fascinating and complex styles of the Marco de Jerez. Its name derives from Montilla (Córdoba), a region with which it shares winemaking tradition, although authentic Amontillado can only be produced in the Marco de Jerez. Its uniqueness lies in its double aging: it begins life as a Fino, under flor, developing the characteristic almond notes and finesse of biological aging. Subsequently, either by decision of the cellar master or by natural loss of the veil, the wine is fortified to 17-17.5% ABV and continues its aging in contact with air (oxidative aging). This unique combination produces a wine that retains the pungent elegance of Fino on the nose, but develops on the palate the structure, depth and toasted nut notes characteristic of oxidation. Very old Amontillados (VOS, VORS) reach extraordinary levels of complexity.",
+      "tastingNotes": {
+        "appearance": "Golden amber color, from topaz tones in younger wines to dark amber with mahogany edges in very old ones. Bright and clean. Tears denser and more glyceric than Fino, evidencing greater body and concentration.",
+        "nose": "Complex and evolving nose. First pungent impression inherited from biological aging: almond, hazelnut, ethereal notes. Second layer of oxidative aging: walnut, blonde tobacco, toasted caramel, sweet spices (cinnamon, vanilla). In old Amontillados appear notes of leather, noble varnish, toasted nuts and a characteristic 'old solera' aroma.",
+        "palate": "Dry and elegant entry, with lively acidity providing freshness. Medium-high body, more structured than Fino. Complex flavor where bitter almond, toasted hazelnut, dry caramel and a saline point coexist. Long and persistent finish, with aftertaste of nuts and noble wood. Masterful balance between freshness and depth."
+      },
+      "pairings": {
+        "dishes": [
+          "Poultry consommé with sherry",
+          "Almond soup",
+          "Mi-cuit foie gras",
+          "Acorn-fed Iberian ham (longer-cured pieces)",
+          "Aged sheep cheeses (Manchego, Zamorano)",
+          "Roasted chicken with herbs",
+          "Pickled quail",
+          "Sautéed mushrooms (porcini, chanterelles)",
+          "Porcini mushroom risotto",
+          "Bluefin tuna tataki",
+          "Cantabrian anchovies"
+        ],
+        "cuisineTechniques": [
+          "Roasted poultry and white meats",
+          "Traditional escabeches",
+          "Reductions and sauces with sherry",
+          "Sautéed mushrooms and fungi",
+          "Low-temperature confits",
+          "Light smoking"
+        ],
+        "ingredients": [
+          "Poultry and small game",
+          "Wild mushrooms and fungi",
+          "Nuts (almonds, hazelnuts, walnuts)",
+          "Cured Iberian ham",
+          "Aged sheep cheeses",
+          "Foie gras",
+          "Anchovies and cured fish",
+          "Saffron",
+          "Black truffle"
+        ]
+      },
+      "serviceNotes": "Serve cool but not cold: 12-14°C to appreciate all its aromatic complexity. Wide white wine glass or INAO-type glass. Amontillado is much more stable than Fino after opening: can be kept for several weeks well sealed. VOS and VORS Amontillados can be served slightly warmer (14-16°C) and benefit from a few minutes of aeration in the glass. Excellent for complex gastronomic pairings."
+    },
+    "fr": {
+      "name": "Amontillado",
+      "shortDescription": "Vin generoso sec à double élevage : d'abord biologique sous voile de flor, puis oxydatif. Combine la finesse du Fino avec la complexité de l'oxydation.",
+      "fullDescription": "L'Amontillado représente l'un des styles les plus fascinants et complexes du Marco de Jerez. Son nom dérive de Montilla (Cordoue), région avec laquelle il partage une tradition vinicole, bien que l'authentique Amontillado ne puisse être élaboré que dans le Marco de Jerez. Sa singularité réside dans son double élevage : il commence sa vie comme un Fino, sous voile de flor, développant les notes d'amande caractéristiques et la finesse de l'élevage biologique. Ensuite, soit par décision du maître de chai, soit par perte naturelle du voile, le vin est muté jusqu'à 17-17,5% vol. et continue son vieillissement au contact de l'air (élevage oxydatif). Cette combinaison unique produit un vin qui conserve l'élégance piquante du Fino au nez, mais développe en bouche la structure, la profondeur et les notes de fruits secs grillés propres à l'oxydation. Les Amontillados très vieux (VOS, VORS) atteignent des niveaux de complexité extraordinaires.",
+      "tastingNotes": {
+        "appearance": "Couleur ambre doré, des tons topaze dans les plus jeunes jusqu'à l'ambre foncé avec des bords acajou dans les très vieux. Brillant et propre. Larme plus dense et glycérique que le Fino, témoignant d'un corps et d'une concentration supérieurs.",
+        "nose": "Nez complexe et évolutif. Première impression piquante héritée de l'élevage biologique : amande, noisette, notes éthérées. Second plan d'élevage oxydatif : noix, tabac blond, caramel grillé, épices douces (cannelle, vanille). Dans les Amontillados vieux apparaissent des notes de cuir, vernis noble, fruits secs grillés et un arôme caractéristique de 'vieille solera'.",
+        "palate": "Attaque sèche et élégante, avec une acidité vive apportant de la fraîcheur. Corps moyen-élevé, plus structuré que le Fino. Saveur complexe où coexistent l'amande amère, la noisette grillée, le caramel sec et une pointe saline. Finale longue et persistante, avec rétro-olfaction de fruits secs et bois noble. Équilibre magistral entre fraîcheur et profondeur."
+      },
+      "pairings": {
+        "dishes": [
+          "Consommé de volaille au jerez",
+          "Soupe d'amandes",
+          "Foie gras mi-cuit",
+          "Jambon ibérique de bellota (pièces plus affinées)",
+          "Fromages de brebis affinés (Manchego, Zamorano)",
+          "Poulet rôti aux herbes",
+          "Cailles en escabèche",
+          "Champignons sautés (cèpes, girolles)",
+          "Risotto aux cèpes",
+          "Tataki de thon rouge",
+          "Anchois de Cantabrie"
+        ],
+        "cuisineTechniques": [
+          "Rôtis de volaille et viandes blanches",
+          "Escabèches traditionnels",
+          "Réductions et sauces au jerez",
+          "Sautés de champignons",
+          "Confits à basse température",
+          "Fumages légers"
+        ],
+        "ingredients": [
+          "Volaille et petit gibier",
+          "Champignons sauvages",
+          "Fruits secs (amandes, noisettes, noix)",
+          "Jambon ibérique affiné",
+          "Fromages de brebis affinés",
+          "Foie gras",
+          "Anchois et salaisons",
+          "Safran",
+          "Truffe noire"
+        ]
+      },
+      "serviceNotes": "Servir frais mais pas froid : 12-14°C pour apprécier toute sa complexité aromatique. Verre à vin blanc large ou verre type INAO. L'Amontillado est beaucoup plus stable que le Fino après ouverture : peut se conserver plusieurs semaines bien bouché. Les Amontillados VOS et VORS peuvent être servis légèrement plus tempérés (14-16°C) et bénéficient de quelques minutes d'aération en verre. Excellent pour des accords gastronomiques complexes."
+    },
+    "de": {
+      "name": "Amontillado",
+      "shortDescription": "Trockener Generoso-Wein mit doppelter Reifung: erst biologisch unter Flor, dann oxidativ. Kombiniert die Finesse des Fino mit der Komplexität der Oxidation.",
+      "fullDescription": "Amontillado repräsentiert einen der faszinierendsten und komplexesten Stile des Marco de Jerez. Sein Name leitet sich von Montilla (Córdoba) ab, einer Region, mit der er die Weinbautradition teilt, obwohl authentischer Amontillado nur im Marco de Jerez hergestellt werden kann. Seine Einzigartigkeit liegt in seiner doppelten Reifung: Er beginnt sein Leben als Fino, unter Flor, und entwickelt die charakteristischen Mandelnoten und die Finesse der biologischen Reifung. Anschließend wird der Wein, entweder durch Entscheidung des Kellermeisters oder durch natürlichen Verlust des Schleiers, auf 17-17,5% Vol. aufgespritet und setzt seine Reifung im Kontakt mit Luft fort (oxidative Reifung). Diese einzigartige Kombination erzeugt einen Wein, der die stechende Eleganz des Fino in der Nase behält, aber am Gaumen die Struktur, Tiefe und gerösteten Nussnoten entwickelt, die für die Oxidation charakteristisch sind. Sehr alte Amontillados (VOS, VORS) erreichen außergewöhnliche Komplexitätsniveaus.",
+      "tastingNotes": {
+        "appearance": "Goldene Bernsteinfarbe, von Topastönen bei jüngeren Weinen bis zu dunklem Bernstein mit Mahagonikanten bei sehr alten. Brillant und klar. Tränen dichter und glycerischer als Fino, was größeren Körper und Konzentration zeigt.",
+        "nose": "Komplexe und sich entwickelnde Nase. Erster stechender Eindruck, geerbt von der biologischen Reifung: Mandel, Haselnuss, ätherische Noten. Zweite Ebene der oxidativen Reifung: Walnuss, blonder Tabak, geröstetes Karamell, süße Gewürze (Zimt, Vanille). Bei alten Amontillados erscheinen Noten von Leder, edlem Lack, gerösteten Nüssen und ein charakteristisches 'alte Solera'-Aroma.",
+        "palate": "Trockener und eleganter Einstieg, mit lebhafter Säure, die Frische bringt. Mittelhoher Körper, strukturierter als Fino. Komplexer Geschmack, wo bittere Mandel, geröstete Haselnuss, trockenes Karamell und ein salziger Punkt koexistieren. Langer und anhaltender Abgang, mit Nachgeschmack von Nüssen und edlem Holz. Meisterliches Gleichgewicht zwischen Frische und Tiefe."
+      },
+      "pairings": {
+        "dishes": [
+          "Geflügelconsommé mit Sherry",
+          "Mandelsuppe",
+          "Mi-cuit Foie gras",
+          "Eichelmast-Iberico-Schinken (länger gereift)",
+          "Gereifte Schafskäse (Manchego, Zamorano)",
+          "Gebratenes Hähnchen mit Kräutern",
+          "Eingelegte Wachteln",
+          "Sautierte Pilze (Steinpilze, Pfifferlinge)",
+          "Steinpilz-Risotto",
+          "Blauflossen-Thunfisch-Tataki",
+          "Kantabrische Sardellen"
+        ],
+        "cuisineTechniques": [
+          "Gebratenes Geflügel und weißes Fleisch",
+          "Traditionelle Escabeches",
+          "Reduktionen und Saucen mit Sherry",
+          "Sautierte Pilze",
+          "Niedrigtemperatur-Confits",
+          "Leichtes Räuchern"
+        ],
+        "ingredients": [
+          "Geflügel und Kleinwild",
+          "Wildpilze",
+          "Nüsse (Mandeln, Haselnüsse, Walnüsse)",
+          "Gereifter Iberico-Schinken",
+          "Gereifte Schafskäse",
+          "Foie gras",
+          "Sardellen und gepökelter Fisch",
+          "Safran",
+          "Schwarze Trüffel"
+        ]
+      },
+      "serviceNotes": "Kühl aber nicht kalt servieren: 12-14°C, um die gesamte aromatische Komplexität zu schätzen. Breites Weißweinglas oder INAO-Glas. Amontillado ist viel stabiler als Fino nach dem Öffnen: kann mehrere Wochen gut verschlossen aufbewahrt werden. VOS- und VORS-Amontillados können etwas wärmer serviert werden (14-16°C) und profitieren von einigen Minuten Belüftung im Glas. Ausgezeichnet für komplexe gastronomische Paarungen."
+    },
+    "pt": {
+      "name": "Amontillado",
+      "shortDescription": "Vinho generoso seco de dupla criação: primeiro biológica sob véu de flor, depois oxidativa. Combina a finura do Fino com a complexidade da oxidação.",
+      "fullDescription": "O Amontillado representa um dos estilos mais fascinantes e complexos do Marco de Jerez. O seu nome deriva de Montilla (Córdoba), região com a qual partilha tradição vinícola, embora o autêntico Amontillado só possa ser elaborado no Marco de Jerez. A sua singularidade reside na sua dupla criação: começa a sua vida como um Fino, sob véu de flor, desenvolvendo as características notas amendoadas e a finura da criação biológica. Posteriormente, seja por decisão do capataz ou por perda natural do véu, o vinho é fortificado até 17-17,5% vol. e continua o seu envelhecimento em contacto com o ar (criação oxidativa). Esta combinação única produz um vinho que conserva a elegância pungente do Fino no nariz, mas desenvolve na boca a estrutura, profundidade e notas de frutos secos torrados próprias da oxidação. Os Amontillados muito velhos (VOS, VORS) alcançam níveis de complexidade extraordinários.",
+      "tastingNotes": {
+        "appearance": "Cor âmbar dourado, desde tons topázio nos mais jovens até âmbar escuro com rebordes mogno nos muito velhos. Brilhante e limpo. Lágrima mais densa e glicérica que o Fino, evidenciando maior corpo e concentração.",
+        "nose": "Nariz complexo e evolutivo. Primeira impressão pungente herdada da criação biológica: amêndoa, avelã, notas etéreas. Segundo plano de criação oxidativa: noz, tabaco louro, caramelo torrado, especiarias doces (canela, baunilha). Em Amontillados velhos aparecem notas de couro, verniz nobre, frutos secos torrados e um característico aroma a 'solera antiga'.",
+        "palate": "Entrada seca e elegante, com acidez viva que aporta frescura. Corpo médio-alto, mais estruturado que o Fino. Sabor complexo onde convivem a amêndoa amarga, a avelã torrada, o caramelo seco e um ponto salino. Final longo e persistente, com retrogosto de frutos secos e madeira nobre. Equilíbrio magistral entre frescura e profundidade."
+      },
+      "pairings": {
+        "dishes": [
+          "Consomé de ave com jerez",
+          "Sopa de amêndoas",
+          "Foie gras mi-cuit",
+          "Presunto ibérico de bolota (peças com mais cura)",
+          "Queijos curados de ovelha (Manchego, Zamorano)",
+          "Frango assado com ervas",
+          "Codornizes em escabeche",
+          "Cogumelos salteados (boletus, níscalos)",
+          "Risotto de cogumelos porcini",
+          "Atum rabilho em tataki",
+          "Anchovas da Cantábria"
+        ],
+        "cuisineTechniques": [
+          "Assados de aves e carnes brancas",
+          "Escabeches tradicionais",
+          "Reduções e molhos com jerez",
+          "Salteados de cogumelos",
+          "Confitados a baixa temperatura",
+          "Fumados suaves"
+        ],
+        "ingredients": [
+          "Aves de capoeira e caça menor",
+          "Cogumelos silvestres",
+          "Frutos secos (amêndoas, avelãs, nozes)",
+          "Presunto ibérico curado",
+          "Queijos curados de ovelha",
+          "Foie gras",
+          "Anchovas e salgados",
+          "Açafrão",
+          "Trufa negra"
+        ]
+      },
+      "serviceNotes": "Servir fresco mas não frio: 12-14°C para apreciar toda a sua complexidade aromática. Copo de vinho branco amplo ou copo tipo INAO. O Amontillado é muito mais estável que o Fino após a abertura: pode conservar-se várias semanas bem tapado. Os Amontillados VOS e VORS podem servir-se ligeiramente mais temperados (14-16°C) e beneficiam de alguns minutos de arejamento no copo. Excelente para harmonizações gastronómicas complexas."
+    },
+    "it": {
+      "name": "Amontillado",
+      "shortDescription": "Vino generoso secco a doppio invecchiamento: prima biologico sotto velo di flor, poi ossidativo. Combina la finezza del Fino con la complessità dell'ossidazione.",
+      "fullDescription": "L'Amontillado rappresenta uno degli stili più affascinanti e complessi del Marco de Jerez. Il suo nome deriva da Montilla (Córdoba), regione con cui condivide la tradizione enologica, sebbene l'autentico Amontillado possa essere elaborato solo nel Marco de Jerez. La sua unicità risiede nel suo doppio invecchiamento: inizia la sua vita come un Fino, sotto velo di flor, sviluppando le caratteristiche note di mandorla e la finezza dell'invecchiamento biologico. Successivamente, sia per decisione del cantiniere che per perdita naturale del velo, il vino viene fortificato fino al 17-17,5% vol. e continua il suo invecchiamento a contatto con l'aria (invecchiamento ossidativo). Questa combinazione unica produce un vino che conserva l'eleganza pungente del Fino al naso, ma sviluppa al palato la struttura, profondità e note di frutta secca tostata proprie dell'ossidazione. Gli Amontillados molto vecchi (VOS, VORS) raggiungono livelli di complessità straordinari.",
+      "tastingNotes": {
+        "appearance": "Colore ambra dorato, da toni topazio nei più giovani fino ad ambra scuro con bordi mogano nei molto vecchi. Brillante e pulito. Lacrima più densa e glicerica del Fino, evidenziando maggiore corpo e concentrazione.",
+        "nose": "Naso complesso ed evolutivo. Prima impressione pungente ereditata dall'invecchiamento biologico: mandorla, nocciola, note eteree. Secondo piano di invecchiamento ossidativo: noce, tabacco biondo, caramello tostato, spezie dolci (cannella, vaniglia). Negli Amontillados vecchi appaiono note di cuoio, vernice nobile, frutta secca tostata e un caratteristico aroma di 'vecchia solera'.",
+        "palate": "Entrata secca ed elegante, con acidità viva che apporta freschezza. Corpo medio-alto, più strutturato del Fino. Sapore complesso dove convivono la mandorla amara, la nocciola tostata, il caramello secco e un punto salino. Finale lungo e persistente, con retrogusto di frutta secca e legno nobile. Equilibrio magistrale tra freschezza e profondità."
+      },
+      "pairings": {
+        "dishes": [
+          "Consommé di pollame con sherry",
+          "Zuppa di mandorle",
+          "Foie gras mi-cuit",
+          "Prosciutto iberico di bellota (pezzi più stagionati)",
+          "Formaggi stagionati di pecora (Manchego, Zamorano)",
+          "Pollo arrosto alle erbe",
+          "Quaglie in escabeche",
+          "Funghi saltati (porcini, finferli)",
+          "Risotto ai funghi porcini",
+          "Tataki di tonno rosso",
+          "Acciughe della Cantabria"
+        ],
+        "cuisineTechniques": [
+          "Arrosti di pollame e carni bianche",
+          "Escabeche tradizionali",
+          "Riduzioni e salse con sherry",
+          "Saltati di funghi",
+          "Confits a bassa temperatura",
+          "Affumicature leggere"
+        ],
+        "ingredients": [
+          "Pollame e piccola selvaggina",
+          "Funghi selvatici",
+          "Frutta secca (mandorle, nocciole, noci)",
+          "Prosciutto iberico stagionato",
+          "Formaggi stagionati di pecora",
+          "Foie gras",
+          "Acciughe e salumi di pesce",
+          "Zafferano",
+          "Tartufo nero"
+        ]
+      },
+      "serviceNotes": "Servire fresco ma non freddo: 12-14°C per apprezzare tutta la sua complessità aromatica. Calice da vino bianco ampio o calice tipo INAO. L'Amontillado è molto più stabile del Fino dopo l'apertura: può conservarsi diverse settimane ben tappato. Gli Amontillados VOS e VORS possono essere serviti leggermente più temperati (14-16°C) e beneficiano di alcuni minuti di aerazione nel calice. Eccellente per abbinamenti gastronomici complessi."
+    },
+    "zh": {
+      "name": "阿蒙提亚多雪莉酒 (Amontillado)",
+      "shortDescription": "双重陈酿的干型加强型葡萄酒:先在酒花下生物陈酿,然后氧化陈酿。结合了菲诺的细腻与氧化的复杂性。",
+      "fullDescription": "阿蒙提亚多代表了赫雷斯产区最迷人和复杂的风格之一。其名称源自蒙蒂利亚(科尔多瓦),与之共享酿酒传统的地区,尽管正宗的阿蒙提亚多只能在赫雷斯产区生产。其独特性在于双重陈酿:它以菲诺的身份开始生命,在酒花下发展出特征性的杏仁香气和生物陈酿的细腻。随后,无论是通过酒窖大师的决定还是酒花的自然消失,葡萄酒被加强至17-17.5%酒精度,并继续在与空气接触中陈酿(氧化陈酿)。这种独特的组合产生了一种葡萄酒,在香气上保留了菲诺的刺激性优雅,但在口感上发展出氧化特有的结构、深度和烤坚果香气。非常陈年的阿蒙提亚多(VOS、VORS)达到了非凡的复杂性水平。",
+      "tastingNotes": {
+        "appearance": "金色琥珀色,从年轻酒款的黄玉色调到非常陈年酒款的深琥珀色带红褐色边缘。明亮清澈。酒泪比菲诺更浓稠、更甘油状,显示出更大的酒体和浓度。",
+        "nose": "复杂而演变的香气。第一印象是从生物陈酿继承的刺激性:杏仁、榛子、飘逸的香气。第二层是氧化陈酿:核桃、金色烟草、烤焦糖、甜香料(肉桂、香草)。在陈年阿蒙提亚多中出现皮革、高贵清漆、烤坚果的香气和特征性的'古老索莱拉'香气。",
+        "palate": "干爽优雅的入口,活泼的酸度带来清新感。中高酒体,比菲诺更有结构。复杂的风味,苦杏仁、烤榛子、干焦糖和咸味共存。悠长持久的尾韵,带有坚果和高贵木材的余韵。清新与深度之间的完美平衡。"
+      },
+      "pairings": {
+        "dishes": [
+          "雪莉酒禽肉清汤",
+          "杏仁汤",
+          "半熟鹅肝",
+          "橡果喂养伊比利亚火腿(更长熟成)",
+          "陈年绵羊奶酪(曼切戈、萨莫拉诺)",
+          "香草烤鸡",
+          "腌渍鹌鹑",
+          "炒蘑菇(牛肝菌、鸡油菌)",
+          "牛肝菌意大利调味饭",
+          "蓝鳍金枪鱼他他基",
+          "坎塔布里亚凤尾鱼"
+        ],
+        "cuisineTechniques": [
+          "烤禽肉和白肉",
+          "传统腌渍",
+          "雪莉酒浓缩酱汁",
+          "炒蘑菇",
+          "低温油封",
+          "轻度熏制"
+        ],
+        "ingredients": [
+          "家禽和小型猎物",
+          "野生蘑菇",
+          "坚果(杏仁、榛子、核桃)",
+          "熟成伊比利亚火腿",
+          "陈年绵羊奶酪",
+          "鹅肝",
+          "凤尾鱼和腌鱼",
+          "藏红花",
+          "黑松露"
+        ]
+      },
+      "serviceNotes": "凉爽但不冰冷地供应:12-14°C以欣赏其全部芳香复杂性。宽口白葡萄酒杯或INAO型杯。阿蒙提亚多在开瓶后比菲诺稳定得多:密封良好可保存数周。VOS和VORS阿蒙提亚多可以稍微温暖一些供应(14-16°C),并受益于在杯中醒酒几分钟。非常适合复杂的美食搭配。"
+    },
+    "ja": {
+      "name": "アモンティリャード (Amontillado)",
+      "shortDescription": "二重熟成の辛口酒精強化ワイン:最初はフロールの下で生物学的熟成、その後酸化熟成。フィノの繊細さと酸化の複雑さを組み合わせる。",
+      "fullDescription": "アモンティリャードは、ヘレス産区の最も魅力的で複雑なスタイルの一つです。その名前はモンティーリャ(コルドバ)に由来し、ワイン造りの伝統を共有する地域ですが、本物のアモンティリャードはヘレス産区でのみ生産できます。その独自性は二重熟成にあります:フィノとして生命を始め、フロールの下で特徴的なアーモンドの香りと生物学的熟成の繊細さを発展させます。その後、セラーマスターの決定またはベールの自然な消失により、ワインは17〜17.5%のアルコール度数まで酒精強化され、空気との接触で熟成を続けます(酸化熟成)。この独特な組み合わせにより、香りではフィノの刺激的な優雅さを保ちながら、口当たりでは酸化特有の構造、深み、ローストナッツの香りを発展させるワインが生まれます。非常に古いアモンティリャード(VOS、VORS)は並外れた複雑さのレベルに達します。",
+      "tastingNotes": {
+        "appearance": "金色の琥珀色、若いワインのトパーズ色調から非常に古いワインの濃い琥珀色とマホガニーの縁まで。輝きがあり澄んでいる。フィノよりも濃く、グリセリン質の涙で、より大きなボディと濃度を示す。",
+        "nose": "複雑で進化する香り。生物学的熟成から受け継いだ最初の刺激的な印象:アーモンド、ヘーゼルナッツ、エーテル的な香り。酸化熟成の第二層:クルミ、ブロンドタバコ、ローストキャラメル、甘いスパイス(シナモン、バニラ)。古いアモンティリャードでは、革、高貴なニス、ローストナッツの香りと特徴的な'古いソレラ'の香りが現れる。",
+        "palate": "辛口でエレガントなアタック、活発な酸味が爽やかさをもたらす。中〜高ボディ、フィノよりも構造的。苦いアーモンド、ローストヘーゼルナッツ、ドライキャラメル、塩味が共存する複雑な風味。長く持続的なフィニッシュ、ナッツと高貴な木材の余韻。爽やかさと深みの完璧なバランス。"
+      },
+      "pairings": {
+        "dishes": [
+          "シェリー入り鶏肉コンソメ",
+          "アーモンドスープ",
+          "ミキュイフォアグラ",
+          "ドングリ飼育イベリコハム(長期熟成)",
+          "熟成羊チーズ(マンチェゴ、サモラーノ)",
+          "ハーブローストチキン",
+          "ウズラのエスカベッシュ",
+          "ソテーキノコ(ポルチーニ、シャンテレル)",
+          "ポルチーニリゾット",
+          "本マグロのタタキ",
+          "カンタブリア産アンチョビ"
+        ],
+        "cuisineTechniques": [
+          "鶏肉と白身肉のロースト",
+          "伝統的なエスカベッシュ",
+          "シェリー還元ソース",
+          "キノコのソテー",
+          "低温コンフィ",
+          "軽い燻製"
+        ],
+        "ingredients": [
+          "家禽と小型ジビエ",
+          "野生キノコ",
+          "ナッツ(アーモンド、ヘーゼルナッツ、クルミ)",
+          "熟成イベリコハム",
+          "熟成羊チーズ",
+          "フォアグラ",
+          "アンチョビと塩漬け魚",
+          "サフラン",
+          "黒トリュフ"
+        ]
+      },
+      "serviceNotes": "冷やして、しかし冷たすぎずに提供:12〜14°Cで全ての芳香の複雑さを味わう。幅広い白ワイングラスまたはINAOタイプのグラス。アモンティリャードは開栓後フィノよりもはるかに安定:密閉すれば数週間保存可能。VOSおよびVORSアモンティリャードはやや温かく提供でき(14〜16°C)、グラスで数分間の空気接触から恩恵を受ける。複雑な美食ペアリングに最適。"
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 16,
+      "max": 22,
+      "typical": 18
+    },
+    "residualSugar": {
+      "category": "dry",
+      "gPerLiter": {
+        "min": 0,
+        "max": 4
+      }
+    },
+    "agingType": "mixed",
+    "minimumAging": "Crianza biológica inicial + crianza oxidativa posterior (total variable, generalmente 8+ años para calidad comercial)",
+    "grapeVarieties": ["Palomino Fino"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 12,
+      "max": 14,
+      "ideal": 13
+    },
+    "glassType": "Copa de vino blanco amplia o copa tipo INAO/ISO",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Varias semanas a temperatura ambiente; meses si se refrigera"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T17:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/amontillado",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440001",
+      "550e8400-e29b-41d4-a716-446655440004",
+      "550e8400-e29b-41d4-a716-446655440005",
+      "550e8400-e29b-41d4-a716-446655440011"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": true,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

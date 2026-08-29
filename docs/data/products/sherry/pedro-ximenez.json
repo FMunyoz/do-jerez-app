@@ -1,0 +1,442 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440006",
+  "slug": "pedro-ximenez",
+  "category": "sherry",
+  "type": "pedro_ximenez",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Pedro Ximénez",
+      "shortDescription": "Vino dulce natural de extraordinaria concentración, elaborado con uvas pasificadas al sol. Negro como la tinta, denso como la miel, con intensas notas de pasas, higos y café.",
+      "fullDescription": "El Pedro Ximénez (PX) es el vino dulce más emblemático del Marco de Jerez y uno de los vinos más concentrados del mundo. Se elabora exclusivamente con la uva homónima, que tras la vendimia se extiende sobre esteras de esparto ('paseras') para su pasificación al sol durante 7-21 días, dependiendo de las condiciones climáticas. Este proceso de 'soleo' concentra los azúcares hasta niveles extraordinarios (a menudo superiores a 400 g/L) y desarrolla los característicos aromas de pasificación. El mosto resultante, extremadamente denso y dulce, fermenta parcialmente antes de ser encabezado y entra en el sistema de criaderas y soleras para su envejecimiento oxidativo. El resultado es un vino de color casi negro, con una densidad y viscosidad que recuerdan a la melaza, y un perfil aromático dominado por pasas, higos secos, dátiles, café, chocolate y especias. Los PX muy viejos (VOS, VORS) alcanzan complejidades extraordinarias.",
+      "tastingNotes": {
+        "appearance": "Color negro azabache, completamente opaco, con ribete caoba o yodado. Extraordinaria densidad: la lágrima es lenta, casi oleosa, dejando gruesas piernas en la copa. Brillo intenso a pesar de su oscuridad.",
+        "nose": "Nariz intensa, golosa y envolvente. Dominan las notas de pasas de Corinto, higos secos, dátiles Medjool y ciruelas pasas. Fondo de café tostado, cacao puro, melaza, regaliz negro y especias dulces (canela, clavo). En PX muy viejos aparecen notas de cuero, incienso, tabaco dulce y una complejidad casi balsámica.",
+        "palate": "Entrada untuosa y envolvente, de dulzor intenso pero nunca empalagoso gracias a una acidez bien integrada. Textura densa, casi masticable. Sabor de pasas, higos, café y chocolate, con notas de caramelo quemado y especias. Final muy largo y persistente, con retrogusto de frutos secos pasificados y un punto amargo noble que equilibra el dulzor."
+      },
+      "pairings": {
+        "dishes": [
+          "Helado de vainilla (clásico maridaje)",
+          "Tarta de chocolate negro",
+          "Brownie tibio con nueces",
+          "Foie gras con reducción de PX",
+          "Queso azul (Roquefort, Cabrales, Gorgonzola)",
+          "Tarta de queso al horno",
+          "Torrijas caramelizadas",
+          "Higos frescos con queso de cabra",
+          "Dátiles rellenos de almendra",
+          "Tocino de cielo",
+          "Crema catalana"
+        ],
+        "cuisineTechniques": [
+          "Reducciones para salsas de postres",
+          "Glaseados de carnes (pato, cerdo)",
+          "Marinados dulces para foie gras",
+          "Salsas agridulces",
+          "Caramelizaciones",
+          "Acompañamiento de helados y sorbetes",
+          "[EDITORIAL] Uso como ingrediente en repostería creativa"
+        ],
+        "ingredients": [
+          "Chocolate negro y cacao",
+          "Helados de vainilla y toffee",
+          "Quesos azules",
+          "Foie gras",
+          "Frutos secos (nueces, almendras)",
+          "Frutas pasificadas (higos, dátiles, ciruelas)",
+          "Especias dulces (canela, vainilla)",
+          "Café y caramelo"
+        ]
+      },
+      "serviceNotes": "Servir fresco pero no frío: 12-14°C para apreciar su complejidad. Copa pequeña tipo copita de licor o catavinos, dada su intensidad. El PX es extremadamente estable: puede conservarse años tras la apertura sin pérdida de cualidades. Servir en pequeñas cantidades (30-50 ml) por su concentración. Excelente vertido sobre helado de vainilla ('PX sobre helado'). Los PX VOS y VORS pueden servirse a temperatura ambiente."
+    },
+    "en": {
+      "name": "Pedro Ximénez",
+      "shortDescription": "Naturally sweet wine of extraordinary concentration, made from sun-dried grapes. Black as ink, dense as honey, with intense notes of raisins, figs and coffee.",
+      "fullDescription": "Pedro Ximénez (PX) is the most emblematic sweet wine of the Marco de Jerez and one of the most concentrated wines in the world. It is made exclusively from the grape of the same name, which after harvest is spread on esparto mats ('paseras') for sun-drying for 7-21 days, depending on climatic conditions. This 'soleo' process concentrates sugars to extraordinary levels (often exceeding 400 g/L) and develops the characteristic raisining aromas. The resulting must, extremely dense and sweet, partially ferments before being fortified and enters the criaderas and soleras system for oxidative aging. The result is an almost black wine, with a density and viscosity reminiscent of molasses, and an aromatic profile dominated by raisins, dried figs, dates, coffee, chocolate and spices. Very old PX (VOS, VORS) reach extraordinary complexities.",
+      "tastingNotes": {
+        "appearance": "Jet black color, completely opaque, with mahogany or iodine rim. Extraordinary density: the tears are slow, almost oily, leaving thick legs on the glass. Intense shine despite its darkness.",
+        "nose": "Intense, indulgent and enveloping nose. Dominated by notes of Corinth raisins, dried figs, Medjool dates and prunes. Background of roasted coffee, pure cocoa, molasses, black licorice and sweet spices (cinnamon, clove). In very old PX appear notes of leather, incense, sweet tobacco and an almost balsamic complexity.",
+        "palate": "Unctuous and enveloping entry, of intense sweetness but never cloying thanks to well-integrated acidity. Dense texture, almost chewable. Flavor of raisins, figs, coffee and chocolate, with notes of burnt caramel and spices. Very long and persistent finish, with aftertaste of raisined dried fruits and a noble bitter point that balances the sweetness."
+      },
+      "pairings": {
+        "dishes": [
+          "Vanilla ice cream (classic pairing)",
+          "Dark chocolate cake",
+          "Warm brownie with walnuts",
+          "Foie gras with PX reduction",
+          "Blue cheese (Roquefort, Cabrales, Gorgonzola)",
+          "Baked cheesecake",
+          "Caramelized torrijas",
+          "Fresh figs with goat cheese",
+          "Almond-stuffed dates",
+          "Tocino de cielo",
+          "Crema catalana"
+        ],
+        "cuisineTechniques": [
+          "Reductions for dessert sauces",
+          "Meat glazes (duck, pork)",
+          "Sweet marinades for foie gras",
+          "Sweet and sour sauces",
+          "Caramelizations",
+          "Accompaniment for ice creams and sorbets",
+          "Use as ingredient in creative pastry"
+        ],
+        "ingredients": [
+          "Dark chocolate and cocoa",
+          "Vanilla and toffee ice creams",
+          "Blue cheeses",
+          "Foie gras",
+          "Nuts (walnuts, almonds)",
+          "Dried fruits (figs, dates, prunes)",
+          "Sweet spices (cinnamon, vanilla)",
+          "Coffee and caramel"
+        ]
+      },
+      "serviceNotes": "Serve cool but not cold: 12-14°C to appreciate its complexity. Small liqueur glass or catavinos, given its intensity. PX is extremely stable: can be kept for years after opening without loss of qualities. Serve in small quantities (30-50 ml) due to its concentration. Excellent poured over vanilla ice cream ('PX over ice cream'). VOS and VORS PX can be served at room temperature."
+    },
+    "fr": {
+      "name": "Pedro Ximénez",
+      "shortDescription": "Vin doux naturel d'extraordinaire concentration, élaboré avec des raisins passerillés au soleil. Noir comme l'encre, dense comme le miel, avec d'intenses notes de raisins secs, figues et café.",
+      "fullDescription": "Le Pedro Ximénez (PX) est le vin doux le plus emblématique du Marco de Jerez et l'un des vins les plus concentrés du monde. Il est élaboré exclusivement avec le raisin du même nom, qui après les vendanges est étendu sur des nattes d'alfa ('paseras') pour son passerillage au soleil pendant 7-21 jours, selon les conditions climatiques. Ce processus de 'soleo' concentre les sucres à des niveaux extraordinaires (souvent supérieurs à 400 g/L) et développe les arômes caractéristiques du passerillage. Le moût résultant, extrêmement dense et doux, fermente partiellement avant d'être muté et entre dans le système de criaderas et soleras pour son élevage oxydatif. Le résultat est un vin de couleur presque noire, avec une densité et viscosité qui rappellent la mélasse, et un profil aromatique dominé par les raisins secs, figues sèches, dattes, café, chocolat et épices. Les PX très vieux (VOS, VORS) atteignent des complexités extraordinaires.",
+      "tastingNotes": {
+        "appearance": "Couleur noir de jais, complètement opaque, avec un bord acajou ou iodé. Densité extraordinaire : la larme est lente, presque huileuse, laissant d'épaisses jambes sur le verre. Brillance intense malgré son obscurité.",
+        "nose": "Nez intense, gourmand et enveloppant. Dominé par des notes de raisins de Corinthe, figues sèches, dattes Medjool et pruneaux. Fond de café torréfié, cacao pur, mélasse, réglisse noire et épices douces (cannelle, clou de girofle). Dans les PX très vieux apparaissent des notes de cuir, encens, tabac doux et une complexité presque balsamique.",
+        "palate": "Attaque onctueuse et enveloppante, de douceur intense mais jamais écœurante grâce à une acidité bien intégrée. Texture dense, presque mâchable. Saveur de raisins secs, figues, café et chocolat, avec des notes de caramel brûlé et épices. Finale très longue et persistante, avec rétro-olfaction de fruits secs passerillés et une pointe amère noble qui équilibre la douceur."
+      },
+      "pairings": {
+        "dishes": [
+          "Glace à la vanille (accord classique)",
+          "Gâteau au chocolat noir",
+          "Brownie tiède aux noix",
+          "Foie gras avec réduction de PX",
+          "Fromage bleu (Roquefort, Cabrales, Gorgonzola)",
+          "Cheesecake au four",
+          "Torrijas caramélisées",
+          "Figues fraîches avec fromage de chèvre",
+          "Dattes farcies aux amandes",
+          "Tocino de cielo",
+          "Crème catalane"
+        ],
+        "cuisineTechniques": [
+          "Réductions pour sauces de desserts",
+          "Glaçages de viandes (canard, porc)",
+          "Marinades douces pour foie gras",
+          "Sauces aigres-douces",
+          "Caramélisations",
+          "Accompagnement de glaces et sorbets",
+          "Utilisation comme ingrédient en pâtisserie créative"
+        ],
+        "ingredients": [
+          "Chocolat noir et cacao",
+          "Glaces vanille et toffee",
+          "Fromages bleus",
+          "Foie gras",
+          "Fruits secs (noix, amandes)",
+          "Fruits passerillés (figues, dattes, pruneaux)",
+          "Épices douces (cannelle, vanille)",
+          "Café et caramel"
+        ]
+      },
+      "serviceNotes": "Servir frais mais pas froid : 12-14°C pour apprécier sa complexité. Petite coupe type verre à liqueur ou catavinos, vu son intensité. Le PX est extrêmement stable : peut se conserver des années après ouverture sans perte de qualités. Servir en petites quantités (30-50 ml) en raison de sa concentration. Excellent versé sur glace à la vanille ('PX sur glace'). Les PX VOS et VORS peuvent être servis à température ambiante."
+    },
+    "de": {
+      "name": "Pedro Ximénez",
+      "shortDescription": "Natürlich süßer Wein von außergewöhnlicher Konzentration, hergestellt aus sonnengetrockneten Trauben. Schwarz wie Tinte, dicht wie Honig, mit intensiven Noten von Rosinen, Feigen und Kaffee.",
+      "fullDescription": "Pedro Ximénez (PX) ist der emblematischste Süßwein des Marco de Jerez und einer der konzentriertesten Weine der Welt. Er wird ausschließlich aus der gleichnamigen Traube hergestellt, die nach der Ernte auf Espartomatten ('paseras') zur Rosinentrocknung in der Sonne für 7-21 Tage ausgebreitet wird, abhängig von den klimatischen Bedingungen. Dieser 'Soleo'-Prozess konzentriert Zucker auf außergewöhnliche Niveaus (oft über 400 g/L) und entwickelt die charakteristischen Rosinenaromen. Der resultierende Most, extrem dicht und süß, fermentiert teilweise, bevor er aufgespritet wird und in das Criaderas- und Soleras-System zur oxidativen Reifung eintritt. Das Ergebnis ist ein fast schwarzer Wein, mit einer Dichte und Viskosität, die an Melasse erinnert, und einem aromatischen Profil, das von Rosinen, getrockneten Feigen, Datteln, Kaffee, Schokolade und Gewürzen dominiert wird. Sehr alte PX (VOS, VORS) erreichen außergewöhnliche Komplexitäten.",
+      "tastingNotes": {
+        "appearance": "Pechschwarze Farbe, vollständig undurchsichtig, mit Mahagoni- oder Jodrand. Außergewöhnliche Dichte: die Tränen sind langsam, fast ölig, hinterlassen dicke Beine am Glas. Intensive Brillanz trotz seiner Dunkelheit.",
+        "nose": "Intensive, genussvolle und umhüllende Nase. Dominiert von Noten von Korinthen, getrockneten Feigen, Medjool-Datteln und Pflaumen. Hintergrund von geröstetem Kaffee, reinem Kakao, Melasse, schwarzem Lakritz und süßen Gewürzen (Zimt, Nelke). Bei sehr alten PX erscheinen Noten von Leder, Weihrauch, süßem Tabak und einer fast balsamischen Komplexität.",
+        "palate": "Geschmeidiger und umhüllender Einstieg, von intensiver Süße, aber nie klebrig dank gut integrierter Säure. Dichte Textur, fast kaubar. Geschmack von Rosinen, Feigen, Kaffee und Schokolade, mit Noten von verbranntem Karamell und Gewürzen. Sehr langer und anhaltender Abgang, mit Nachgeschmack von rosinisierten Trockenfrüchten und einem edlen bitteren Punkt, der die Süße ausgleicht."
+      },
+      "pairings": {
+        "dishes": [
+          "Vanilleeis (klassische Paarung)",
+          "Dunkle Schokoladentorte",
+          "Warmer Brownie mit Walnüssen",
+          "Foie gras mit PX-Reduktion",
+          "Blauschimmelkäse (Roquefort, Cabrales, Gorgonzola)",
+          "Gebackener Käsekuchen",
+          "Karamellisierte Torrijas",
+          "Frische Feigen mit Ziegenkäse",
+          "Mit Mandeln gefüllte Datteln",
+          "Tocino de cielo",
+          "Crema catalana"
+        ],
+        "cuisineTechniques": [
+          "Reduktionen für Dessertsaucen",
+          "Fleischglasuren (Ente, Schwein)",
+          "Süße Marinaden für Foie gras",
+          "Süß-saure Saucen",
+          "Karamellisierungen",
+          "Begleitung von Eis und Sorbets",
+          "Verwendung als Zutat in kreativer Konditorei"
+        ],
+        "ingredients": [
+          "Dunkle Schokolade und Kakao",
+          "Vanille- und Toffee-Eis",
+          "Blauschimmelkäse",
+          "Foie gras",
+          "Nüsse (Walnüsse, Mandeln)",
+          "Trockenfrüchte (Feigen, Datteln, Pflaumen)",
+          "Süße Gewürze (Zimt, Vanille)",
+          "Kaffee und Karamell"
+        ]
+      },
+      "serviceNotes": "Kühl aber nicht kalt servieren: 12-14°C, um seine Komplexität zu schätzen. Kleines Likörglas oder Catavinos, angesichts seiner Intensität. PX ist extrem stabil: kann Jahre nach dem Öffnen ohne Qualitätsverlust aufbewahrt werden. In kleinen Mengen servieren (30-50 ml) aufgrund seiner Konzentration. Ausgezeichnet über Vanilleeis gegossen ('PX über Eis'). VOS- und VORS-PX können bei Raumtemperatur serviert werden."
+    },
+    "pt": {
+      "name": "Pedro Ximénez",
+      "shortDescription": "Vinho doce natural de extraordinária concentração, elaborado com uvas passificadas ao sol. Negro como tinta, denso como mel, com intensas notas de passas, figos e café.",
+      "fullDescription": "O Pedro Ximénez (PX) é o vinho doce mais emblemático do Marco de Jerez e um dos vinhos mais concentrados do mundo. É elaborado exclusivamente com a uva homónima, que após a vindima se estende sobre esteiras de esparto ('paseras') para a sua passificação ao sol durante 7-21 dias, dependendo das condições climáticas. Este processo de 'soleo' concentra os açúcares até níveis extraordinários (frequentemente superiores a 400 g/L) e desenvolve os característicos aromas de passificação. O mosto resultante, extremamente denso e doce, fermenta parcialmente antes de ser fortificado e entra no sistema de criaderas e soleras para o seu envelhecimento oxidativo. O resultado é um vinho de cor quase negra, com uma densidade e viscosidade que recordam a melaço, e um perfil aromático dominado por passas, figos secos, tâmaras, café, chocolate e especiarias. Os PX muito velhos (VOS, VORS) alcançam complexidades extraordinárias.",
+      "tastingNotes": {
+        "appearance": "Cor negro azeviche, completamente opaco, com rebordo mogno ou iodado. Densidade extraordinária: a lágrima é lenta, quase oleosa, deixando grossas pernas no copo. Brilho intenso apesar da sua escuridão.",
+        "nose": "Nariz intenso, guloso e envolvente. Dominam as notas de passas de Corinto, figos secos, tâmaras Medjool e ameixas secas. Fundo de café torrado, cacau puro, melaço, alcaçuz negro e especiarias doces (canela, cravinho). Em PX muito velhos aparecem notas de couro, incenso, tabaco doce e uma complexidade quase balsâmica.",
+        "palate": "Entrada untuosa e envolvente, de doçura intensa mas nunca enjoativa graças a uma acidez bem integrada. Textura densa, quase mastigável. Sabor de passas, figos, café e chocolate, com notas de caramelo queimado e especiarias. Final muito longo e persistente, com retrogosto de frutos secos passificados e um ponto amargo nobre que equilibra a doçura."
+      },
+      "pairings": {
+        "dishes": [
+          "Gelado de baunilha (harmonização clássica)",
+          "Tarte de chocolate negro",
+          "Brownie morno com nozes",
+          "Foie gras com redução de PX",
+          "Queijo azul (Roquefort, Cabrales, Gorgonzola)",
+          "Tarte de queijo ao forno",
+          "Rabanadas caramelizadas",
+          "Figos frescos com queijo de cabra",
+          "Tâmaras recheadas com amêndoa",
+          "Tocino de cielo",
+          "Crema catalana"
+        ],
+        "cuisineTechniques": [
+          "Reduções para molhos de sobremesas",
+          "Glaceados de carnes (pato, porco)",
+          "Marinados doces para foie gras",
+          "Molhos agridoces",
+          "Caramelizações",
+          "Acompanhamento de gelados e sorbetes",
+          "Uso como ingrediente em pastelaria criativa"
+        ],
+        "ingredients": [
+          "Chocolate negro e cacau",
+          "Gelados de baunilha e toffee",
+          "Queijos azuis",
+          "Foie gras",
+          "Frutos secos (nozes, amêndoas)",
+          "Frutas passificadas (figos, tâmaras, ameixas)",
+          "Especiarias doces (canela, baunilha)",
+          "Café e caramelo"
+        ]
+      },
+      "serviceNotes": "Servir fresco mas não frio: 12-14°C para apreciar a sua complexidade. Copo pequeno tipo copinho de licor ou catavinos, dada a sua intensidade. O PX é extremamente estável: pode conservar-se anos após a abertura sem perda de qualidades. Servir em pequenas quantidades (30-50 ml) pela sua concentração. Excelente vertido sobre gelado de baunilha ('PX sobre gelado'). Os PX VOS e VORS podem servir-se à temperatura ambiente."
+    },
+    "it": {
+      "name": "Pedro Ximénez",
+      "shortDescription": "Vino dolce naturale di straordinaria concentrazione, elaborato con uve appassite al sole. Nero come l'inchiostro, denso come il miele, con intense note di uvetta, fichi e caffè.",
+      "fullDescription": "Il Pedro Ximénez (PX) è il vino dolce più emblematico del Marco de Jerez e uno dei vini più concentrati del mondo. È elaborato esclusivamente con l'uva omonima, che dopo la vendemmia viene stesa su stuoie di sparto ('paseras') per il suo appassimento al sole per 7-21 giorni, a seconda delle condizioni climatiche. Questo processo di 'soleo' concentra gli zuccheri a livelli straordinari (spesso superiori a 400 g/L) e sviluppa gli aromi caratteristici dell'appassimento. Il mosto risultante, estremamente denso e dolce, fermenta parzialmente prima di essere fortificato ed entra nel sistema di criaderas e soleras per il suo invecchiamento ossidativo. Il risultato è un vino di colore quasi nero, con una densità e viscosità che ricordano la melassa, e un profilo aromatico dominato da uvetta, fichi secchi, datteri, caffè, cioccolato e spezie. I PX molto vecchi (VOS, VORS) raggiungono complessità straordinarie.",
+      "tastingNotes": {
+        "appearance": "Colore nero corvino, completamente opaco, con bordo mogano o iodato. Densità straordinaria: la lacrima è lenta, quasi oleosa, lasciando spesse gambe sul calice. Brillantezza intensa nonostante la sua oscurità.",
+        "nose": "Naso intenso, goloso e avvolgente. Dominato da note di uvetta di Corinto, fichi secchi, datteri Medjool e prugne secche. Fondo di caffè tostato, cacao puro, melassa, liquirizia nera e spezie dolci (cannella, chiodi di garofano). Nei PX molto vecchi appaiono note di cuoio, incenso, tabacco dolce e una complessità quasi balsamica.",
+        "palate": "Entrata untuosa e avvolgente, di dolcezza intensa ma mai stucchevole grazie a un'acidità ben integrata. Testura densa, quasi masticabile. Sapore di uvetta, fichi, caffè e cioccolato, con note di caramello bruciato e spezie. Finale molto lungo e persistente, con retrogusto di frutti secchi appassiti e una punta amara nobile che equilibra la dolcezza."
+      },
+      "pairings": {
+        "dishes": [
+          "Gelato alla vaniglia (abbinamento classico)",
+          "Torta al cioccolato fondente",
+          "Brownie tiepido con noci",
+          "Foie gras con riduzione di PX",
+          "Formaggio erborinato (Roquefort, Cabrales, Gorgonzola)",
+          "Cheesecake al forno",
+          "Torrijas caramellate",
+          "Fichi freschi con formaggio di capra",
+          "Datteri ripieni di mandorle",
+          "Tocino de cielo",
+          "Crema catalana"
+        ],
+        "cuisineTechniques": [
+          "Riduzioni per salse di dessert",
+          "Glassature di carni (anatra, maiale)",
+          "Marinature dolci per foie gras",
+          "Salse agrodolci",
+          "Caramellizzazioni",
+          "Accompagnamento di gelati e sorbetti",
+          "Uso come ingrediente in pasticceria creativa"
+        ],
+        "ingredients": [
+          "Cioccolato fondente e cacao",
+          "Gelati alla vaniglia e toffee",
+          "Formaggi erborinati",
+          "Foie gras",
+          "Frutta secca (noci, mandorle)",
+          "Frutti appassiti (fichi, datteri, prugne)",
+          "Spezie dolci (cannella, vaniglia)",
+          "Caffè e caramello"
+        ]
+      },
+      "serviceNotes": "Servire fresco ma non freddo: 12-14°C per apprezzare la sua complessità. Calice piccolo tipo bicchierino da liquore o catavinos, data la sua intensità. Il PX è estremamente stabile: può conservarsi anni dopo l'apertura senza perdita di qualità. Servire in piccole quantità (30-50 ml) per la sua concentrazione. Eccellente versato su gelato alla vaniglia ('PX su gelato'). I PX VOS e VORS possono essere serviti a temperatura ambiente."
+    },
+    "zh": {
+      "name": "佩德罗-希梅内斯雪莉酒 (Pedro Ximénez)",
+      "shortDescription": "浓度非凡的天然甜葡萄酒,由晒干葡萄酿制。黑如墨水,稠如蜂蜜,带有强烈的葡萄干、无花果和咖啡香气。",
+      "fullDescription": "佩德罗-希梅内斯(PX)是赫雷斯产区最具代表性的甜葡萄酒,也是世界上最浓缩的葡萄酒之一。它完全由同名葡萄酿制,收获后铺在草席('paseras')上在阳光下晒干7-21天,具体取决于气候条件。这种'soleo'过程将糖分浓缩到非凡的水平(通常超过400克/升),并发展出特征性的葡萄干香气。所得的葡萄汁极其浓稠和甜美,在加强前部分发酵,然后进入克里亚德拉斯和索莱拉系统进行氧化陈酿。结果是一种几乎黑色的葡萄酒,密度和粘度让人联想到糖蜜,芳香特征以葡萄干、干无花果、椰枣、咖啡、巧克力和香料为主。非常陈年的PX(VOS、VORS)达到非凡的复杂性。",
+      "tastingNotes": {
+        "appearance": "漆黑色,完全不透明,带有红褐色或碘色边缘。非凡的密度:酒泪缓慢,几乎油状,在杯壁上留下厚厚的腿。尽管黑暗,仍有强烈的光泽。",
+        "nose": "强烈、诱人、包裹性的香气。以科林斯葡萄干、干无花果、梅德约尔椰枣和李子干的香气为主。烤咖啡、纯可可、糖蜜、黑甘草和甜香料(肉桂、丁香)的背景。在非常陈年的PX中出现皮革、熏香、甜烟草和几乎香脂般的复杂性。",
+        "palate": "丰满包裹的入口,甜度强烈但由于酸度良好融合从不腻口。浓稠的质地,几乎可以咀嚼。葡萄干、无花果、咖啡和巧克力的风味,带有焦糖和香料的香气。非常悠长持久的尾韵,带有晒干果实的余韵和平衡甜度的高贵苦味点。"
+      },
+      "pairings": {
+        "dishes": [
+          "香草冰淇淋(经典搭配)",
+          "黑巧克力蛋糕",
+          "温热核桃布朗尼",
+          "PX浓缩鹅肝",
+          "蓝纹奶酪(洛克福、卡布拉莱斯、戈贡佐拉)",
+          "烤芝士蛋糕",
+          "焦糖法式吐司",
+          "新鲜无花果配山羊奶酪",
+          "杏仁馅椰枣",
+          "天堂培根",
+          "加泰罗尼亚奶油"
+        ],
+        "cuisineTechniques": [
+          "甜点酱汁浓缩",
+          "肉类釉料(鸭、猪)",
+          "鹅肝甜腌料",
+          "甜酸酱汁",
+          "焦糖化",
+          "冰淇淋和冰沙伴侣",
+          "创意糕点配料"
+        ],
+        "ingredients": [
+          "黑巧克力和可可",
+          "香草和太妃糖冰淇淋",
+          "蓝纹奶酪",
+          "鹅肝",
+          "坚果(核桃、杏仁)",
+          "晒干水果(无花果、椰枣、李子)",
+          "甜香料(肉桂、香草)",
+          "咖啡和焦糖"
+        ]
+      },
+      "serviceNotes": "凉爽但不冰冷地供应:12-14°C以欣赏其复杂性。鉴于其强度,使用小型利口酒杯或品酒杯。PX极其稳定:开瓶后可保存数年而不失去品质。由于其浓度,以小量供应(30-50毫升)。倒在香草冰淇淋上非常出色('冰淇淋上的PX')。VOS和VORS PX可在室温下供应。"
+    },
+    "ja": {
+      "name": "ペドロ・ヒメネス (Pedro Ximénez)",
+      "shortDescription": "並外れた濃度の天然甘口ワイン、天日干しブドウから作られる。インクのように黒く、蜂蜜のように濃厚、レーズン、イチジク、コーヒーの強烈な香り。",
+      "fullDescription": "ペドロ・ヒメネス(PX)は、ヘレス産区で最も象徴的な甘口ワインであり、世界で最も濃縮されたワインの一つです。同名のブドウのみから作られ、収穫後、エスパルト草のマット('paseras')に広げられ、気候条件に応じて7〜21日間天日干しされます。この'soleo'プロセスは、糖分を並外れたレベル(しばしば400g/Lを超える)に濃縮し、特徴的な陰干しの香りを発展させます。得られた果汁は極めて濃厚で甘く、酒精強化される前に部分的に発酵し、クリアデラスとソレラシステムに入って酸化熟成されます。結果は、ほぼ黒色のワインで、糖蜜を思わせる密度と粘度を持ち、レーズン、乾燥イチジク、ナツメヤシ、コーヒー、チョコレート、スパイスが支配的な芳香プロファイルを持ちます。非常に古いPX(VOS、VORS)は並外れた複雑さに達します。",
+      "tastingNotes": {
+        "appearance": "漆黒色、完全に不透明、マホガニーまたはヨード色の縁。並外れた密度:涙は遅く、ほとんど油状で、グラスに厚い脚を残す。その暗さにもかかわらず強烈な輝き。",
+        "nose": "強烈で、贅沢で、包み込むような香り。コリントレーズン、乾燥イチジク、メジュールデーツ、プルーンの香りが支配的。ローストコーヒー、純粋なカカオ、糖蜜、黒い甘草、甘いスパイス(シナモン、クローブ)の背景。非常に古いPXでは、革、お香、甘いタバコ、ほぼバルサミックな複雑さの香りが現れる。",
+        "palate": "滑らかで包み込むようなアタック、強烈な甘さだがよく統合された酸味のおかげで決してくどくない。濃厚な質感、ほとんど噛めるほど。レーズン、イチジク、コーヒー、チョコレートの風味、焦げたキャラメルとスパイスの香り。非常に長く持続的なフィニッシュ、陰干しされた乾燥果実の余韻と甘さのバランスをとる高貴な苦味のポイント。"
+      },
+      "pairings": {
+        "dishes": [
+          "バニラアイスクリーム(クラシックなペアリング)",
+          "ダークチョコレートケーキ",
+          "温かいクルミ入りブラウニー",
+          "PX還元フォアグラ",
+          "ブルーチーズ(ロックフォール、カブラレス、ゴルゴンゾーラ)",
+          "ベイクドチーズケーキ",
+          "キャラメリゼトリハス",
+          "山羊チーズ入り新鮮イチジク",
+          "アーモンド詰めデーツ",
+          "トシーノ・デ・シエロ",
+          "クレマ・カタラーナ"
+        ],
+        "cuisineTechniques": [
+          "デザートソースの還元",
+          "肉のグレーズ(鴨、豚)",
+          "フォアグラの甘いマリネ",
+          "甘酸っぱいソース",
+          "キャラメリゼーション",
+          "アイスクリームとシャーベットの伴奏",
+          "創作菓子の材料として使用"
+        ],
+        "ingredients": [
+          "ダークチョコレートとカカオ",
+          "バニラとトフィーアイスクリーム",
+          "ブルーチーズ",
+          "フォアグラ",
+          "ナッツ(クルミ、アーモンド)",
+          "乾燥果実(イチジク、ナツメヤシ、プルーン)",
+          "甘いスパイス(シナモン、バニラ)",
+          "コーヒーとキャラメル"
+        ]
+      },
+      "serviceNotes": "冷やして、しかし冷たすぎずに提供:12〜14°Cでその複雑さを味わう。その強度を考慮して、小さなリキュールグラスまたはカタビノス。PXは非常に安定:開栓後、品質を失うことなく何年も保存可能。その濃度のため、少量(30〜50ml)で提供。バニラアイスクリームの上に注ぐと素晴らしい('アイスクリームの上のPX')。VOSおよびVORS PXは室温で提供可能。"
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 15,
+      "max": 22,
+      "typical": 17
+    },
+    "residualSugar": {
+      "category": "very_sweet",
+      "gPerLiter": {
+        "min": 212,
+        "max": 500
+      }
+    },
+    "agingType": "oxidative",
+    "minimumAging": "2 años en sistema de criaderas y soleras",
+    "grapeVarieties": ["Pedro Ximénez"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 12,
+      "max": 14,
+      "ideal": 13
+    },
+    "glassType": "Copa pequeña tipo copita de licor, catavinos o copa de postre",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Años; prácticamente indefinido debido a su alta concentración de azúcar"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T20:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/pedro-ximenez",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440007",
+      "550e8400-e29b-41d4-a716-446655440008",
+      "550e8400-e29b-41d4-a716-446655440011"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "dulce_natural",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": false,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

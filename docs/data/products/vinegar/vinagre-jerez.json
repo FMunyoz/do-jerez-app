@@ -1,0 +1,114 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440001",
+  "slug": "vinagre-jerez",
+  "category": "vinegar",
+  "type": "standard",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Vinagre de Jerez",
+      "shortDescription": "Vinagre con DOP elaborado a partir de vinos del Marco de Jerez, envejecido en botas de roble mediante el sistema de criaderas y soleras. Crianza mínima de 6 meses.",
+      "fullDescription": "[EDITORIAL] El Vinagre de Jerez es un producto único en el mundo, amparado por su propia Denominación de Origen Protegida desde 1994. Se elabora exclusivamente a partir de vinos producidos en el Marco de Jerez y envejece en las mismas botas de roble americano que previamente albergaron vinos de Jerez, heredando así parte de su complejidad aromática. El sistema de criaderas y soleras —el mismo que da carácter a los vinos de Jerez— permite obtener un vinagre de calidad constante año tras año, donde las sacas parciales se compensan con vinagre más joven que se integra gradualmente con el más añejo. La crianza mínima de 6 meses (pudiendo extenderse hasta 2 años en esta categoría) confiere al vinagre una acidez equilibrada y un perfil aromático que lo distingue de cualquier otro vinagre del mundo.",
+      "tastingNotes": {
+        "appearance": "Color caoba claro a medio, brillante y limpio. Lágrima densa que desciende lentamente por las paredes de la copa, indicando buena estructura y concentración.",
+        "nose": "Aromas limpios y francos de vino evolucionado, con notas de frutos secos (almendra, avellana), madera noble y ligeros matices avinagrados bien integrados. Fondo de especias suaves y recuerdos del vino de Jerez del que procede.",
+        "palate": "Entrada ácida pero equilibrada, sin agresividad. Acidez mínima de 70 g/L de ácido acético que se percibe redonda y envolvente. Retrogusto persistente con recuerdos de la madera de crianza y del vino base. Final limpio y estimulante."
+      },
+      "pairings": {
+        "dishes": [
+          "Gazpacho andaluz tradicional",
+          "Salmorejo cordobés",
+          "Ensalada de tomate con ventresca",
+          "Escabeche de perdiz",
+          "Boquerones en vinagre",
+          "Aliño de aceitunas",
+          "Pipirrana",
+          "Ensalada de pimientos asados"
+        ],
+        "cuisineTechniques": [
+          "Escabeches de pescados azules y carnes de caza",
+          "Vinagretas clásicas y emulsiones frías",
+          "Marinados cortos para carnes rojas",
+          "Encurtidos caseros",
+          "Deglaçage de fondos de cocción",
+          "Acidificación de salsas y guisos",
+          "Aliños de ensaladas y verduras crudas"
+        ],
+        "ingredients": [
+          "Aceite de oliva virgen extra",
+          "Tomate maduro",
+          "Pimientos",
+          "Pescados azules (caballa, sardina, boquerón)",
+          "Carnes de caza menor",
+          "Legumbres cocidas",
+          "Verduras de hoja verde",
+          "Ajo y cebolla"
+        ]
+      },
+      "serviceNotes": "[EDITORIAL] Para uso en cocina, no requiere condiciones especiales de servicio. En catas profesionales, servir a temperatura ambiente (18-20°C) en copa de cata de vino o en cuchara de degustación. Agitar suavemente antes de usar para homogeneizar.",
+      "culinaryUses": "[EDITORIAL] Vinagre versátil de uso diario en cocina profesional. Ideal para vinagretas base, escabeches tradicionales, gazpachos y salmorejos. Excelente relación calidad-precio para preparaciones donde el vinagre se cocina o se mezcla con otros ingredientes potentes. Dosificación orientativa: 1 parte de vinagre por 3-4 partes de aceite en vinagretas. En escabeches, usar generosamente junto con vino blanco y especias."
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": null,
+    "acidity": {
+      "min": 70
+    },
+    "residualSugar": null,
+    "agingType": "solera",
+    "minimumAging": "6 meses - 2 años",
+    "grapeVarieties": ["Palomino Fino", "Pedro Ximénez", "Moscatel"],
+    "baseWine": "Vinos del Marco de Jerez"
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 15,
+      "max": 22,
+      "ideal": 18
+    },
+    "glassType": "Copa de cata o cuchara de degustación (para cata); directo del envase para uso culinario",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Varios años si se conserva bien cerrado, en lugar fresco y oscuro"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.vinagredejerez.org",
+      "Consejo Regulador DOP Vinagre de Jerez"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440002",
+      "550e8400-e29b-41d4-a716-446655440003"
+    ],
+    "parentType": null
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "vinegar": {
+    "grade": "standard",
+    "infusion": null,
+    "acidityLevel": 70
+  }
+}

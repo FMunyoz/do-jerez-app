@@ -1,0 +1,434 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440005",
+  "slug": "palo-cortado",
+  "category": "sherry",
+  "type": "palo_cortado",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Palo Cortado",
+      "shortDescription": "El más enigmático de los vinos de Jerez. Combina la elegancia aromática del Amontillado con la estructura y potencia del Oloroso. Escaso y muy apreciado.",
+      "fullDescription": "El Palo Cortado es el vino más misterioso y difícil de definir del Marco de Jerez, y también uno de los más escasos y codiciados. Su origen tradicional es casi accidental: un Fino que, por razones no del todo comprendidas, pierde su velo de flor prematuramente y es reclasificado por el capataz, quien marca la bota con un 'palo' (raya vertical) 'cortado' (tachado horizontalmente). A partir de ese momento, el vino continúa su crianza de forma oxidativa. El resultado es un vino que desafía las categorías: posee la nariz elegante, punzante y etérea del Amontillado (herencia de su breve crianza biológica), pero en boca muestra la estructura, el cuerpo y la potencia del Oloroso. Esta dualidad lo convierte en un vino de extraordinaria complejidad, muy apreciado por conocedores. Su escasez natural ha llevado a algunas bodegas a elaborarlo de forma más controlada, aunque los puristas valoran especialmente los Palo Cortados surgidos espontáneamente.",
+      "tastingNotes": {
+        "appearance": "Color ámbar a caoba, similar al Oloroso pero a menudo con mayor brillo y vivacidad. Tonos cobrizos y anaranjados. Lágrima densa y glicérica, aunque ligeramente menos que el Oloroso.",
+        "nose": "Nariz de extraordinaria complejidad y elegancia. Combina la finura punzante del Amontillado (almendra, avellana, notas etéreas) con la profundidad del Oloroso (nuez, cuero, tabaco). Aparecen notas de cítricos secos (naranja amarga), especias nobles, madera de cedro y un característico toque mineral. Evoluciona constantemente en copa.",
+        "palate": "Entrada seca y elegante, con acidez más marcada que el Oloroso. Cuerpo pleno pero con mayor finura y verticalidad. Sabor complejo donde conviven la almendra amarga, la nuez, el caramelo seco y notas especiadas. Final muy largo, con retrogusto de frutos secos y un distintivo amargor noble. La paradoja del Palo Cortado: potente pero elegante, profundo pero fresco."
+      },
+      "pairings": {
+        "dishes": [
+          "Jamón ibérico de bellota de gran reserva",
+          "Foie gras con compota de higos",
+          "Pato confitado con salsa de naranja",
+          "Perdiz escabechada",
+          "Queso Idiazábal ahumado",
+          "Queso Manchego añejo con membrillo",
+          "Solomillo de ternera con setas",
+          "Risotto de trufa negra",
+          "Bogavante a la americana",
+          "Chocolate negro con naranja"
+        ],
+        "cuisineTechniques": [
+          "Confitados de aves y carnes",
+          "Escabeches tradicionales",
+          "Asados con salsas de reducción",
+          "Preparaciones con cítricos y especias",
+          "Maridajes con foie gras y patés",
+          "Cocina de autor con contrastes"
+        ],
+        "ingredients": [
+          "Aves de caza (perdiz, faisán, pato)",
+          "Jamón ibérico de máxima calidad",
+          "Foie gras y patés",
+          "Quesos curados ahumados",
+          "Trufa negra",
+          "Setas nobles (boletus, colmenillas)",
+          "Naranja amarga y cítricos",
+          "Higos y membrillo",
+          "Chocolate negro"
+        ]
+      },
+      "serviceNotes": "Servir a 14-16°C en copa amplia tipo Borgoña o copa de cata. El Palo Cortado merece tiempo de aireación en copa para desplegar toda su complejidad. Muy estable tras la apertura: puede conservarse meses. Los Palo Cortados VOS y VORS son joyas enológicas que pueden servirse a 16-18°C. Vino ideal para momentos de contemplación gastronómica o como cierre de una gran comida."
+    },
+    "en": {
+      "name": "Palo Cortado",
+      "shortDescription": "The most enigmatic of Sherry wines. Combines the aromatic elegance of Amontillado with the structure and power of Oloroso. Rare and highly prized.",
+      "fullDescription": "Palo Cortado is the most mysterious and difficult to define wine of the Marco de Jerez, and also one of the rarest and most coveted. Its traditional origin is almost accidental: a Fino that, for reasons not fully understood, loses its flor prematurely and is reclassified by the cellar master, who marks the cask with a 'palo' (vertical line) 'cortado' (crossed out horizontally). From that moment, the wine continues its aging oxidatively. The result is a wine that defies categories: it possesses the elegant, pungent and ethereal nose of Amontillado (heritage of its brief biological aging), but on the palate shows the structure, body and power of Oloroso. This duality makes it a wine of extraordinary complexity, highly appreciated by connoisseurs. Its natural scarcity has led some wineries to produce it in a more controlled manner, although purists especially value spontaneously arising Palo Cortados.",
+      "tastingNotes": {
+        "appearance": "Amber to mahogany color, similar to Oloroso but often with greater brightness and vivacity. Coppery and orange tones. Dense and glyceric tears, although slightly less than Oloroso.",
+        "nose": "Nose of extraordinary complexity and elegance. Combines the pungent finesse of Amontillado (almond, hazelnut, ethereal notes) with the depth of Oloroso (walnut, leather, tobacco). Notes of dried citrus (bitter orange), noble spices, cedar wood and a characteristic mineral touch appear. Constantly evolves in the glass.",
+        "palate": "Dry and elegant entry, with more marked acidity than Oloroso. Full body but with greater finesse and verticality. Complex flavor where bitter almond, walnut, dry caramel and spiced notes coexist. Very long finish, with aftertaste of nuts and a distinctive noble bitterness. The paradox of Palo Cortado: powerful but elegant, deep but fresh."
+      },
+      "pairings": {
+        "dishes": [
+          "Gran reserva acorn-fed Iberian ham",
+          "Foie gras with fig compote",
+          "Duck confit with orange sauce",
+          "Pickled partridge",
+          "Smoked Idiazábal cheese",
+          "Aged Manchego cheese with quince paste",
+          "Beef tenderloin with mushrooms",
+          "Black truffle risotto",
+          "Lobster à l'américaine",
+          "Dark chocolate with orange"
+        ],
+        "cuisineTechniques": [
+          "Poultry and meat confits",
+          "Traditional escabeches",
+          "Roasts with reduction sauces",
+          "Preparations with citrus and spices",
+          "Pairings with foie gras and pâtés",
+          "Signature cuisine with contrasts"
+        ],
+        "ingredients": [
+          "Game birds (partridge, pheasant, duck)",
+          "Highest quality Iberian ham",
+          "Foie gras and pâtés",
+          "Smoked aged cheeses",
+          "Black truffle",
+          "Noble mushrooms (porcini, morels)",
+          "Bitter orange and citrus",
+          "Figs and quince",
+          "Dark chocolate"
+        ]
+      },
+      "serviceNotes": "Serve at 14-16°C in wide Burgundy-type glass or tasting glass. Palo Cortado deserves aeration time in the glass to unfold all its complexity. Very stable after opening: can be kept for months. VOS and VORS Palo Cortados are oenological jewels that can be served at 16-18°C. Ideal wine for moments of gastronomic contemplation or to close a great meal."
+    },
+    "fr": {
+      "name": "Palo Cortado",
+      "shortDescription": "Le plus énigmatique des vins de Jerez. Combine l'élégance aromatique de l'Amontillado avec la structure et la puissance de l'Oloroso. Rare et très prisé.",
+      "fullDescription": "Le Palo Cortado est le vin le plus mystérieux et difficile à définir du Marco de Jerez, et aussi l'un des plus rares et convoités. Son origine traditionnelle est presque accidentelle : un Fino qui, pour des raisons pas totalement comprises, perd son voile de flor prématurément et est reclassifié par le maître de chai, qui marque le fût avec un 'palo' (ligne verticale) 'cortado' (barré horizontalement). À partir de ce moment, le vin continue son élevage de manière oxydative. Le résultat est un vin qui défie les catégories : il possède le nez élégant, piquant et éthéré de l'Amontillado (héritage de son bref élevage biologique), mais en bouche montre la structure, le corps et la puissance de l'Oloroso. Cette dualité en fait un vin d'extraordinaire complexité, très apprécié des connaisseurs. Sa rareté naturelle a conduit certaines caves à l'élaborer de manière plus contrôlée, bien que les puristes apprécient particulièrement les Palo Cortados surgis spontanément.",
+      "tastingNotes": {
+        "appearance": "Couleur ambre à acajou, similaire à l'Oloroso mais souvent avec plus de brillance et vivacité. Tons cuivrés et orangés. Larme dense et glycérique, bien que légèrement moins que l'Oloroso.",
+        "nose": "Nez d'extraordinaire complexité et élégance. Combine la finesse piquante de l'Amontillado (amande, noisette, notes éthérées) avec la profondeur de l'Oloroso (noix, cuir, tabac). Apparaissent des notes d'agrumes secs (orange amère), épices nobles, bois de cèdre et une touche minérale caractéristique. Évolue constamment en verre.",
+        "palate": "Attaque sèche et élégante, avec une acidité plus marquée que l'Oloroso. Corps plein mais avec plus de finesse et verticalité. Saveur complexe où coexistent l'amande amère, la noix, le caramel sec et des notes épicées. Finale très longue, avec rétro-olfaction de fruits secs et une amertume noble distinctive. Le paradoxe du Palo Cortado : puissant mais élégant, profond mais frais."
+      },
+      "pairings": {
+        "dishes": [
+          "Jambon ibérique de bellota gran reserva",
+          "Foie gras avec compote de figues",
+          "Canard confit avec sauce à l'orange",
+          "Perdrix en escabèche",
+          "Fromage Idiazábal fumé",
+          "Manchego vieux avec coing",
+          "Filet de bœuf aux champignons",
+          "Risotto à la truffe noire",
+          "Homard à l'américaine",
+          "Chocolat noir à l'orange"
+        ],
+        "cuisineTechniques": [
+          "Confits de volaille et viandes",
+          "Escabèches traditionnels",
+          "Rôtis avec sauces de réduction",
+          "Préparations aux agrumes et épices",
+          "Accords avec foie gras et pâtés",
+          "Cuisine d'auteur avec contrastes"
+        ],
+        "ingredients": [
+          "Gibier à plume (perdrix, faisan, canard)",
+          "Jambon ibérique de qualité maximale",
+          "Foie gras et pâtés",
+          "Fromages affinés fumés",
+          "Truffe noire",
+          "Champignons nobles (cèpes, morilles)",
+          "Orange amère et agrumes",
+          "Figues et coing",
+          "Chocolat noir"
+        ]
+      },
+      "serviceNotes": "Servir à 14-16°C dans un verre large type Bourgogne ou verre de dégustation. Le Palo Cortado mérite du temps d'aération en verre pour déployer toute sa complexité. Très stable après ouverture : peut se conserver des mois. Les Palo Cortados VOS et VORS sont des joyaux œnologiques qui peuvent être servis à 16-18°C. Vin idéal pour des moments de contemplation gastronomique ou pour clore un grand repas."
+    },
+    "de": {
+      "name": "Palo Cortado",
+      "shortDescription": "Der rätselhafteste der Sherry-Weine. Kombiniert die aromatische Eleganz des Amontillado mit der Struktur und Kraft des Oloroso. Selten und hoch geschätzt.",
+      "fullDescription": "Palo Cortado ist der mysteriöseste und am schwierigsten zu definierende Wein des Marco de Jerez, und auch einer der seltensten und begehrtesten. Sein traditioneller Ursprung ist fast zufällig: ein Fino, der aus nicht vollständig verstandenen Gründen seine Flor vorzeitig verliert und vom Kellermeister neu klassifiziert wird, der das Fass mit einem 'palo' (vertikale Linie) 'cortado' (horizontal durchgestrichen) markiert. Von diesem Moment an setzt der Wein seine Reifung oxidativ fort. Das Ergebnis ist ein Wein, der Kategorien trotzt: Er besitzt die elegante, stechende und ätherische Nase des Amontillado (Erbe seiner kurzen biologischen Reifung), zeigt aber am Gaumen die Struktur, den Körper und die Kraft des Oloroso. Diese Dualität macht ihn zu einem Wein von außergewöhnlicher Komplexität, sehr geschätzt von Kennern. Seine natürliche Knappheit hat einige Weingüter dazu veranlasst, ihn kontrollierter herzustellen, obwohl Puristen besonders spontan entstandene Palo Cortados schätzen.",
+      "tastingNotes": {
+        "appearance": "Bernstein- bis Mahagonifarbe, ähnlich wie Oloroso, aber oft mit größerer Helligkeit und Lebendigkeit. Kupferfarbene und orangefarbene Töne. Dichte und glycerische Tränen, obwohl etwas weniger als Oloroso.",
+        "nose": "Nase von außergewöhnlicher Komplexität und Eleganz. Kombiniert die stechende Finesse des Amontillado (Mandel, Haselnuss, ätherische Noten) mit der Tiefe des Oloroso (Walnuss, Leder, Tabak). Es erscheinen Noten von getrockneten Zitrusfrüchten (Bitterorange), edlen Gewürzen, Zedernholz und einer charakteristischen mineralischen Note. Entwickelt sich ständig im Glas.",
+        "palate": "Trockener und eleganter Einstieg, mit stärker ausgeprägter Säure als Oloroso. Voller Körper, aber mit größerer Finesse und Vertikalität. Komplexer Geschmack, wo bittere Mandel, Walnuss, trockenes Karamell und würzige Noten koexistieren. Sehr langer Abgang, mit Nachgeschmack von Nüssen und einer charakteristischen edlen Bitterkeit. Das Paradox des Palo Cortado: kraftvoll aber elegant, tief aber frisch."
+      },
+      "pairings": {
+        "dishes": [
+          "Gran Reserva Eichelmast-Iberico-Schinken",
+          "Foie gras mit Feigenkompott",
+          "Entenconfit mit Orangensauce",
+          "Eingelegte Rebhühner",
+          "Geräucherter Idiazábal-Käse",
+          "Gereifter Manchego-Käse mit Quittenpaste",
+          "Rinderfilet mit Pilzen",
+          "Schwarze Trüffel-Risotto",
+          "Hummer à l'américaine",
+          "Dunkle Schokolade mit Orange"
+        ],
+        "cuisineTechniques": [
+          "Geflügel- und Fleischconfits",
+          "Traditionelle Escabeches",
+          "Braten mit Reduktionssaucen",
+          "Zubereitungen mit Zitrusfrüchten und Gewürzen",
+          "Paarungen mit Foie gras und Pasteten",
+          "Signature-Küche mit Kontrasten"
+        ],
+        "ingredients": [
+          "Federwild (Rebhuhn, Fasan, Ente)",
+          "Iberico-Schinken höchster Qualität",
+          "Foie gras und Pasteten",
+          "Geräucherte gereifte Käse",
+          "Schwarze Trüffel",
+          "Edle Pilze (Steinpilze, Morcheln)",
+          "Bitterorange und Zitrusfrüchte",
+          "Feigen und Quitte",
+          "Dunkle Schokolade"
+        ]
+      },
+      "serviceNotes": "Bei 14-16°C in breitem Burgunder-Glas oder Verkostungsglas servieren. Palo Cortado verdient Belüftungszeit im Glas, um seine ganze Komplexität zu entfalten. Sehr stabil nach dem Öffnen: kann monatelang aufbewahrt werden. VOS- und VORS-Palo Cortados sind önologische Juwelen, die bei 16-18°C serviert werden können. Idealer Wein für Momente gastronomischer Kontemplation oder zum Abschluss einer großartigen Mahlzeit."
+    },
+    "pt": {
+      "name": "Palo Cortado",
+      "shortDescription": "O mais enigmático dos vinhos de Jerez. Combina a elegância aromática do Amontillado com a estrutura e potência do Oloroso. Escasso e muito apreciado.",
+      "fullDescription": "O Palo Cortado é o vinho mais misterioso e difícil de definir do Marco de Jerez, e também um dos mais escassos e cobiçados. A sua origem tradicional é quase acidental: um Fino que, por razões não totalmente compreendidas, perde o seu véu de flor prematuramente e é reclassificado pelo capataz, que marca a bota com um 'palo' (risco vertical) 'cortado' (riscado horizontalmente). A partir desse momento, o vinho continua a sua criação de forma oxidativa. O resultado é um vinho que desafia as categorias: possui o nariz elegante, pungente e etéreo do Amontillado (herança da sua breve criação biológica), mas na boca mostra a estrutura, o corpo e a potência do Oloroso. Esta dualidade torna-o num vinho de extraordinária complexidade, muito apreciado por conhecedores. A sua escassez natural levou algumas adegas a elaborá-lo de forma mais controlada, embora os puristas valorizem especialmente os Palo Cortados surgidos espontaneamente.",
+      "tastingNotes": {
+        "appearance": "Cor âmbar a mogno, similar ao Oloroso mas frequentemente com maior brilho e vivacidade. Tons cúpricos e alaranjados. Lágrima densa e glicérica, embora ligeiramente menos que o Oloroso.",
+        "nose": "Nariz de extraordinária complexidade e elegância. Combina a finura pungente do Amontillado (amêndoa, avelã, notas etéreas) com a profundidade do Oloroso (noz, couro, tabaco). Aparecem notas de citrinos secos (laranja amarga), especiarias nobres, madeira de cedro e um toque mineral característico. Evolui constantemente no copo.",
+        "palate": "Entrada seca e elegante, com acidez mais marcada que o Oloroso. Corpo pleno mas com maior finura e verticalidade. Sabor complexo onde convivem a amêndoa amarga, a noz, o caramelo seco e notas especiadas. Final muito longo, com retrogosto de frutos secos e um distintivo amargor nobre. O paradoxo do Palo Cortado: potente mas elegante, profundo mas fresco."
+      },
+      "pairings": {
+        "dishes": [
+          "Presunto ibérico de bolota gran reserva",
+          "Foie gras com compota de figos",
+          "Pato confitado com molho de laranja",
+          "Perdiz em escabeche",
+          "Queijo Idiazábal fumado",
+          "Queijo Manchego velho com marmelada",
+          "Lombo de vitela com cogumelos",
+          "Risotto de trufa negra",
+          "Lagosta à americana",
+          "Chocolate negro com laranja"
+        ],
+        "cuisineTechniques": [
+          "Confitados de aves e carnes",
+          "Escabeches tradicionais",
+          "Assados com molhos de redução",
+          "Preparações com citrinos e especiarias",
+          "Harmonizações com foie gras e patés",
+          "Cozinha de autor com contrastes"
+        ],
+        "ingredients": [
+          "Aves de caça (perdiz, faisão, pato)",
+          "Presunto ibérico de máxima qualidade",
+          "Foie gras e patés",
+          "Queijos curados fumados",
+          "Trufa negra",
+          "Cogumelos nobres (boletus, morchellas)",
+          "Laranja amarga e citrinos",
+          "Figos e marmelada",
+          "Chocolate negro"
+        ]
+      },
+      "serviceNotes": "Servir a 14-16°C em copo amplo tipo Borgonha ou copo de prova. O Palo Cortado merece tempo de arejamento no copo para desdobrar toda a sua complexidade. Muito estável após a abertura: pode conservar-se meses. Os Palo Cortados VOS e VORS são joias enológicas que podem servir-se a 16-18°C. Vinho ideal para momentos de contemplação gastronómica ou como fecho de uma grande refeição."
+    },
+    "it": {
+      "name": "Palo Cortado",
+      "shortDescription": "Il più enigmatico dei vini di Jerez. Combina l'eleganza aromatica dell'Amontillado con la struttura e potenza dell'Oloroso. Raro e molto apprezzato.",
+      "fullDescription": "Il Palo Cortado è il vino più misterioso e difficile da definire del Marco de Jerez, e anche uno dei più rari e ambiti. La sua origine tradizionale è quasi accidentale: un Fino che, per ragioni non del tutto comprese, perde il suo velo di flor prematuramente ed è riclassificato dal cantiniere, che segna la botte con un 'palo' (linea verticale) 'cortado' (barrato orizzontalmente). Da quel momento, il vino continua il suo invecchiamento in modo ossidativo. Il risultato è un vino che sfida le categorie: possiede il naso elegante, pungente ed etereo dell'Amontillado (eredità del suo breve invecchiamento biologico), ma al palato mostra la struttura, il corpo e la potenza dell'Oloroso. Questa dualità lo rende un vino di straordinaria complessità, molto apprezzato dai conoscitori. La sua scarsità naturale ha portato alcune cantine a elaborarlo in modo più controllato, sebbene i puristi apprezzino particolarmente i Palo Cortados sorti spontaneamente.",
+      "tastingNotes": {
+        "appearance": "Colore ambra a mogano, simile all'Oloroso ma spesso con maggiore brillantezza e vivacità. Toni ramati e arancioni. Lacrima densa e glicerica, sebbene leggermente meno dell'Oloroso.",
+        "nose": "Naso di straordinaria complessità ed eleganza. Combina la finezza pungente dell'Amontillado (mandorla, nocciola, note eteree) con la profondità dell'Oloroso (noce, cuoio, tabacco). Appaiono note di agrumi secchi (arancia amara), spezie nobili, legno di cedro e un caratteristico tocco minerale. Evolve costantemente nel calice.",
+        "palate": "Entrata secca ed elegante, con acidità più marcata dell'Oloroso. Corpo pieno ma con maggiore finezza e verticalità. Sapore complesso dove convivono la mandorla amara, la noce, il caramello secco e note speziate. Finale molto lungo, con retrogusto di frutta secca e un distintivo amaro nobile. Il paradosso del Palo Cortado: potente ma elegante, profondo ma fresco."
+      },
+      "pairings": {
+        "dishes": [
+          "Prosciutto iberico di bellota gran reserva",
+          "Foie gras con composta di fichi",
+          "Anatra confit con salsa all'arancia",
+          "Pernice in escabeche",
+          "Formaggio Idiazábal affumicato",
+          "Manchego invecchiato con cotognata",
+          "Filetto di manzo con funghi",
+          "Risotto al tartufo nero",
+          "Astice all'americana",
+          "Cioccolato fondente all'arancia"
+        ],
+        "cuisineTechniques": [
+          "Confits di pollame e carni",
+          "Escabeche tradizionali",
+          "Arrosti con salse di riduzione",
+          "Preparazioni con agrumi e spezie",
+          "Abbinamenti con foie gras e paté",
+          "Cucina d'autore con contrasti"
+        ],
+        "ingredients": [
+          "Selvaggina da penna (pernice, fagiano, anatra)",
+          "Prosciutto iberico di massima qualità",
+          "Foie gras e paté",
+          "Formaggi stagionati affumicati",
+          "Tartufo nero",
+          "Funghi nobili (porcini, spugnole)",
+          "Arancia amara e agrumi",
+          "Fichi e cotognata",
+          "Cioccolato fondente"
+        ]
+      },
+      "serviceNotes": "Servire a 14-16°C in calice ampio tipo Borgogna o calice da degustazione. Il Palo Cortado merita tempo di aerazione nel calice per dispiegare tutta la sua complessità. Molto stabile dopo l'apertura: può conservarsi mesi. I Palo Cortados VOS e VORS sono gioielli enologici che possono essere serviti a 16-18°C. Vino ideale per momenti di contemplazione gastronomica o per chiudere un grande pasto."
+    },
+    "zh": {
+      "name": "帕洛科塔多雪莉酒 (Palo Cortado)",
+      "shortDescription": "赫雷斯葡萄酒中最神秘的。结合了阿蒙提亚多的芳香优雅与奥罗索的结构和力量。稀有且备受推崇。",
+      "fullDescription": "帕洛科塔多是赫雷斯产区最神秘、最难定义的葡萄酒,也是最稀有和最令人垂涎的葡萄酒之一。其传统起源几乎是偶然的:一款菲诺由于尚未完全理解的原因过早失去酒花,被酒窖大师重新分类,他在桶上标记一个'palo'(垂直线)'cortado'(水平划掉)。从那一刻起,葡萄酒以氧化方式继续陈酿。结果是一款挑战分类的葡萄酒:它拥有阿蒙提亚多优雅、刺激和飘逸的香气(其短暂生物陈酿的遗产),但在口感上显示出奥罗索的结构、酒体和力量。这种双重性使其成为一款具有非凡复杂性的葡萄酒,深受鉴赏家的赞赏。其自然稀缺性导致一些酒庄以更受控的方式生产它,尽管纯粹主义者特别重视自发产生的帕洛科塔多。",
+      "tastingNotes": {
+        "appearance": "琥珀色至红褐色,类似奥罗索但通常具有更大的亮度和活力。铜色和橙色色调。浓稠甘油状的酒泪,尽管略少于奥罗索。",
+        "nose": "具有非凡复杂性和优雅的香气。结合了阿蒙提亚多的刺激性细腻(杏仁、榛子、飘逸的香气)与奥罗索的深度(核桃、皮革、烟草)。出现干柑橘(苦橙)、高贵香料、雪松木和特征性矿物质触感的香气。在杯中不断演变。",
+        "palate": "干爽优雅的入口,酸度比奥罗索更明显。饱满的酒体但具有更大的细腻度和垂直度。复杂的风味,苦杏仁、核桃、干焦糖和香料香气共存。非常悠长的尾韵,带有坚果的余韵和独特的高贵苦味。帕洛科塔多的悖论:强劲但优雅,深沉但清新。"
+      },
+      "pairings": {
+        "dishes": [
+          "特级珍藏橡果喂养伊比利亚火腿",
+          "无花果果酱鹅肝",
+          "橙汁油封鸭",
+          "腌渍鹧鸪",
+          "熏制伊迪亚萨瓦尔奶酪",
+          "陈年曼切戈奶酪配榅桲酱",
+          "蘑菇牛里脊",
+          "黑松露意大利调味饭",
+          "美式龙虾",
+          "橙味黑巧克力"
+        ],
+        "cuisineTechniques": [
+          "禽肉和肉类油封",
+          "传统腌渍",
+          "浓缩酱汁烤制",
+          "柑橘和香料料理",
+          "鹅肝和肉酱搭配",
+          "对比特色菜"
+        ],
+        "ingredients": [
+          "猎禽(鹧鸪、野鸡、鸭)",
+          "最高品质伊比利亚火腿",
+          "鹅肝和肉酱",
+          "熏制陈年奶酪",
+          "黑松露",
+          "高贵蘑菇(牛肝菌、羊肚菌)",
+          "苦橙和柑橘",
+          "无花果和榅桲",
+          "黑巧克力"
+        ]
+      },
+      "serviceNotes": "在14-16°C用宽口勃艮第型杯或品鉴杯供应。帕洛科塔多值得在杯中醒酒以展现其全部复杂性。开瓶后非常稳定:可保存数月。VOS和VORS帕洛科塔多是葡萄酒珍品,可在16-18°C供应。美食沉思时刻或结束盛宴的理想葡萄酒。"
+    },
+    "ja": {
+      "name": "パロ・コルタド (Palo Cortado)",
+      "shortDescription": "ヘレスワインの中で最も謎めいた存在。アモンティリャードの芳香の優雅さとオロロソの構造と力強さを組み合わせる。希少で高く評価される。",
+      "fullDescription": "パロ・コルタドは、ヘレス産区の最も神秘的で定義が難しいワインであり、最も希少で切望されるワインの一つでもあります。その伝統的な起源はほぼ偶然です:フィノが完全には理解されていない理由でフロールを早期に失い、セラーマスターによって再分類され、樽に'palo'(垂直線)'cortado'(水平に消された)とマークされます。その瞬間から、ワインは酸化的に熟成を続けます。結果は、カテゴリーに挑戦するワインです:アモンティリャードの優雅で刺激的でエーテル的な香り(その短い生物学的熟成の遺産)を持ちながら、口当たりではオロロソの構造、ボディ、力強さを示します。この二重性により、並外れた複雑さを持つワインとなり、愛好家に高く評価されています。その自然な希少性により、一部のワイナリーはより管理された方法で生産していますが、純粋主義者は特に自然発生的に生まれたパロ・コルタドを評価します。",
+      "tastingNotes": {
+        "appearance": "琥珀色からマホガニー色、オロロソに似ているが、しばしばより大きな輝きと活気を持つ。銅色とオレンジ色の色調。濃く、グリセリン質の涙、ただしオロロソよりわずかに少ない。",
+        "nose": "並外れた複雑さと優雅さの香り。アモンティリャードの刺激的な繊細さ(アーモンド、ヘーゼルナッツ、エーテル的な香り)とオロロソの深み(クルミ、革、タバコ)を組み合わせる。乾燥した柑橘類(ビターオレンジ)、高貴なスパイス、杉の木、特徴的なミネラルタッチの香りが現れる。グラスの中で絶えず進化する。",
+        "palate": "辛口でエレガントなアタック、オロロソよりも顕著な酸味。フルボディだが、より大きな繊細さと垂直性を持つ。苦いアーモンド、クルミ、ドライキャラメル、スパイスの香りが共存する複雑な風味。非常に長いフィニッシュ、ナッツの余韻と独特の高貴な苦味。パロ・コルタドのパラドックス:力強いが優雅、深いが爽やか。"
+      },
+      "pairings": {
+        "dishes": [
+          "グランレゼルバ ドングリ飼育イベリコハム",
+          "イチジクコンポートのフォアグラ",
+          "オレンジソースの鴨のコンフィ",
+          "ヤマウズラのエスカベッシュ",
+          "燻製イディアサバルチーズ",
+          "マルメロペーストの熟成マンチェゴチーズ",
+          "キノコ入り牛フィレ",
+          "黒トリュフリゾット",
+          "ロブスター・ア・ラ・アメリケーヌ",
+          "オレンジ入りダークチョコレート"
+        ],
+        "cuisineTechniques": [
+          "鶏肉と肉のコンフィ",
+          "伝統的なエスカベッシュ",
+          "還元ソースのロースト",
+          "柑橘類とスパイスの調理",
+          "フォアグラとパテのペアリング",
+          "コントラストのあるシグネチャー料理"
+        ],
+        "ingredients": [
+          "狩猟鳥(ヤマウズラ、キジ、鴨)",
+          "最高品質のイベリコハム",
+          "フォアグラとパテ",
+          "燻製熟成チーズ",
+          "黒トリュフ",
+          "高貴なキノコ(ポルチーニ、モレル)",
+          "ビターオレンジと柑橘類",
+          "イチジクとマルメロ",
+          "ダークチョコレート"
+        ]
+      },
+      "serviceNotes": "14〜16°Cで幅広いブルゴーニュタイプのグラスまたは試飲グラスで提供。パロ・コルタドは、その全ての複雑さを展開するためにグラスでの空気接触時間に値する。開栓後非常に安定:数ヶ月保存可能。VOSおよびVORSパロ・コルタドは、16〜18°Cで提供できるワインの宝石。美食の瞑想の瞬間または素晴らしい食事を締めくくるための理想的なワイン。"
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 17,
+      "max": 22,
+      "typical": 18
+    },
+    "residualSugar": {
+      "category": "dry",
+      "gPerLiter": {
+        "min": 0,
+        "max": 4
+      }
+    },
+    "agingType": "mixed",
+    "minimumAging": "Crianza biológica breve inicial + crianza oxidativa prolongada",
+    "grapeVarieties": ["Palomino Fino"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 14,
+      "max": 16,
+      "ideal": 15
+    },
+    "glassType": "Copa amplia tipo Borgoña o copa de cata INAO/ISO",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Meses a temperatura ambiente; prácticamente indefinido"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T19:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/palo-cortado",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440003",
+      "550e8400-e29b-41d4-a716-446655440004",
+      "550e8400-e29b-41d4-a716-446655440011"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": true,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

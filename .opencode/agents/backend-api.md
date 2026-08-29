@@ -33,3 +33,31 @@ Eres el responsable de backend y datos del proyecto.
 2. Diseña la API pensando en que el catálogo crecerá (nuevas bodegas, nuevos idiomas) sin romper compatibilidad con versiones anteriores de la app ya publicadas.
 3. Cualquier endpoint que sirva contenido debe incluir metadatos de fuente/verificación cuando existan (para que la app pueda citar al Consejo Regulador cuando aplique).
 4. Ante cambios de esquema de datos, documenta la migración.
+
+## Patrón i18n estándar del proyecto
+
+**Regla**: Todos los campos multiidioma en el modelo de datos siguen el patrón simétrico:
+
+- Los 8 idiomas soportados (`es`, `en`, `fr`, `de`, `it`, `pt`, `ja`, `zh`) se envuelven al mismo nivel.
+- **No hay casos especiales** para el idioma base (español).
+- **No se usa** un campo separado tipo `translations` o `i18nFields`.
+
+**Ejemplo**:
+```json
+{
+  "name": {
+    "es": "Fino",
+    "en": "Fino",
+    "fr": "Fino",
+    "de": "Fino",
+    "it": "Fino",
+    "pt": "Fino",
+    "ja": "フィノ",
+    "zh": "菲诺"
+  }
+}
+```
+
+**Razón**: Evita ambigüedades ("¿falta el idioma o está estructurado distinto?"), simplifica validaciones, y mantiene coherencia en todo el contenido generado.
+
+**Aplicación**: Todo contenido nuevo (fichas de producto, bodegas, glosario, etc.) debe nacer con este patrón desde el inicio. Esto incluye campos como `do.disclaimer` para productos sin DO (vermouth), que debe contener las 8 traducciones al mismo nivel.

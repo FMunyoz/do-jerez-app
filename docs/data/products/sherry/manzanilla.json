@@ -1,0 +1,433 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440002",
+  "slug": "manzanilla",
+  "category": "sherry",
+  "type": "manzanilla",
+  
+  "do": {
+    "protected": true,
+    "name": "Manzanilla-Sanlúcar de Barrameda",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Manzanilla",
+      "shortDescription": "Vino generoso seco de crianza biológica exclusiva de Sanlúcar de Barrameda. Más ligero y salino que el Fino, con carácter atlántico inconfundible.",
+      "fullDescription": "La Manzanilla es el único vino de Jerez que posee su propia Denominación de Origen: 'Manzanilla-Sanlúcar de Barrameda'. Esta distinción no es caprichosa: las condiciones microclimáticas únicas de Sanlúcar —situada en la desembocadura del Guadalquivir, con humedad relativa más alta y temperaturas más suaves que Jerez— permiten que el velo de flor se mantenga activo durante todo el año, sin las interrupciones estivales que sufre en otras localidades. El resultado es un vino de crianza biológica más prolongada y constante, que desarrolla un perfil sensorial diferenciado: más ligero, más fresco, con una salinidad y un carácter yodado que evocan directamente el mar. La Manzanilla comparte con el Fino la uva (Palomino), el encabezado (15-15,5% vol.) y el sistema de criaderas y soleras, pero su terroir la hace única. La 'Manzanilla Pasada' es aquella que ha permanecido más tiempo en crianza, desarrollando mayor complejidad.",
+      "tastingNotes": {
+        "appearance": "Color amarillo pajizo muy pálido, el más claro de todos los vinos de Jerez. Brillante, con reflejos acerados y verdosos. Lágrima fina y ligera, casi acuosa.",
+        "nose": "Nariz delicada y elegante, con intenso carácter salino y yodado. Notas de almendra fresca, manzanilla (la flor, que le da nombre), camomila y heno seco. Fondo de masa de pan, levadura y un distintivo aroma a brisa marina. Más sutil y menos punzante que el Fino.",
+        "palate": "Entrada fresca y ligera, la más etérea de los vinos de Jerez. Acidez viva pero integrada. Sabor almendrado fino, con marcada salinidad que recuerda al agua de mar. Amargor elegante y contenido. Final largo, limpio y refrescante, con persistente recuerdo salino y de frutos secos."
+      },
+      "pairings": {
+        "dishes": [
+          "Langostinos de Sanlúcar cocidos",
+          "Gambas blancas de Huelva",
+          "Cigalas a la plancha con sal gorda",
+          "Fritura de pescado sanluqueña",
+          "Tortillitas de camarones",
+          "Papas aliñás con melva",
+          "Boquerones en vinagre",
+          "Navajas a la plancha",
+          "Erizo de mar",
+          "Sushi y sashimi variados",
+          "Ostras y almejas crudas"
+        ],
+        "cuisineTechniques": [
+          "Cocción simple de mariscos (cocidos, a la plancha)",
+          "Frituras ligeras andaluzas",
+          "Crudos de pescado y marisco",
+          "Marinados con cítricos",
+          "Escabeches suaves",
+          "Preparaciones con algas"
+        ],
+        "ingredients": [
+          "Mariscos de concha y crustáceos",
+          "Pescados blancos de roca",
+          "Algas marinas",
+          "Limón y lima",
+          "Aceite de oliva virgen extra",
+          "Sal marina",
+          "Perejil fresco",
+          "Ajo tierno"
+        ]
+      },
+      "serviceNotes": "Servir muy fría, entre 6-8°C (incluso 5°C en verano). Utilizar copa de vino blanco o catavinos. La Manzanilla es aún más sensible a la oxidación que el Fino: consumir en el día de apertura para máxima expresión. En Sanlúcar se sirve tradicionalmente en pequeñas cañas que se renuevan constantemente. Para restauración, imprescindible sistema de preservación o formatos pequeños. La Manzanilla Pasada admite temperaturas ligeramente superiores (8-10°C)."
+    },
+    "en": {
+      "name": "Manzanilla",
+      "shortDescription": "Dry generoso wine with biological aging exclusive to Sanlúcar de Barrameda. Lighter and more saline than Fino, with an unmistakable Atlantic character.",
+      "fullDescription": "Manzanilla is the only Sherry wine that has its own Denomination of Origin: 'Manzanilla-Sanlúcar de Barrameda'. This distinction is not arbitrary: the unique microclimatic conditions of Sanlúcar—located at the mouth of the Guadalquivir, with higher relative humidity and milder temperatures than Jerez—allow the flor to remain active throughout the year, without the summer interruptions it suffers in other locations. The result is a wine with more prolonged and constant biological aging, which develops a differentiated sensory profile: lighter, fresher, with a salinity and iodine character that directly evoke the sea. Manzanilla shares with Fino the grape (Palomino), the fortification (15-15.5% ABV) and the criaderas and soleras system, but its terroir makes it unique. 'Manzanilla Pasada' is one that has remained longer in aging, developing greater complexity.",
+      "tastingNotes": {
+        "appearance": "Very pale straw yellow color, the lightest of all Sherry wines. Bright, with steely and greenish reflections. Fine and light tears, almost watery.",
+        "nose": "Delicate and elegant nose, with intense saline and iodine character. Notes of fresh almond, chamomile (the flower that gives it its name), camomile and dry hay. Background of bread dough, yeast and a distinctive sea breeze aroma. More subtle and less pungent than Fino.",
+        "palate": "Fresh and light entry, the most ethereal of Sherry wines. Lively but integrated acidity. Fine almond flavor, with marked salinity reminiscent of seawater. Elegant and restrained bitterness. Long, clean and refreshing finish, with persistent saline and nutty memory."
+      },
+      "pairings": {
+        "dishes": [
+          "Boiled langoustines from Sanlúcar",
+          "White prawns from Huelva",
+          "Grilled scampi with coarse salt",
+          "Fried fish from Sanlúcar",
+          "Shrimp fritters",
+          "Seasoned potatoes with frigate tuna",
+          "Marinated anchovies",
+          "Grilled razor clams",
+          "Sea urchin",
+          "Assorted sushi and sashimi",
+          "Raw oysters and clams"
+        ],
+        "cuisineTechniques": [
+          "Simple shellfish cooking (boiled, grilled)",
+          "Light Andalusian frying",
+          "Raw fish and shellfish",
+          "Citrus marinades",
+          "Light escabeches",
+          "Seaweed preparations"
+        ],
+        "ingredients": [
+          "Shellfish and crustaceans",
+          "White rock fish",
+          "Seaweed",
+          "Lemon and lime",
+          "Extra virgin olive oil",
+          "Sea salt",
+          "Fresh parsley",
+          "Young garlic"
+        ]
+      },
+      "serviceNotes": "Serve very cold, between 6-8°C (even 5°C in summer). Use white wine glass or catavinos. Manzanilla is even more sensitive to oxidation than Fino: consume on the day of opening for maximum expression. In Sanlúcar it is traditionally served in small cañas that are constantly renewed. For restaurant service, preservation system or small formats are essential. Manzanilla Pasada allows slightly higher temperatures (8-10°C)."
+    },
+    "fr": {
+      "name": "Manzanilla",
+      "shortDescription": "Vin generoso sec d'élevage biologique exclusif de Sanlúcar de Barrameda. Plus léger et salin que le Fino, avec un caractère atlantique incomparable.",
+      "fullDescription": "La Manzanilla est le seul vin de Jerez qui possède sa propre Dénomination d'Origine : 'Manzanilla-Sanlúcar de Barrameda'. Cette distinction n'est pas arbitraire : les conditions microclimatiques uniques de Sanlúcar—située à l'embouchure du Guadalquivir, avec une humidité relative plus élevée et des températures plus douces que Jerez—permettent au voile de flor de rester actif toute l'année, sans les interruptions estivales qu'il subit dans d'autres localités. Le résultat est un vin d'élevage biologique plus prolongé et constant, qui développe un profil sensoriel différencié : plus léger, plus frais, avec une salinité et un caractère iodé qui évoquent directement la mer. La Manzanilla partage avec le Fino le raisin (Palomino), le mutage (15-15,5% vol.) et le système de criaderas et soleras, mais son terroir la rend unique. La 'Manzanilla Pasada' est celle qui est restée plus longtemps en élevage, développant une plus grande complexité.",
+      "tastingNotes": {
+        "appearance": "Couleur jaune paille très pâle, la plus claire de tous les vins de Jerez. Brillante, avec des reflets acérés et verdâtres. Larme fine et légère, presque aqueuse.",
+        "nose": "Nez délicat et élégant, avec un intense caractère salin et iodé. Notes d'amande fraîche, de camomille (la fleur qui lui donne son nom), de camomille et de foin sec. Fond de pâte à pain, de levure et un arôme distinctif de brise marine. Plus subtil et moins piquant que le Fino.",
+        "palate": "Attaque fraîche et légère, la plus éthérée des vins de Jerez. Acidité vive mais intégrée. Saveur d'amande fine, avec une salinité marquée qui rappelle l'eau de mer. Amertume élégante et contenue. Finale longue, propre et rafraîchissante, avec un souvenir persistant salin et de fruits secs."
+      },
+      "pairings": {
+        "dishes": [
+          "Langoustines de Sanlúcar bouillies",
+          "Gambas blanches de Huelva",
+          "Langoustines grillées au gros sel",
+          "Friture de poisson de Sanlúcar",
+          "Beignets de crevettes",
+          "Pommes de terre assaisonnées avec thon",
+          "Anchois marinés",
+          "Couteaux grillés",
+          "Oursin",
+          "Sushi et sashimi variés",
+          "Huîtres et palourdes crues"
+        ],
+        "cuisineTechniques": [
+          "Cuisson simple de fruits de mer (bouillis, grillés)",
+          "Fritures légères andalouses",
+          "Crus de poisson et fruits de mer",
+          "Marinades citriques",
+          "Escabèches légères",
+          "Préparations aux algues"
+        ],
+        "ingredients": [
+          "Fruits de mer et crustacés",
+          "Poissons blancs de roche",
+          "Algues marines",
+          "Citron et citron vert",
+          "Huile d'olive vierge extra",
+          "Sel marin",
+          "Persil frais",
+          "Ail tendre"
+        ]
+      },
+      "serviceNotes": "Servir très frais, entre 6-8°C (même 5°C en été). Utiliser un verre à vin blanc ou catavinos. La Manzanilla est encore plus sensible à l'oxydation que le Fino : consommer le jour de l'ouverture pour une expression maximale. À Sanlúcar, elle est traditionnellement servie dans de petites cañas qui sont constamment renouvelées. Pour la restauration, système de préservation ou petits formats indispensables. La Manzanilla Pasada permet des températures légèrement supérieures (8-10°C)."
+    },
+    "de": {
+      "name": "Manzanilla",
+      "shortDescription": "Trockener Generoso-Wein mit biologischer Reifung exklusiv aus Sanlúcar de Barrameda. Leichter und salziger als Fino, mit unverwechselbarem atlantischem Charakter.",
+      "fullDescription": "Manzanilla ist der einzige Sherry-Wein, der seine eigene Herkunftsbezeichnung besitzt: 'Manzanilla-Sanlúcar de Barrameda'. Diese Unterscheidung ist nicht willkürlich: Die einzigartigen mikroklimatischen Bedingungen von Sanlúcar—an der Mündung des Guadalquivir gelegen, mit höherer relativer Luftfeuchtigkeit und milderen Temperaturen als Jerez—ermöglichen es der Flor, das ganze Jahr über aktiv zu bleiben, ohne die sommerlichen Unterbrechungen, die sie an anderen Orten erleidet. Das Ergebnis ist ein Wein mit längerer und konstanterer biologischer Reifung, der ein differenziertes sensorisches Profil entwickelt: leichter, frischer, mit einer Salzigkeit und einem Jodcharakter, die direkt an das Meer erinnern. Manzanilla teilt mit Fino die Traube (Palomino), die Aufspritung (15-15,5% Vol.) und das Criaderas- und Soleras-System, aber ihr Terroir macht sie einzigartig. 'Manzanilla Pasada' ist eine, die länger gereift ist und größere Komplexität entwickelt hat.",
+      "tastingNotes": {
+        "appearance": "Sehr blasse strohgelbe Farbe, die hellste aller Sherry-Weine. Brillant, mit stählernen und grünlichen Reflexen. Feine und leichte Tränen, fast wässrig.",
+        "nose": "Delikate und elegante Nase, mit intensivem salzigem und jodigem Charakter. Noten von frischer Mandel, Kamille (die Blume, die ihr ihren Namen gibt), Kamille und trockenem Heu. Hintergrund von Brotteig, Hefe und einem charakteristischen Meeresbrisenaroma. Subtiler und weniger stechend als Fino.",
+        "palate": "Frischer und leichter Einstieg, der ätherischste der Sherry-Weine. Lebhafte, aber integrierte Säure. Feiner Mandelgeschmack, mit ausgeprägter Salzigkeit, die an Meerwasser erinnert. Elegante und zurückhaltende Bitterkeit. Langer, sauberer und erfrischender Abgang, mit anhaltendem salzigem und nussigem Gedächtnis."
+      },
+      "pairings": {
+        "dishes": [
+          "Gekochte Langusten aus Sanlúcar",
+          "Weiße Garnelen aus Huelva",
+          "Gegrillte Kaisergranaten mit grobem Salz",
+          "Gebratener Fisch aus Sanlúcar",
+          "Garnelen-Krapfen",
+          "Gewürzte Kartoffeln mit Thunfisch",
+          "Marinierte Sardellen",
+          "Gegrillte Schwertmuscheln",
+          "Seeigel",
+          "Verschiedene Sushi und Sashimi",
+          "Rohe Austern und Muscheln"
+        ],
+        "cuisineTechniques": [
+          "Einfaches Kochen von Meeresfrüchten (gekocht, gegrillt)",
+          "Leichtes andalusisches Frittieren",
+          "Roher Fisch und Meeresfrüchte",
+          "Zitrus-Marinaden",
+          "Leichte Escabeches",
+          "Zubereitungen mit Algen"
+        ],
+        "ingredients": [
+          "Muscheln und Krustentiere",
+          "Weiße Felsenfische",
+          "Meeresalgen",
+          "Zitrone und Limette",
+          "Natives Olivenöl extra",
+          "Meersalz",
+          "Frische Petersilie",
+          "Junger Knoblauch"
+        ]
+      },
+      "serviceNotes": "Sehr kalt servieren, zwischen 6-8°C (sogar 5°C im Sommer). Weißweinglas oder Catavinos verwenden. Manzanilla ist noch empfindlicher gegenüber Oxidation als Fino: am Tag der Öffnung konsumieren für maximale Expression. In Sanlúcar wird sie traditionell in kleinen Cañas serviert, die ständig erneuert werden. Für den Restaurantservice sind Konservierungssystem oder kleine Formate unerlässlich. Manzanilla Pasada erlaubt etwas höhere Temperaturen (8-10°C)."
+    },
+    "pt": {
+      "name": "Manzanilla",
+      "shortDescription": "Vinho generoso seco de criação biológica exclusiva de Sanlúcar de Barrameda. Mais leve e salino que o Fino, com caráter atlântico inconfundível.",
+      "fullDescription": "A Manzanilla é o único vinho de Jerez que possui a sua própria Denominação de Origem: 'Manzanilla-Sanlúcar de Barrameda'. Esta distinção não é arbitrária: as condições microclimáticas únicas de Sanlúcar—situada na foz do Guadalquivir, com humidade relativa mais alta e temperaturas mais suaves que Jerez—permitem que o véu de flor se mantenha ativo durante todo o ano, sem as interrupções estivais que sofre noutras localidades. O resultado é um vinho de criação biológica mais prolongada e constante, que desenvolve um perfil sensorial diferenciado: mais leve, mais fresco, com uma salinidade e um caráter iodado que evocam diretamente o mar. A Manzanilla partilha com o Fino a uva (Palomino), a fortificação (15-15,5% vol.) e o sistema de criaderas e soleras, mas o seu terroir torna-a única. A 'Manzanilla Pasada' é aquela que permaneceu mais tempo em criação, desenvolvendo maior complexidade.",
+      "tastingNotes": {
+        "appearance": "Cor amarelo palha muito pálido, a mais clara de todos os vinhos de Jerez. Brilhante, com reflexos acerados e esverdeados. Lágrima fina e leve, quase aquosa.",
+        "nose": "Nariz delicado e elegante, com intenso caráter salino e iodado. Notas de amêndoa fresca, camomila (a flor que lhe dá o nome), camomila e feno seco. Fundo de massa de pão, levedura e um distintivo aroma a brisa marinha. Mais subtil e menos pungente que o Fino.",
+        "palate": "Entrada fresca e leve, a mais etérea dos vinhos de Jerez. Acidez viva mas integrada. Sabor amendoado fino, com marcada salinidade que recorda a água do mar. Amargor elegante e contido. Final longo, limpo e refrescante, com persistente memória salina e de frutos secos."
+      },
+      "pairings": {
+        "dishes": [
+          "Lagostins de Sanlúcar cozidos",
+          "Gambas brancas de Huelva",
+          "Lagostins grelhados com sal grosso",
+          "Fritura de peixe de Sanlúcar",
+          "Tortilhas de camarão",
+          "Batatas temperadas com atum",
+          "Boquerones em vinagre",
+          "Navalhas grelhadas",
+          "Ouriço do mar",
+          "Sushi e sashimi variados",
+          "Ostras e ameijoas cruas"
+        ],
+        "cuisineTechniques": [
+          "Cozedura simples de mariscos (cozidos, grelhados)",
+          "Frituras leves andaluzas",
+          "Crus de peixe e marisco",
+          "Marinados com citrinos",
+          "Escabeches suaves",
+          "Preparações com algas"
+        ],
+        "ingredients": [
+          "Mariscos de concha e crustáceos",
+          "Peixes brancos de rocha",
+          "Algas marinhas",
+          "Limão e lima",
+          "Azeite virgem extra",
+          "Sal marinho",
+          "Salsa fresca",
+          "Alho tenro"
+        ]
+      },
+      "serviceNotes": "Servir muito frio, entre 6-8°C (mesmo 5°C no verão). Utilizar copo de vinho branco ou catavinos. A Manzanilla é ainda mais sensível à oxidação que o Fino: consumir no dia de abertura para máxima expressão. Em Sanlúcar serve-se tradicionalmente em pequenas cañas que se renovam constantemente. Para restauração, imprescindível sistema de preservação ou formatos pequenos. A Manzanilla Pasada admite temperaturas ligeiramente superiores (8-10°C)."
+    },
+    "it": {
+      "name": "Manzanilla",
+      "shortDescription": "Vino generoso secco con invecchiamento biologico esclusivo di Sanlúcar de Barrameda. Più leggero e salino del Fino, con carattere atlantico inconfondibile.",
+      "fullDescription": "La Manzanilla è l'unico vino di Jerez che possiede la propria Denominazione di Origine: 'Manzanilla-Sanlúcar de Barrameda'. Questa distinzione non è arbitraria: le condizioni microclimatiche uniche di Sanlúcar—situata alla foce del Guadalquivir, con umidità relativa più alta e temperature più miti di Jerez—permettono al velo di flor di rimanere attivo durante tutto l'anno, senza le interruzioni estive che subisce in altre località. Il risultato è un vino con invecchiamento biologico più prolungato e costante, che sviluppa un profilo sensoriale differenziato: più leggero, più fresco, con una salinità e un carattere iodato che evocano direttamente il mare. La Manzanilla condivide con il Fino l'uva (Palomino), la fortificazione (15-15,5% vol.) e il sistema di criaderas e soleras, ma il suo terroir la rende unica. La 'Manzanilla Pasada' è quella che è rimasta più tempo in invecchiamento, sviluppando maggiore complessità.",
+      "tastingNotes": {
+        "appearance": "Colore giallo paglierino molto pallido, il più chiaro di tutti i vini di Jerez. Brillante, con riflessi acciaio e verdognoli. Lacrima fine e leggera, quasi acquosa.",
+        "nose": "Naso delicato ed elegante, con intenso carattere salino e iodato. Note di mandorla fresca, camomilla (il fiore che le dà il nome), camomilla e fieno secco. Fondo di pasta di pane, lievito e un distintivo aroma di brezza marina. Più sottile e meno pungente del Fino.",
+        "palate": "Entrata fresca e leggera, la più eterea dei vini di Jerez. Acidità viva ma integrata. Sapore di mandorla fine, con marcata salinità che ricorda l'acqua di mare. Amaro elegante e contenuto. Finale lungo, pulito e rinfrescante, con persistente ricordo salino e di frutta secca."
+      },
+      "pairings": {
+        "dishes": [
+          "Scampi di Sanlúcar bolliti",
+          "Gamberi bianchi di Huelva",
+          "Scampi alla griglia con sale grosso",
+          "Frittura di pesce di Sanlúcar",
+          "Frittelle di gamberi",
+          "Patate condite con tonno",
+          "Acciughe marinate",
+          "Cannolicchi alla griglia",
+          "Riccio di mare",
+          "Sushi e sashimi vari",
+          "Ostriche e vongole crude"
+        ],
+        "cuisineTechniques": [
+          "Cottura semplice di frutti di mare (bolliti, grigliati)",
+          "Fritture leggere andaluse",
+          "Crudi di pesce e frutti di mare",
+          "Marinature citriche",
+          "Escabeche leggeri",
+          "Preparazioni con alghe"
+        ],
+        "ingredients": [
+          "Frutti di mare e crostacei",
+          "Pesci bianchi di scoglio",
+          "Alghe marine",
+          "Limone e lime",
+          "Olio d'oliva extravergine",
+          "Sale marino",
+          "Prezzemolo fresco",
+          "Aglio tenero"
+        ]
+      },
+      "serviceNotes": "Servire molto freddo, tra 6-8°C (anche 5°C in estate). Utilizzare calice da vino bianco o catavinos. La Manzanilla è ancora più sensibile all'ossidazione del Fino: consumare nel giorno di apertura per massima espressione. A Sanlúcar si serve tradizionalmente in piccole cañas che vengono costantemente rinnovate. Per la ristorazione, indispensabile sistema di preservazione o formati piccoli. La Manzanilla Pasada ammette temperature leggermente superiori (8-10°C)."
+    },
+    "zh": {
+      "name": "曼萨尼亚雪莉酒 (Manzanilla)",
+      "shortDescription": "桑卢卡尔-德巴拉梅达独有的生物陈酿干型加强型葡萄酒。比菲诺更轻盈、更咸,具有无可比拟的大西洋特征。",
+      "fullDescription": "曼萨尼亚是唯一拥有自己原产地命名的赫雷斯葡萄酒:'曼萨尼亚-桑卢卡尔-德巴拉梅达'。这一区别并非任意:桑卢卡尔独特的微气候条件——位于瓜达尔基维尔河口,相对湿度更高,温度比赫雷斯更温和——使酒花(flor)能够全年保持活跃,而不会像其他地区那样在夏季中断。结果是一种生物陈酿更持久、更稳定的葡萄酒,发展出差异化的感官特征:更轻盈、更清新,具有直接唤起大海的咸味和碘味特征。曼萨尼亚与菲诺共享葡萄品种(帕洛米诺)、加强度数(15-15.5%酒精度)和克里亚德拉斯与索莱拉系统,但其风土使其独一无二。'Manzanilla Pasada'(陈年曼萨尼亚)是在陈酿中停留更长时间的酒款,发展出更大的复杂性。",
+      "tastingNotes": {
+        "appearance": "非常淡的稻草黄色,是所有赫雷斯葡萄酒中最浅的。明亮,带有钢铁般和绿色的反光。细腻轻盈的酒泪,几乎像水一样。",
+        "nose": "精致优雅的香气,具有强烈的咸味和碘味特征。新鲜杏仁、洋甘菊(给它命名的花)、甘菊和干草的香气。面包面团、酵母和独特的海风香气的背景。比菲诺更微妙,刺激性更小。",
+        "palate": "清新轻盈的入口,是赫雷斯葡萄酒中最飘逸的。酸度活泼但融合良好。细腻的杏仁味,带有明显的咸味,让人联想到海水。优雅而克制的苦味。悠长、干净、清爽的尾韵,带有持久的咸味和坚果的记忆。"
+      },
+      "pairings": {
+        "dishes": [
+          "桑卢卡尔水煮挪威龙虾",
+          "韦尔瓦白虾",
+          "粗盐烤螯虾",
+          "桑卢卡尔炸鱼",
+          "虾饼",
+          "调味土豆配金枪鱼",
+          "醋渍凤尾鱼",
+          "烤竹蛏",
+          "海胆",
+          "各式寿司和刺身",
+          "生蚝和生蛤蜊"
+        ],
+        "cuisineTechniques": [
+          "简单的贝类烹饪(水煮、烧烤)",
+          "安达卢西亚轻炸",
+          "生鱼和贝类",
+          "柑橘腌制",
+          "清淡腌渍",
+          "海藻料理"
+        ],
+        "ingredients": [
+          "贝类和甲壳类",
+          "白色岩鱼",
+          "海藻",
+          "柠檬和青柠",
+          "特级初榨橄榄油",
+          "海盐",
+          "新鲜欧芹",
+          "嫩蒜"
+        ]
+      },
+      "serviceNotes": "需非常冰镇,6-8°C之间(夏季甚至5°C)。使用白葡萄酒杯或品酒杯。曼萨尼亚比菲诺更容易氧化:开瓶当天饮用以获得最佳表现。在桑卢卡尔,传统上用不断更新的小杯(cañas)供应。对于餐厅服务,保鲜系统或小瓶装是必不可少的。Manzanilla Pasada允许稍高的温度(8-10°C)。"
+    },
+    "ja": {
+      "name": "マンサニージャ (Manzanilla)",
+      "shortDescription": "サンルーカル・デ・バラメダ独占の生物学的熟成辛口酒精強化ワイン。フィノよりも軽やかで塩味があり、比類のない大西洋の特徴を持つ。",
+      "fullDescription": "マンサニージャは、独自の原産地呼称を持つ唯一のヘレスワインです:'マンサニージャ-サンルーカル・デ・バラメダ'。この区別は恣意的ではありません:グアダルキビル川の河口に位置し、ヘレスよりも相対湿度が高く、気温が穏やかなサンルーカルの独特の微気候条件により、フロール(酒花)は一年中活動を続けることができ、他の地域で起こる夏季の中断がありません。その結果、より長く安定した生物学的熟成を持つワインとなり、差別化された感覚プロファイルを発展させます:より軽やか、より爽やか、海を直接想起させる塩味とヨード特性を持ちます。マンサニージャはフィノとブドウ(パロミノ)、酒精強化(15-15.5%アルコール度数)、クリアデラスとソレラシステムを共有していますが、そのテロワールが独自性を生み出します。'マンサニージャ・パサダ'は、熟成期間が長く、より大きな複雑性を発展させたものです。",
+      "tastingNotes": {
+        "appearance": "非常に淡い麦わら色、すべてのヘレスワインの中で最も明るい。輝きがあり、鋼のような緑がかった反射。細く軽い涙、ほとんど水のよう。",
+        "nose": "繊細でエレガントな香り、強い塩味とヨード特性。新鮮なアーモンド、カモミール(名前の由来となる花)、カモミール、乾燥した干し草の香り。パン生地、酵母、独特の海風の香りの背景。フィノよりも繊細で刺激が少ない。",
+        "palate": "爽やかで軽いアタック、ヘレスワインの中で最も幽玄。活発だが統合された酸味。繊細なアーモンド風味、海水を思わせる顕著な塩味。エレガントで抑制された苦味。長く、クリーンで爽やかなフィニッシュ、持続的な塩味とナッツの記憶。"
+      },
+      "pairings": {
+        "dishes": [
+          "サンルーカル産茹でラングスティーヌ",
+          "ウエルバ産白エビ",
+          "粗塩グリルのスカンピ",
+          "サンルーカル風揚げ魚",
+          "エビのフリッター",
+          "マグロ入り味付けポテト",
+          "マリネアンチョビ",
+          "グリルマテ貝",
+          "ウニ",
+          "各種寿司と刺身",
+          "生牡蠣と生ハマグリ"
+        ],
+        "cuisineTechniques": [
+          "シンプルな貝類調理(茹で、グリル)",
+          "軽いアンダルシア風揚げ物",
+          "生魚と貝類",
+          "柑橘類のマリネ",
+          "軽いエスカベッシュ",
+          "海藻料理"
+        ],
+        "ingredients": [
+          "貝類と甲殻類",
+          "白身岩魚",
+          "海藻",
+          "レモンとライム",
+          "エクストラバージンオリーブオイル",
+          "海塩",
+          "フレッシュパセリ",
+          "若ニンニク"
+        ]
+      },
+      "serviceNotes": "6〜8°Cで非常に冷やして提供(夏は5°Cでも可)。白ワイングラスまたはカタビノスを使用。マンサニージャはフィノよりもさらに酸化に敏感:最大限の表現のために開栓日に消費してください。サンルーカルでは伝統的に、常に更新される小さなカーニャで提供されます。レストランサービスには、保存システムまたは小型フォーマットが不可欠です。マンサニージャ・パサダはやや高い温度(8〜10°C)を許容します。"
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 15,
+      "max": 18,
+      "typical": 15
+    },
+    "residualSugar": {
+      "category": "dry",
+      "gPerLiter": {
+        "min": 0,
+        "max": 4
+      }
+    },
+    "agingType": "biological",
+    "minimumAging": "2 años",
+    "grapeVarieties": ["Palomino Fino"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 5,
+      "max": 8,
+      "ideal": 6
+    },
+    "glassType": "Copa de vino blanco, catavinos o caña tradicional sanluqueña",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Mismo día (óptimo); máximo 1-2 días refrigerada"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T15:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/manzanilla",
+      "Consejo Regulador DO Manzanilla-Sanlúcar de Barrameda"
+    ],
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440001",
+      "550e8400-e29b-41d4-a716-446655440003"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": true,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

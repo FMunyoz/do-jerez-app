@@ -1,0 +1,115 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440002",
+  "slug": "vinagre-jerez-reserva",
+  "category": "vinegar",
+  "type": "reserva",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Vinagre de Jerez Reserva",
+      "shortDescription": "Vinagre con DOP de crianza prolongada (2-10 años) en botas de roble americano. Mayor complejidad aromática y acidez mínima de 70 g/L. Ideal para reducciones y acabados.",
+      "fullDescription": "[EDITORIAL] El Vinagre de Jerez Reserva representa el siguiente nivel de calidad dentro de la DOP. Con una crianza obligatoria de entre 2 y 10 años en el sistema de criaderas y soleras, este vinagre desarrolla una complejidad aromática notablemente superior al estándar. Las botas de roble americano —muchas de ellas centenarias y previamente utilizadas para criar Olorosos, Amontillados o Pedro Ximénez— aportan al vinagre capas adicionales de sabor: notas tostadas, especiadas y de frutos secos que se integran con la acidez propia del producto. El largo contacto con la madera y la lenta oxidación controlada redondean la acidez, haciéndola más sedosa y menos punzante. Es un vinagre de transición entre el uso cotidiano y la alta cocina.",
+      "tastingNotes": {
+        "appearance": "Color caoba medio a oscuro, con reflejos ambarinos. Brillante, limpio, con lágrima densa y glicérica que indica concentración y crianza prolongada.",
+        "nose": "Nariz compleja y evolucionada. Aromas de frutos secos tostados (nuez, avellana), notas de madera noble (roble, cedro), especias dulces (canela, clavo), ligeros recuerdos balsámicos y un fondo avinagrado elegante y bien integrado. Pueden aparecer notas de caramelo y regaliz según el tipo de bota de crianza.",
+        "palate": "Acidez presente pero muy bien integrada, redonda y envolvente. Sensación untuosa en boca que recuerda a los vinos de crianza oxidativa. Retrogusto largo y persistente con recuerdos de la madera, frutos secos y un final especiado. La acidez mínima de 70 g/L se percibe equilibrada gracias a la crianza."
+      },
+      "pairings": {
+        "dishes": [
+          "Foie gras mi-cuit con reducción de vinagre",
+          "Ensalada de queso de cabra tibio",
+          "Carpaccio de ternera con parmesano",
+          "Tartar de atún rojo",
+          "Perdiz en escabeche de autor",
+          "Ensalada de bogavante",
+          "Tomate raf con anchoas del Cantábrico",
+          "Ventresca de atún a la plancha"
+        ],
+        "cuisineTechniques": [
+          "Reducciones para salsas de carne y caza",
+          "Glaseados de carnes asadas",
+          "Vinagretas de autor para ensaladas templadas",
+          "Escabeches de alta cocina",
+          "Marinados de pescados grasos",
+          "Acabados en crudo sobre platos calientes",
+          "Emulsiones tibias",
+          "Deglaçage de sartenes con fondos caramelizados"
+        ],
+        "ingredients": [
+          "Foie gras",
+          "Quesos curados y semicurados",
+          "Atún rojo y otros pescados grasos",
+          "Carnes rojas de calidad",
+          "Frutos rojos (fresas, frambuesas)",
+          "Aceite de oliva virgen extra premium",
+          "Trufa negra",
+          "Jamón ibérico de bellota"
+        ]
+      },
+      "serviceNotes": "[EDITORIAL] Vinagre de doble uso: excelente para cocinar (reducciones, glaseados) y para acabados en crudo. En cata profesional, servir a temperatura ambiente en copa pequeña. Para uso culinario, dosificar con precisión dado su mayor intensidad aromática.",
+      "culinaryUses": "[EDITORIAL] Vinagre de gama media-alta para cocina profesional. Su mayor complejidad lo hace ideal para reducciones donde el calor concentra y suaviza la acidez, creando salsas con profundidad. Excelente para vinagretas de ensaladas templadas o con ingredientes de calidad (foie, mariscos, quesos). Puede usarse en crudo como toque final sobre carpaccios o tartares. Dosificación: usar con moderación, su intensidad es mayor que el estándar. En reducciones, reducir a 1/3 del volumen original para obtener un glaseado equilibrado."
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": null,
+    "acidity": {
+      "min": 70
+    },
+    "residualSugar": null,
+    "agingType": "solera",
+    "minimumAging": "2-10 años",
+    "grapeVarieties": ["Palomino Fino", "Pedro Ximénez", "Moscatel"],
+    "baseWine": "Vinos del Marco de Jerez"
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 15,
+      "max": 22,
+      "ideal": 18
+    },
+    "glassType": "Copa de cata pequeña o cuchara de degustación (para cata); dosificador de precisión para cocina",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Varios años si se conserva bien cerrado, en lugar fresco y oscuro"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.vinagredejerez.org",
+      "Consejo Regulador DOP Vinagre de Jerez"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440001",
+      "550e8400-e29b-41d4-a716-446655440003"
+    ],
+    "parentType": null
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "vinegar": {
+    "grade": "reserva",
+    "infusion": null,
+    "acidityLevel": 70
+  }
+}

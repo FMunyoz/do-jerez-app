@@ -1,0 +1,499 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440010",
+  "slug": "vermouth-jerez",
+  "category": "vermouth",
+  "type": "vermouth_jerez",
+  
+  "do": {
+    "protected": false,
+    "name": null,
+    "disclaimer": {
+      "es": "El Vermouth de Jerez NO tiene Denominación de Origen propia. Es un vino aromatizado que utiliza vino de Jerez (con DO) como base, pero el producto final no está amparado por ninguna DO. Cada bodega elabora su propia receta de botánicos sin regulación oficial estandarizada.",
+      "en": "Vermouth de Jerez does NOT have its own Denomination of Origin. It is an aromatized wine that uses Sherry wine (with DO) as a base, but the final product is NOT protected by any DO. Each winery produces its own botanical recipe without standardized official regulation.",
+      "fr": "Le Vermouth de Jerez N'A PAS de Dénomination d'Origine propre. C'est un vin aromatisé qui utilise du vin de Jerez (avec DO) comme base, mais le produit final N'EST PAS protégé par une DO. Chaque cave élabore sa propre recette de plantes sans régulation officielle standardisée.",
+      "de": "Vermouth de Jerez hat KEINE eigene geschützte Ursprungsbezeichnung. Es ist ein aromatisierter Wein, der Sherry-Wein (mit g.U.) als Basis verwendet, aber das Endprodukt ist NICHT durch eine g.U. geschützt. Jede Kellerei stellt ihr eigenes Kräuterrezept ohne standardisierte offizielle Regulierung her.",
+      "pt": "O Vermouth de Jerez NÃO tem Denominação de Origem própria. É um vinho aromatizado que utiliza vinho de Jerez (com DO) como base, mas o produto final NÃO está amparado por nenhuma DO. Cada adega elabora a sua própria receita de botânicos sem regulação oficial padronizada.",
+      "it": "Il Vermouth de Jerez NON ha una propria Denominazione di Origine. È un vino aromatizzato che utilizza vino di Jerez (con DO) come base, ma il prodotto finale NON è protetto da alcuna DO. Ogni cantina elabora la propria ricetta di botanici senza regolamentazione ufficiale standardizzata.",
+      "zh": "赫雷斯苦艾酒(Vermouth de Jerez)没有自己的原产地命名保护。它是一种使用赫雷斯葡萄酒(具有DO保护)为基础的加香葡萄酒,但最终产品不受任何DO保护。每个酒庄都制作自己的植物配方,没有标准化的官方法规。",
+      "ja": "ヘレス・ベルムット(Vermouth de Jerez)には独自の原産地呼称保護がありません。ヘレスワイン(DO保護あり)をベースとしたアロマタイズド・ワインですが、最終製品はいかなるDOによっても保護されていません。各ボデガは標準化された公式規制なしに独自の植物レシピを作成しています。"
+    },
+    "_disclaimerReviewNote": "⚠️ CRÍTICO: Todos los disclaimers traducidos requieren revisión por hablante nativo del sector vitivinícola para verificar que el matiz de 'sin DO' sea categórico, claro y sin ambigüedad legal."
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Vermouth de Jerez",
+      "shortDescription": "Vino aromatizado elaborado con vino de Jerez como base, macerado con botánicos (hierbas, especias, cítricos) y generalmente edulcorado. Producto sin DO, pero de gran calidad y tradición en el Marco de Jerez.",
+      "fullDescription": "[EDITORIAL] El Vermouth de Jerez representa una de las expresiones más interesantes de la creatividad de las bodegas del Marco de Jerez. Aunque NO cuenta con Denominación de Origen propia —y es fundamental que esto quede siempre claro—, su calidad deriva directamente del excepcional vino de Jerez que utiliza como base. A diferencia de los vermouths italianos (basados en vinos blancos neutros) o los catalanes (con base de vinos del Penedès o Priorat), el Vermouth de Jerez parte de vinos ya complejos por sí mismos: Finos con su carácter almendrado, Amontillados con sus notas de avellana, u Olorosos con su potencia y untuosidad. Esta base excepcional, combinada con maceraciones de botánicos mediterráneos y especias, produce vermouths de una complejidad y profundidad únicas. Múltiples bodegas del Marco elaboran sus propias versiones, cada una con su receta secreta de botánicos, lo que genera una diversidad fascinante dentro de esta categoría.",
+      "tastingNotes": {
+        "appearance": "Variable según el estilo: desde amarillo pajizo brillante (Blanco/Dry, base Fino o Manzanilla) hasta caoba oscuro con reflejos ambarinos (Rojo, base Oloroso o Amontillado). Generalmente brillante y limpio, con lágrima que indica el contenido de azúcar residual.",
+        "nose": "Complejidad aromática en capas. Base: notas características del vino de Jerez subyacente (almendra en base Fino, avellana en base Amontillado, nuez y pasas en base Oloroso). Botánicos: hierbas aromáticas mediterráneas (tomillo, romero, salvia), cítricos (naranja amarga, limón, pomelo), especias (canela, clavo, cardamomo, nuez moscada), raíces amargas (genciana, angélica) y flores (manzanilla, flor de saúco). Cada bodega tiene su firma aromática distintiva.",
+        "palate": "Entrada que puede variar de seca a dulce según el estilo. Los vermouths Blancos/Dry tienden a ser más secos y herbáceos; los Rojos más dulces y especiados. En todos los casos, la base de vino de Jerez aporta una estructura y complejidad que los distingue de otros vermouths. Amargor equilibrado de los botánicos, dulzor variable, acidez refrescante. Retrogusto largo con recuerdos de las especias y el vino base."
+      },
+      "pairings": {
+        "dishes": [
+          "Aceitunas gordal aliñadas",
+          "Anchoas del Cantábrico",
+          "Boquerones en vinagre",
+          "Jamón ibérico de bellota",
+          "Queso manchego semicurado",
+          "Almendras tostadas",
+          "Gildas (anchoa, aceituna, guindilla)",
+          "Conservas de calidad (mejillones, berberechos)",
+          "Patatas bravas",
+          "Tortilla española"
+        ],
+        "cuisineTechniques": [
+          "Aperitivo clásico (solo o con hielo y twist de naranja)",
+          "Base para cócteles clásicos (Negroni, Manhattan, Martini)",
+          "Deglaçage de sartenes para salsas de carne",
+          "Marinados de carnes blancas",
+          "Reducción para salsas agridulces",
+          "Aromatización de caldos y consomés",
+          "Maceración de frutas para postres",
+          "Sorbetes y granizados de autor"
+        ],
+        "ingredients": [
+          "Naranja amarga (twist, rodaja)",
+          "Aceitunas verdes y negras",
+          "Hielo de calidad",
+          "Soda o agua con gas",
+          "Gin (para Negroni con base Jerez)",
+          "Campari y otros amargos",
+          "Cítricos en general",
+          "Frutos secos tostados"
+        ]
+      },
+      "serviceNotes": "[EDITORIAL] Servir muy frío (4-8°C) en vaso bajo ancho o copa de vino pequeña. El hielo es opcional pero recomendable en climas cálidos. Acompañar con twist de naranja o limón según el estilo. Los vermouths Blancos/Dry admiten una aceituna; los Rojos combinan mejor con naranja. Para cata profesional, servir a 10-12°C sin hielo para apreciar toda la complejidad. Una vez abierta la botella, conservar en frigorífico y consumir en 2-4 semanas para mantener la frescura de los botánicos.",
+      "culinaryUses": "[EDITORIAL] El Vermouth de Jerez es extraordinariamente versátil en cocina profesional. Como aperitivo, es insuperable acompañando tapas y picoteo mediterráneo. En coctelería, su complejidad eleva cócteles clásicos: un Negroni con Vermouth de Jerez Rojo gana profundidad; un Martini con Vermouth de Jerez Blanco adquiere notas almendradas únicas. En cocina caliente, usar para deglasear sartenes de carnes blancas o como base de salsas agridulces. En repostería, macerar frutas o elaborar sorbetes de autor. Dosificación en cocina: usar como usarías vino blanco o Marsala, ajustando el dulzor del plato."
+    },
+    "en": {
+      "name": "Vermouth de Jerez",
+      "shortDescription": "Aromatized wine made with Sherry wine as a base, macerated with botanicals (herbs, spices, citrus) and generally sweetened. Product without DO, but of great quality and tradition in the Marco de Jerez.",
+      "fullDescription": "Vermouth de Jerez represents one of the most interesting expressions of the creativity of the bodegas of the Marco de Jerez. Although it does NOT have its own Denomination of Origin—and it is essential that this is always clear—its quality derives directly from the exceptional Sherry wine it uses as a base. Unlike Italian vermouths (based on neutral white wines) or Catalan ones (based on wines from Penedès or Priorat), Vermouth de Jerez starts from wines that are already complex in themselves: Finos with their almond character, Amontillados with their hazelnut notes, or Olorosos with their power and unctuousness. This exceptional base, combined with macerations of Mediterranean botanicals and spices, produces vermouths of unique complexity and depth. Multiple bodegas in the Marco produce their own versions, each with its secret botanical recipe, generating fascinating diversity within this category.",
+      "tastingNotes": {
+        "appearance": "Variable according to style: from bright straw yellow (White/Dry, Fino or Manzanilla base) to dark mahogany with amber reflections (Red, Oloroso or Amontillado base). Generally bright and clean, with tears indicating residual sugar content.",
+        "nose": "Layered aromatic complexity. Base: characteristic notes of the underlying Sherry wine (almond in Fino base, hazelnut in Amontillado base, walnut and raisins in Oloroso base). Botanicals: Mediterranean aromatic herbs (thyme, rosemary, sage), citrus (bitter orange, lemon, grapefruit), spices (cinnamon, clove, cardamom, nutmeg), bitter roots (gentian, angelica) and flowers (chamomile, elderflower). Each bodega has its distinctive aromatic signature.",
+        "palate": "Entry that can vary from dry to sweet depending on style. White/Dry vermouths tend to be drier and more herbaceous; Reds sweeter and more spiced. In all cases, the Sherry wine base provides a structure and complexity that distinguishes them from other vermouths. Balanced bitterness from botanicals, variable sweetness, refreshing acidity. Long aftertaste with memories of spices and base wine."
+      },
+      "pairings": {
+        "dishes": [
+          "Seasoned gordal olives",
+          "Cantabrian anchovies",
+          "Marinated anchovies",
+          "Acorn-fed Iberian ham",
+          "Semi-cured Manchego cheese",
+          "Roasted almonds",
+          "Gildas (anchovy, olive, chili pepper)",
+          "Quality preserves (mussels, cockles)",
+          "Patatas bravas",
+          "Spanish omelette"
+        ],
+        "cuisineTechniques": [
+          "Classic aperitif (neat or with ice and orange twist)",
+          "Base for classic cocktails (Negroni, Manhattan, Martini)",
+          "Deglazing pans for meat sauces",
+          "White meat marinades",
+          "Reduction for sweet and sour sauces",
+          "Aromatizing broths and consommés",
+          "Fruit maceration for desserts",
+          "Signature sorbets and granitas"
+        ],
+        "ingredients": [
+          "Bitter orange (twist, slice)",
+          "Green and black olives",
+          "Quality ice",
+          "Soda or sparkling water",
+          "Gin (for Negroni with Sherry base)",
+          "Campari and other bitters",
+          "Citrus in general",
+          "Roasted nuts"
+        ]
+      },
+      "serviceNotes": "Serve very cold (4-8°C) in a rocks glass or small wine glass. Ice is optional but recommended in warm climates. Accompany with orange or lemon twist depending on style. White/Dry vermouths accept an olive; Reds pair better with orange. For professional tasting, serve at 10-12°C without ice to appreciate full complexity. Once opened, store in refrigerator and consume within 2-4 weeks to maintain botanical freshness.",
+      "culinaryUses": "Vermouth de Jerez is extraordinarily versatile in professional cuisine. As an aperitif, it is unbeatable accompanying tapas and Mediterranean snacks. In mixology, its complexity elevates classic cocktails: a Negroni with Red Vermouth de Jerez gains depth; a Martini with White Vermouth de Jerez acquires unique almond notes. In hot cooking, use to deglaze pans of white meats or as a base for sweet and sour sauces. In pastry, macerate fruits or create signature sorbets. Dosage in cooking: use as you would white wine or Marsala, adjusting the sweetness of the dish.",
+      "_disclaimerNote": "⚠️ CRITICAL: This product does NOT have Denomination of Origin protection. Always clarify this distinction when presenting to clients."
+    },
+    "fr": {
+      "name": "Vermouth de Jerez",
+      "shortDescription": "Vin aromatisé élaboré avec du vin de Jerez comme base, macéré avec des plantes (herbes, épices, agrumes) et généralement édulcoré. Produit sans AOP, mais de grande qualité et tradition dans le Marco de Jerez.",
+      "fullDescription": "Le Vermouth de Jerez représente l'une des expressions les plus intéressantes de la créativité des caves du Marco de Jerez. Bien qu'il N'AIT PAS sa propre Appellation d'Origine—et il est essentiel que cela soit toujours clair—sa qualité dérive directement de l'exceptionnel vin de Jerez qu'il utilise comme base. Contrairement aux vermouths italiens (basés sur des vins blancs neutres) ou catalans (basés sur des vins du Penedès ou Priorat), le Vermouth de Jerez part de vins déjà complexes par eux-mêmes : Finos avec leur caractère amandé, Amontillados avec leurs notes de noisette, ou Olorosos avec leur puissance et onctuosité. Cette base exceptionnelle, combinée avec des macérations de plantes méditerranéennes et d'épices, produit des vermouths d'une complexité et profondeur uniques. Plusieurs caves du Marco élaborent leurs propres versions, chacune avec sa recette secrète de plantes, générant une diversité fascinante dans cette catégorie.",
+      "tastingNotes": {
+        "appearance": "Variable selon le style : du jaune paille brillant (Blanc/Dry, base Fino ou Manzanilla) au acajou foncé avec reflets ambrés (Rouge, base Oloroso ou Amontillado). Généralement brillant et propre, avec des larmes indiquant la teneur en sucre résiduel.",
+        "nose": "Complexité aromatique en couches. Base : notes caractéristiques du vin de Jerez sous-jacent (amande en base Fino, noisette en base Amontillado, noix et raisins en base Oloroso). Plantes : herbes aromatiques méditerranéennes (thym, romarin, sauge), agrumes (orange amère, citron, pamplemousse), épices (cannelle, clou de girofle, cardamome, noix de muscade), racines amères (gentiane, angélique) et fleurs (camomille, fleur de sureau). Chaque cave a sa signature aromatique distinctive.",
+        "palate": "Attaque qui peut varier de sèche à douce selon le style. Les vermouths Blancs/Dry tendent à être plus secs et herbacés ; les Rouges plus doux et épicés. Dans tous les cas, la base de vin de Jerez apporte une structure et complexité qui les distingue des autres vermouths. Amertume équilibrée des plantes, douceur variable, acidité rafraîchissante. Rétro-olfaction longue avec souvenirs des épices et du vin de base."
+      },
+      "pairings": {
+        "dishes": [
+          "Olives gordal assaisonnées",
+          "Anchois de Cantabrie",
+          "Anchois marinés",
+          "Jambon ibérique de bellota",
+          "Fromage Manchego semi-affiné",
+          "Amandes grillées",
+          "Gildas (anchois, olive, piment)",
+          "Conserves de qualité (moules, coques)",
+          "Patatas bravas",
+          "Omelette espagnole"
+        ],
+        "cuisineTechniques": [
+          "Apéritif classique (pur ou avec glace et zeste d'orange)",
+          "Base pour cocktails classiques (Negroni, Manhattan, Martini)",
+          "Déglaçage de poêles pour sauces de viande",
+          "Marinades de viandes blanches",
+          "Réduction pour sauces aigres-douces",
+          "Aromatisation de bouillons et consommés",
+          "Macération de fruits pour desserts",
+          "Sorbets et granités d'auteur"
+        ],
+        "ingredients": [
+          "Orange amère (zeste, tranche)",
+          "Olives vertes et noires",
+          "Glace de qualité",
+          "Soda ou eau gazeuse",
+          "Gin (pour Negroni avec base Jerez)",
+          "Campari et autres amers",
+          "Agrumes en général",
+          "Fruits secs grillés"
+        ]
+      },
+      "serviceNotes": "Servir très frais (4-8°C) dans un verre à whisky ou petite coupe à vin. La glace est optionnelle mais recommandée en climats chauds. Accompagner d'un zeste d'orange ou citron selon le style. Les vermouths Blancs/Dry acceptent une olive ; les Rouges se marient mieux avec l'orange. Pour dégustation professionnelle, servir à 10-12°C sans glace pour apprécier toute la complexité. Une fois ouvert, conserver au réfrigérateur et consommer sous 2-4 semaines pour maintenir la fraîcheur des plantes.",
+      "culinaryUses": "Le Vermouth de Jerez est extraordinairement polyvalent en cuisine professionnelle. Comme apéritif, il est insurpassable accompagnant tapas et grignotage méditerranéen. En mixologie, sa complexité élève les cocktails classiques : un Negroni avec Vermouth de Jerez Rouge gagne en profondeur ; un Martini avec Vermouth de Jerez Blanc acquiert des notes amandées uniques. En cuisine chaude, utiliser pour déglacer des poêles de viandes blanches ou comme base de sauces aigres-douces. En pâtisserie, macérer des fruits ou élaborer des sorbets d'auteur. Dosage en cuisine : utiliser comme vous utiliseriez du vin blanc ou du Marsala, en ajustant la douceur du plat.",
+      "_disclaimerNote": "⚠️ CRITIQUE : Ce produit N'A PAS de protection d'Appellation d'Origine. Toujours clarifier cette distinction lors de la présentation aux clients."
+    },
+    "de": {
+      "name": "Vermouth de Jerez",
+      "shortDescription": "Aromatisierter Wein, der mit Sherry-Wein als Basis hergestellt, mit Kräutern (Kräuter, Gewürze, Zitrusfrüchte) mazeriert und im Allgemeinen gesüßt wird. Produkt ohne g.U., aber von großer Qualität und Tradition im Marco de Jerez.",
+      "fullDescription": "Vermouth de Jerez repräsentiert einen der interessantesten Ausdrücke der Kreativität der Bodegas des Marco de Jerez. Obwohl er KEINE eigene geschützte Ursprungsbezeichnung hat—und es ist wesentlich, dass dies immer klar ist—leitet sich seine Qualität direkt von dem außergewöhnlichen Sherry-Wein ab, den er als Basis verwendet. Im Gegensatz zu italienischen Wermuts (basierend auf neutralen Weißweinen) oder katalanischen (basierend auf Weinen aus Penedès oder Priorat) beginnt Vermouth de Jerez mit Weinen, die bereits komplex sind: Finos mit ihrem Mandelcharakter, Amontillados mit ihren Haselnussnoten oder Olorosos mit ihrer Kraft und Fülle. Diese außergewöhnliche Basis, kombiniert mit Mazerationen mediterraner Kräuter und Gewürze, produziert Wermuts von einzigartiger Komplexität und Tiefe. Mehrere Bodegas im Marco produzieren ihre eigenen Versionen, jede mit ihrem geheimen Kräuterrezept, was faszinierende Vielfalt in dieser Kategorie erzeugt.",
+      "tastingNotes": {
+        "appearance": "Variabel je nach Stil: von hellem Strohgelb (Weiß/Dry, Fino- oder Manzanilla-Basis) bis dunkles Mahagoni mit bernsteinfarbenen Reflexen (Rot, Oloroso- oder Amontillado-Basis). Im Allgemeinen brillant und klar, mit Tränen, die den Restzuckergehalt anzeigen.",
+        "nose": "Geschichtete aromatische Komplexität. Basis: charakteristische Noten des zugrunde liegenden Sherry-Weins (Mandel in Fino-Basis, Haselnuss in Amontillado-Basis, Walnuss und Rosinen in Oloroso-Basis). Kräuter: mediterrane aromatische Kräuter (Thymian, Rosmarin, Salbei), Zitrusfrüchte (Bitterorange, Zitrone, Grapefruit), Gewürze (Zimt, Nelke, Kardamom, Muskatnuss), bittere Wurzeln (Enzian, Angelika) und Blumen (Kamille, Holunderblüte). Jede Bodega hat ihre charakteristische aromatische Signatur.",
+        "palate": "Einstieg, der je nach Stil von trocken bis süß variieren kann. Weiße/Dry-Wermuts neigen dazu, trockener und kräuteriger zu sein; Rote süßer und würziger. In allen Fällen bietet die Sherry-Wein-Basis eine Struktur und Komplexität, die sie von anderen Wermuts unterscheidet. Ausgewogene Bitterkeit von Kräutern, variable Süße, erfrischende Säure. Langer Nachgeschmack mit Erinnerungen an Gewürze und Basiswein."
+      },
+      "pairings": {
+        "dishes": [
+          "Gewürzte Gordal-Oliven",
+          "Kantabrische Sardellen",
+          "Marinierte Sardellen",
+          "Eichelmast-Iberico-Schinken",
+          "Halbgereifter Manchego-Käse",
+          "Geröstete Mandeln",
+          "Gildas (Sardelle, Olive, Chili)",
+          "Qualitätskonserven (Muscheln, Herzmuscheln)",
+          "Patatas bravas",
+          "Spanisches Omelett"
+        ],
+        "cuisineTechniques": [
+          "Klassischer Aperitif (pur oder mit Eis und Orangenzeste)",
+          "Basis für klassische Cocktails (Negroni, Manhattan, Martini)",
+          "Ablöschen von Pfannen für Fleischsaucen",
+          "Marinaden für weißes Fleisch",
+          "Reduktion für süß-saure Saucen",
+          "Aromatisierung von Brühen und Consommés",
+          "Fruchtmazeration für Desserts",
+          "Signature-Sorbets und Granitas"
+        ],
+        "ingredients": [
+          "Bitterorange (Zeste, Scheibe)",
+          "Grüne und schwarze Oliven",
+          "Qualitätseis",
+          "Soda oder Sprudelwasser",
+          "Gin (für Negroni mit Sherry-Basis)",
+          "Campari und andere Bitter",
+          "Zitrusfrüchte im Allgemeinen",
+          "Geröstete Nüsse"
+        ]
+      },
+      "serviceNotes": "Sehr kalt servieren (4-8°C) in einem Rocks-Glas oder kleinen Weinglas. Eis ist optional, aber in warmen Klimazonen empfohlen. Mit Orangen- oder Zitronenzeste je nach Stil begleiten. Weiße/Dry-Wermuts akzeptieren eine Olive; Rote passen besser zu Orange. Für professionelle Verkostung bei 10-12°C ohne Eis servieren, um die volle Komplexität zu schätzen. Nach dem Öffnen im Kühlschrank aufbewahren und innerhalb von 2-4 Wochen konsumieren, um die Frische der Kräuter zu erhalten.",
+      "culinaryUses": "Vermouth de Jerez ist außerordentlich vielseitig in der professionellen Küche. Als Aperitif ist er unschlagbar bei der Begleitung von Tapas und mediterranen Snacks. In der Mixologie hebt seine Komplexität klassische Cocktails: ein Negroni mit rotem Vermouth de Jerez gewinnt an Tiefe; ein Martini mit weißem Vermouth de Jerez erhält einzigartige Mandelnoten. Beim heißen Kochen zum Ablöschen von Pfannen mit weißem Fleisch oder als Basis für süß-saure Saucen verwenden. In der Konditorei Früchte mazerieren oder Signature-Sorbets kreieren. Dosierung beim Kochen: wie Weißwein oder Marsala verwenden, die Süße des Gerichts anpassen.",
+      "_disclaimerNote": "⚠️ KRITISCH: Dieses Produkt hat KEINEN Schutz der geschützten Ursprungsbezeichnung. Diese Unterscheidung immer klarstellen, wenn es Kunden präsentiert wird."
+    },
+    "pt": {
+      "name": "Vermouth de Jerez",
+      "shortDescription": "Vinho aromatizado elaborado com vinho de Jerez como base, macerado com botânicos (ervas, especiarias, citrinos) e geralmente adoçado. Produto sem DO, mas de grande qualidade e tradição no Marco de Jerez.",
+      "fullDescription": "O Vermouth de Jerez representa uma das expressões mais interessantes da criatividade das adegas do Marco de Jerez. Embora NÃO tenha Denominação de Origem própria—e é fundamental que isto fique sempre claro—a sua qualidade deriva diretamente do excecional vinho de Jerez que utiliza como base. Ao contrário dos vermutes italianos (baseados em vinhos brancos neutros) ou catalães (baseados em vinhos do Penedès ou Priorat), o Vermouth de Jerez parte de vinhos já complexos por si mesmos: Finos com o seu caráter amendoado, Amontillados com as suas notas de avelã, ou Olorosos com a sua potência e untuosidade. Esta base excecional, combinada com macerações de botânicos mediterrâneos e especiarias, produz vermutes de uma complexidade e profundidade únicas. Múltiplas adegas do Marco elaboram as suas próprias versões, cada uma com a sua receita secreta de botânicos, gerando uma diversidade fascinante dentro desta categoria.",
+      "tastingNotes": {
+        "appearance": "Variável segundo o estilo: desde amarelo palha brilhante (Branco/Dry, base Fino ou Manzanilla) até mogno escuro com reflexos âmbar (Vermelho, base Oloroso ou Amontillado). Geralmente brilhante e limpo, com lágrima que indica o conteúdo de açúcar residual.",
+        "nose": "Complexidade aromática em camadas. Base: notas características do vinho de Jerez subjacente (amêndoa em base Fino, avelã em base Amontillado, noz e passas em base Oloroso). Botânicos: ervas aromáticas mediterrâneas (tomilho, alecrim, salva), citrinos (laranja amarga, limão, toranja), especiarias (canela, cravinho, cardamomo, noz-moscada), raízes amargas (genciana, angélica) e flores (camomila, flor de sabugueiro). Cada adega tem a sua assinatura aromática distintiva.",
+        "palate": "Entrada que pode variar de seca a doce segundo o estilo. Os vermutes Brancos/Dry tendem a ser mais secos e herbáceos; os Vermelhos mais doces e especiados. Em todos os casos, a base de vinho de Jerez aporta uma estrutura e complexidade que os distingue de outros vermutes. Amargor equilibrado dos botânicos, doçura variável, acidez refrescante. Retrogosto longo com memórias das especiarias e do vinho base."
+      },
+      "pairings": {
+        "dishes": [
+          "Azeitonas gordal temperadas",
+          "Anchovas da Cantábria",
+          "Boquerones em vinagre",
+          "Presunto ibérico de bolota",
+          "Queijo Manchego semicurado",
+          "Amêndoas torradas",
+          "Gildas (anchova, azeitona, malagueta)",
+          "Conservas de qualidade (mexilhões, berbigões)",
+          "Batatas bravas",
+          "Tortilha espanhola"
+        ],
+        "cuisineTechniques": [
+          "Aperitivo clássico (puro ou com gelo e twist de laranja)",
+          "Base para cócteis clássicos (Negroni, Manhattan, Martini)",
+          "Deglaçage de frigideiras para molhos de carne",
+          "Marinados de carnes brancas",
+          "Redução para molhos agridoces",
+          "Aromatização de caldos e consomés",
+          "Maceração de frutas para sobremesas",
+          "Sorbetes e granizados de autor"
+        ],
+        "ingredients": [
+          "Laranja amarga (twist, rodela)",
+          "Azeitonas verdes e pretas",
+          "Gelo de qualidade",
+          "Soda ou água com gás",
+          "Gin (para Negroni com base Jerez)",
+          "Campari e outros amargos",
+          "Citrinos em geral",
+          "Frutos secos torrados"
+        ]
+      },
+      "serviceNotes": "Servir muito frio (4-8°C) em copo baixo largo ou copo de vinho pequeno. O gelo é opcional mas recomendável em climas quentes. Acompanhar com twist de laranja ou limão segundo o estilo. Os vermutes Brancos/Dry admitem uma azeitona; os Vermelhos combinam melhor com laranja. Para prova profissional, servir a 10-12°C sem gelo para apreciar toda a complexidade. Uma vez aberta a garrafa, conservar no frigorífico e consumir em 2-4 semanas para manter a frescura dos botânicos.",
+      "culinaryUses": "O Vermouth de Jerez é extraordinariamente versátil em cozinha profissional. Como aperitivo, é insuperável acompanhando tapas e petiscos mediterrâneos. Em coquetelaria, a sua complexidade eleva cócteis clássicos: um Negroni com Vermouth de Jerez Vermelho ganha profundidade; um Martini com Vermouth de Jerez Branco adquire notas amendoadas únicas. Em cozinha quente, usar para deglacear frigideiras de carnes brancas ou como base de molhos agridoces. Em pastelaria, macerar frutas ou elaborar sorbetes de autor. Dosagem em cozinha: usar como usaria vinho branco ou Marsala, ajustando a doçura do prato.",
+      "_disclaimerNote": "⚠️ CRÍTICO: Este produto NÃO tem proteção de Denominação de Origem. Sempre clarificar esta distinção ao apresentar aos clientes."
+    },
+    "it": {
+      "name": "Vermouth de Jerez",
+      "shortDescription": "Vino aromatizzato elaborato con vino di Jerez come base, macerato con botanici (erbe, spezie, agrumi) e generalmente edulcorato. Prodotto senza DO, ma di grande qualità e tradizione nel Marco de Jerez.",
+      "fullDescription": "Il Vermouth de Jerez rappresenta una delle espressioni più interessanti della creatività delle cantine del Marco de Jerez. Sebbene NON abbia una propria Denominazione di Origine—ed è fondamentale che questo sia sempre chiaro—la sua qualità deriva direttamente dall'eccezionale vino di Jerez che utilizza come base. A differenza dei vermouth italiani (basati su vini bianchi neutri) o catalani (basati su vini del Penedès o Priorat), il Vermouth de Jerez parte da vini già complessi di per sé: Finos con il loro carattere mandorlato, Amontillados con le loro note di nocciola, o Olorosos con la loro potenza e untuosità. Questa base eccezionale, combinata con macerazioni di botanici mediterranei e spezie, produce vermouth di una complessità e profondità uniche. Molteplici cantine del Marco elaborano le proprie versioni, ognuna con la sua ricetta segreta di botanici, generando una diversità affascinante all'interno di questa categoria.",
+      "tastingNotes": {
+        "appearance": "Variabile secondo lo stile: dal giallo paglierino brillante (Bianco/Dry, base Fino o Manzanilla) al mogano scuro con riflessi ambrati (Rosso, base Oloroso o Amontillado). Generalmente brillante e pulito, con lacrima che indica il contenuto di zucchero residuo.",
+        "nose": "Complessità aromatica a strati. Base: note caratteristiche del vino di Jerez sottostante (mandorla in base Fino, nocciola in base Amontillado, noce e uvetta in base Oloroso). Botanici: erbe aromatiche mediterranee (timo, rosmarino, salvia), agrumi (arancia amara, limone, pompelmo), spezie (cannella, chiodi di garofano, cardamomo, noce moscata), radici amare (genziana, angelica) e fiori (camomilla, fiore di sambuco). Ogni cantina ha la sua firma aromatica distintiva.",
+        "palate": "Entrata che può variare da secca a dolce secondo lo stile. I vermouth Bianchi/Dry tendono ad essere più secchi ed erbacei; i Rossi più dolci e speziati. In tutti i casi, la base di vino di Jerez apporta una struttura e complessità che li distingue da altri vermouth. Amaro equilibrato dei botanici, dolcezza variabile, acidità rinfrescante. Retrogusto lungo con ricordi delle spezie e del vino base."
+      },
+      "pairings": {
+        "dishes": [
+          "Olive gordal condite",
+          "Acciughe della Cantabria",
+          "Acciughe marinate",
+          "Prosciutto iberico di bellota",
+          "Formaggio Manchego semi-stagionato",
+          "Mandorle tostate",
+          "Gildas (acciuga, oliva, peperoncino)",
+          "Conserve di qualità (cozze, vongole)",
+          "Patatas bravas",
+          "Frittata spagnola"
+        ],
+        "cuisineTechniques": [
+          "Aperitivo classico (liscio o con ghiaccio e twist di arancia)",
+          "Base per cocktail classici (Negroni, Manhattan, Martini)",
+          "Deglassatura di padelle per salse di carne",
+          "Marinature di carni bianche",
+          "Riduzione per salse agrodolci",
+          "Aromatizzazione di brodi e consommé",
+          "Macerazione di frutta per dessert",
+          "Sorbetti e granite d'autore"
+        ],
+        "ingredients": [
+          "Arancia amara (twist, fetta)",
+          "Olive verdi e nere",
+          "Ghiaccio di qualità",
+          "Soda o acqua frizzante",
+          "Gin (per Negroni con base Jerez)",
+          "Campari e altri amari",
+          "Agrumi in generale",
+          "Frutta secca tostata"
+        ]
+      },
+      "serviceNotes": "Servire molto freddo (4-8°C) in bicchiere basso largo o calice da vino piccolo. Il ghiaccio è opzionale ma raccomandato in climi caldi. Accompagnare con twist di arancia o limone secondo lo stile. I vermouth Bianchi/Dry ammettono un'oliva; i Rossi si abbinano meglio con l'arancia. Per degustazione professionale, servire a 10-12°C senza ghiaccio per apprezzare tutta la complessità. Una volta aperta la bottiglia, conservare in frigorifero e consumare entro 2-4 settimane per mantenere la freschezza dei botanici.",
+      "culinaryUses": "Il Vermouth de Jerez è straordinariamente versatile in cucina professionale. Come aperitivo, è insuperabile accompagnando tapas e stuzzichini mediterranei. In mixology, la sua complessità eleva cocktail classici: un Negroni con Vermouth de Jerez Rosso guadagna profondità; un Martini con Vermouth de Jerez Bianco acquisisce note mandorlate uniche. In cucina calda, usare per deglassare padelle di carni bianche o come base di salse agrodolci. In pasticceria, macerare frutta o elaborare sorbetti d'autore. Dosaggio in cucina: usare come useresti vino bianco o Marsala, aggiustando la dolcezza del piatto.",
+      "_disclaimerNote": "⚠️ CRITICO: Questo prodotto NON ha protezione di Denominazione di Origine. Chiarire sempre questa distinzione quando si presenta ai clienti."
+    },
+    "zh": {
+      "name": "赫雷斯苦艾酒 (Vermouth de Jerez)",
+      "shortDescription": "以赫雷斯葡萄酒为基础制作的加香葡萄酒,用植物(草药、香料、柑橘)浸渍并通常加糖。没有DO保护的产品,但在赫雷斯产区具有卓越品质和传统。",
+      "fullDescription": "赫雷斯苦艾酒代表了赫雷斯产区酒庄创造力的最有趣表现之一。虽然它没有自己的原产地命名保护——必须始终明确这一点——但其品质直接源于其所使用的卓越赫雷斯葡萄酒基础。与意大利苦艾酒(基于中性白葡萄酒)或加泰罗尼亚苦艾酒(基于佩内德斯或普里奥拉特葡萄酒)不同,赫雷斯苦艾酒从本身已经复杂的葡萄酒开始:具有杏仁特征的菲诺、具有榛子香气的阿蒙提亚多,或具有力量和丰满度的奥罗索。这种卓越的基础,结合地中海植物和香料的浸渍,产生了独特复杂性和深度的苦艾酒。赫雷斯产区的多家酒庄生产自己的版本,每家都有其秘密的植物配方,在这一类别中产生了迷人的多样性。",
+      "tastingNotes": {
+        "appearance": "根据风格而变化:从明亮的稻草黄色(白色/干型,菲诺或曼萨尼亚基础)到带琥珀色反光的深红褐色(红色,奥罗索或阿蒙提亚多基础)。通常明亮清澈,酒泪显示残糖含量。",
+        "nose": "层次分明的芳香复杂性。基础:底层赫雷斯葡萄酒的特征香气(菲诺基础中的杏仁,阿蒙提亚多基础中的榛子,奥罗索基础中的核桃和葡萄干)。植物:地中海芳香草药(百里香、迷迭香、鼠尾草)、柑橘(苦橙、柠檬、葡萄柚)、香料(肉桂、丁香、小豆蔻、肉豆蔻)、苦根(龙胆、当归)和花卉(洋甘菊、接骨木花)。每个酒庄都有其独特的芳香特征。",
+        "palate": "入口可根据风格从干型到甜型变化。白色/干型苦艾酒往往更干、更草本;红色更甜、更香料。在所有情况下,赫雷斯葡萄酒基础提供了一种结构和复杂性,使其与其他苦艾酒区别开来。植物的平衡苦味,可变的甜度,清爽的酸度。悠长的余韵,带有香料和基础酒的记忆。"
+      },
+      "pairings": {
+        "dishes": [
+          "调味戈达尔橄榄",
+          "坎塔布里亚凤尾鱼",
+          "醋渍凤尾鱼",
+          "橡果喂养伊比利亚火腿",
+          "半熟曼切戈奶酪",
+          "烤杏仁",
+          "吉尔达斯(凤尾鱼、橄榄、辣椒)",
+          "优质罐头(贻贝、鸟蛤)",
+          "辣味土豆",
+          "西班牙煎蛋"
+        ],
+        "cuisineTechniques": [
+          "经典开胃酒(纯饮或加冰和橙皮)",
+          "经典鸡尾酒基酒(内格罗尼、曼哈顿、马提尼)",
+          "肉类酱汁的锅底去釉",
+          "白肉腌制",
+          "甜酸酱汁的浓缩",
+          "清汤和浓汤的调味",
+          "甜点水果浸渍",
+          "特色冰沙和刨冰"
+        ],
+        "ingredients": [
+          "苦橙(皮、片)",
+          "绿橄榄和黑橄榄",
+          "优质冰块",
+          "苏打水或气泡水",
+          "金酒(用于赫雷斯基底的内格罗尼)",
+          "金巴利和其他苦酒",
+          "一般柑橘",
+          "烤坚果"
+        ]
+      },
+      "serviceNotes": "非常冰镇供应(4-8°C),使用低矮宽口杯或小葡萄酒杯。冰块是可选的,但在温暖气候中建议使用。根据风格配以橙皮或柠檬皮。白色/干型苦艾酒可配橄榄;红色更适合配橙子。专业品鉴时,在10-12°C不加冰供应以欣赏全部复杂性。开瓶后,存放在冰箱中,并在2-4周内饮用完毕以保持植物的新鲜度。",
+      "culinaryUses": "赫雷斯苦艾酒在专业烹饪中极其多用途。作为开胃酒,搭配塔帕斯和地中海小吃无与伦比。在调酒中,其复杂性提升了经典鸡尾酒:用红色赫雷斯苦艾酒制作的内格罗尼增加了深度;用白色赫雷斯苦艾酒制作的马提尼获得了独特的杏仁香气。在热烹饪中,用于白肉锅底去釉或作为甜酸酱汁的基础。在糕点制作中,浸渍水果或制作特色冰沙。烹饪用量:像使用白葡萄酒或马沙拉酒一样使用,调整菜肴的甜度。",
+      "_disclaimerNote": "⚠️ 关键:本产品没有原产地命名保护。向客户介绍时务必澄清这一区别。"
+    },
+    "ja": {
+      "name": "ヘレス・ベルムット (Vermouth de Jerez)",
+      "shortDescription": "ヘレスワインをベースに作られたアロマタイズド・ワイン、植物(ハーブ、スパイス、柑橘類)で浸漬し、通常甘味を加えたもの。DO保護のない製品だが、ヘレス産区で高品質と伝統を持つ。",
+      "fullDescription": "ヘレス・ベルムットは、ヘレス産区のボデガの創造性の最も興味深い表現の一つです。独自の原産地呼称保護を持たない—そしてこれは常に明確でなければならない—ものの、その品質はベースとして使用する卓越したヘレスワインから直接派生しています。中性白ワインをベースとするイタリアのベルムットや、ペネデスやプリオラートのワインをベースとするカタルーニャのベルムットとは異なり、ヘレス・ベルムットはそれ自体がすでに複雑なワインから始まります:アーモンド特性を持つフィノ、ヘーゼルナッツの香りを持つアモンティリャード、または力強さと豊満さを持つオロロソ。この卓越したベースと、地中海の植物とスパイスの浸漬を組み合わせることで、独特の複雑さと深みを持つベルムットが生まれます。ヘレス産区の複数のボデガが独自のバージョンを生産しており、それぞれが秘密の植物レシピを持ち、このカテゴリー内で魅力的な多様性を生み出しています。",
+      "tastingNotes": {
+        "appearance": "スタイルによって変化:明るい麦わら色(白/ドライ、フィノまたはマンサニージャベース)から琥珀色の反射を持つ濃いマホガニー(赤、オロロソまたはアモンティリャードベース)まで。一般的に明るく澄んでおり、残糖含有量を示す涙がある。",
+        "nose": "層状の芳香の複雑さ。ベース:基礎となるヘレスワインの特徴的な香り(フィノベースのアーモンド、アモンティリャードベースのヘーゼルナッツ、オロロソベースのクルミとレーズン)。植物:地中海の芳香ハーブ(タイム、ローズマリー、セージ)、柑橘類(ビターオレンジ、レモン、グレープフルーツ)、スパイス(シナモン、クローブ、カルダモン、ナツメグ)、苦い根(ゲンチアナ、アンジェリカ)、花(カモミール、エルダーフラワー)。各ボデガには独自の芳香シグネチャーがある。",
+        "palate": "スタイルによって辛口から甘口まで変化する入口。白/ドライベルムットはより辛口でハーブ的な傾向がある;赤はより甘くスパイシー。すべての場合において、ヘレスワインベースが他のベルムットと区別する構造と複雑さを提供する。植物のバランスの取れた苦味、可変的な甘さ、爽やかな酸味。スパイスとベースワインの記憶を持つ長い余韻。"
+      },
+      "pairings": {
+        "dishes": [
+          "味付けゴルダルオリーブ",
+          "カンタブリア産アンチョビ",
+          "マリネアンチョビ",
+          "ドングリ飼育イベリコハム",
+          "半熟成マンチェゴチーズ",
+          "ローストアーモンド",
+          "ヒルダス(アンチョビ、オリーブ、唐辛子)",
+          "高品質缶詰(ムール貝、ザルガイ)",
+          "パタタス・ブラバス",
+          "スペイン風オムレツ"
+        ],
+        "cuisineTechniques": [
+          "クラシックアペリティフ(ストレートまたは氷とオレンジツイスト)",
+          "クラシックカクテルのベース(ネグローニ、マンハッタン、マティーニ)",
+          "肉のソースのためのパンのデグラッセ",
+          "白身肉のマリネ",
+          "甘酸っぱいソースの還元",
+          "ブロスとコンソメの香り付け",
+          "デザート用フルーツの浸漬",
+          "シグネチャーシャーベットとグラニテ"
+        ],
+        "ingredients": [
+          "ビターオレンジ(ツイスト、スライス)",
+          "緑と黒のオリーブ",
+          "高品質の氷",
+          "ソーダまたは炭酸水",
+          "ジン(ヘレスベースのネグローニ用)",
+          "カンパリとその他のビターズ",
+          "一般的な柑橘類",
+          "ローストナッツ"
+        ]
+      },
+      "serviceNotes": "非常に冷やして(4-8°C)、ロックグラスまたは小さなワイングラスで提供。氷はオプションだが、暖かい気候では推奨される。スタイルに応じてオレンジまたはレモンのツイストを添える。白/ドライベルムットはオリーブを受け入れる;赤はオレンジとよりよく合う。プロの試飲には、10-12°Cで氷なしで提供し、全体の複雑さを味わう。開栓後は冷蔵庫で保管し、植物の新鮮さを保つために2-4週間以内に消費する。",
+      "culinaryUses": "ヘレス・ベルムットは、プロの料理において非常に多用途です。アペリティフとして、タパスと地中海のスナックに添えると比類がありません。ミクソロジーでは、その複雑さがクラシックカクテルを高めます:赤いヘレス・ベルムットを使ったネグローニは深みを増し;白いヘレス・ベルムットを使ったマティーニは独特のアーモンドノートを獲得します。温かい料理では、白身肉のパンをデグラッセするため、または甘酸っぱいソースのベースとして使用します。ペストリーでは、フルーツを浸漬したり、シグネチャーシャーベットを作成したりします。料理での投与量:白ワインやマルサラを使うように使用し、料理の甘さを調整します。",
+      "_disclaimerNote": "⚠️ 重要:この製品には原産地呼称保護がありません。顧客に提示する際は常にこの区別を明確にしてください。"
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 15,
+      "max": 22,
+      "typical": 18
+    },
+    "acidity": null,
+    "residualSugar": {
+      "category": "medium",
+      "gPerLiter": {
+        "min": 50,
+        "max": 200
+      }
+    },
+    "agingType": "solera",
+    "minimumAging": "Variable según bodega (no regulado)",
+    "grapeVarieties": ["Palomino Fino", "Pedro Ximénez", "Moscatel"],
+    "baseWine": "Vino de Jerez (Fino, Manzanilla, Amontillado, Oloroso o blend)"
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 4,
+      "max": 12,
+      "ideal": 6
+    },
+    "glassType": "Vaso bajo ancho (rocks glass), copa de vino pequeña o copa de cóctel según preparación",
+    "decanting": false,
+    "shelfLifeAfterOpening": "2-4 semanas en frigorífico para mantener frescura óptima de botánicos; hasta 2 meses aceptable"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T16:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine",
+      "Webs oficiales de bodegas productoras",
+      "Verificación de ausencia de DO específica"
+    ],
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true,
+    "i18nReviewRequired": true,
+    "i18nReviewNote": "⚠️ CRÍTICO: Disclaimer 'sin DO' traducido a 7 idiomas. REQUIERE revisión obligatoria por hablantes nativos del sector vitivinícola para verificar claridad legal y ausencia de ambigüedad en cada idioma."
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [],
+    "parentType": null
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "vermouth": {
+    "style": "other",
+    "baseWineType": "blend",
+    "botanicals": [
+      "Ajenjo (Artemisia absinthium)",
+      "Genciana",
+      "Naranja amarga",
+      "Canela",
+      "Clavo",
+      "Cardamomo",
+      "Nuez moscada",
+      "Tomillo",
+      "Romero",
+      "Manzanilla (Matricaria chamomilla)",
+      "Angélica",
+      "Cilantro"
+    ],
+    "sweetness": "semi_sweet"
+  },
+  
+  "_estilos": {
+    "_nota": "Esta ficha es conceptual y cubre el Vermouth de Jerez como categoría. Los estilos principales se describen a continuación para referencia, pero no constituyen fichas separadas dado que no hay regulación oficial.",
+    "blanco_dry": {
+      "descripcion": "Base de Fino o Manzanilla. Color pajizo a dorado pálido. Más seco y herbáceo. Notas de almendra del vino base, cítricos frescos, hierbas mediterráneas. Ideal como aperitivo ligero o en Martini.",
+      "baseWineType": "fino",
+      "sweetness": "semi_dry"
+    },
+    "rojo_rosso": {
+      "descripcion": "Base de Amontillado u Oloroso. Color ámbar a caoba. Más dulce y especiado. Notas de avellana y nuez del vino base, especias cálidas (canela, clavo), naranja amarga. Ideal solo con hielo o en Negroni.",
+      "baseWineType": "oloroso",
+      "sweetness": "sweet"
+    },
+    "reserva": {
+      "descripcion": "Envejecido en bota tras la maceración de botánicos. Mayor complejidad y integración. Base generalmente de Oloroso o PX. Para meditación o maridaje con quesos curados.",
+      "baseWineType": "oloroso",
+      "sweetness": "sweet"
+    }
+  }
+}

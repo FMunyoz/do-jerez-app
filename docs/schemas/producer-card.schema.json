@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://do-jerez-app.local/schemas/producer-card.schema.json",
+  "title": "ProducerCard",
+  "description": "Esquema de ficha de bodega/productor para la app DO Jerez-Xérès-Sherry",
+  "type": "object",
+  "required": ["id", "slug", "name", "location", "denominations", "i18n", "productLines", "meta"],
+  
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Identificador único de la bodega"
+    },
+    
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Identificador URL-friendly, ej: 'bodegas-tradicion', 'hidalgo-la-gitana'"
+    },
+    
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nombre oficial de la bodega"
+    },
+    
+    "shortName": {
+      "type": "string",
+      "description": "Nombre corto para uso en UI cuando el espacio es limitado"
+    },
+    
+    "foundedYear": {
+      "type": ["integer", "null"],
+      "minimum": 1000,
+      "maximum": 2100,
+      "description": "Año de fundación (pendiente de verificar para cada bodega)"
+    },
+    
+    "location": {
+      "type": "object",
+      "required": ["city"],
+      "properties": {
+        "city": {
+          "type": "string",
+          "enum": ["jerez", "puerto_santa_maria", "sanlucar"],
+          "description": "Ciudad donde se ubica la bodega (zona de crianza)"
+        },
+        "address": {
+          "type": "string",
+          "description": "Dirección completa"
+        },
+        "coordinates": {
+          "type": "object",
+          "required": ["lat", "lng"],
+          "properties": {
+            "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+            "lng": { "type": "number", "minimum": -180, "maximum": 180 }
+          }
+        }
+      }
+    },
+    
+    "denominations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["Jerez-Xérès-Sherry", "Manzanilla-Sanlúcar de Barrameda"]
+      },
+      "minItems": 0,
+      "description": "DOs bajo las que opera la bodega. Array vacío para productores solo de vermouth."
+    },
+    
+    "i18n": {
+      "type": "object",
+      "description": "Contenido localizado por idioma",
+      "propertyNames": {
+        "enum": ["es", "en", "fr", "de", "pt", "it", "zh", "ja"]
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/LocalizedProducerContent"
+      },
+      "minProperties": 1
+    },
+    
+    "productLines": {
+      "type": "object",
+      "required": ["sherry", "brandy", "vinegar", "vermouth"],
+      "properties": {
+        "sherry": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Slugs o IDs de tipos de sherry que produce"
+        },
+        "brandy": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Slugs o IDs de tipos de brandy que produce"
+        },
+        "vinegar": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Slugs o IDs de tipos de vinagre que produce"
+        },
+        "vermouth": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Slugs o IDs de tipos de vermouth que produce (sin DO)"
+        }
+      }
+    },
+    
+    "assets": {
+      "type": "object",
+      "properties": {
+        "logo": {
+          "type": "string",
+          "format": "uri",
+          "description": "Logo de la bodega (solo si tenemos derechos verificados)"
+        },
+        "heroImage": {
+          "type": "string",
+          "format": "uri",
+          "description": "Imagen principal de la bodega"
+        },
+        "gallery": {
+          "type": "array",
+          "items": { "type": "string", "format": "uri" },
+          "description": "Galería de imágenes"
+        }
+      }
+    },
+    
+    "meta": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "website": {
+          "type": "string",
+          "format": "uri",
+          "description": "Web oficial de la bodega"
+        },
+        "visitInfo": {
+          "type": "object",
+          "properties": {
+            "visitable": {
+              "type": "boolean",
+              "description": "¿La bodega admite visitas?"
+            },
+            "bookingRequired": {
+              "type": "boolean",
+              "description": "¿Es necesario reservar?"
+            },
+            "bookingUrl": {
+              "type": "string",
+              "format": "uri",
+              "description": "URL para reservar visita"
+            }
+          }
+        },
+        "verifiedAt": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "Fecha de última verificación"
+        },
+        "verificationSources": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Fuentes usadas para verificar la información"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "pending_verification", "verified", "published"],
+          "description": "Estado en el workflow editorial"
+        }
+      }
+    }
+  },
+  
+  "$defs": {
+    "LocalizedProducerContent": {
+      "type": "object",
+      "required": ["description"],
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Descripción general de la bodega"
+        },
+        "history": {
+          "type": "string",
+          "description": "Historia de la bodega"
+        },
+        "philosophy": {
+          "type": "string",
+          "description": "Filosofía de elaboración"
+        }
+      }
+    }
+  }
+}

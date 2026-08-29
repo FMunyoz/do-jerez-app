@@ -1,0 +1,431 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440001",
+  "slug": "fino",
+  "category": "sherry",
+  "type": "fino",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Fino",
+      "shortDescription": "Vino generoso seco, pálido y delicado, criado bajo velo de flor. El más ligero de los vinos de Jerez, con notas almendradas y salinidad característica.",
+      "fullDescription": "El Fino es el vino de Jerez por excelencia de la crianza biológica. Elaborado exclusivamente con uva Palomino Fino, se encabeza hasta 15-15,5% vol. para permitir el desarrollo del velo de flor, una capa de levaduras autóctonas (principalmente Saccharomyces) que protege al vino de la oxidación durante toda su crianza en el sistema de criaderas y soleras. Esta crianza biológica, con un mínimo de 2 años, confiere al Fino su característico perfil: extremadamente seco, pálido, con una finura aromática única y un paso de boca ligero pero persistente. Las bodegas de Jerez de la Frontera y El Puerto de Santa María producen Finos con matices diferenciados: los de Jerez tienden a ser más estructurados y almendrados, mientras que los de El Puerto suelen mostrar mayor salinidad y frescura por la influencia marina.",
+      "tastingNotes": {
+        "appearance": "Color amarillo pajizo pálido, brillante, con reflejos verdosos en vinos jóvenes. Lágrima fina y fluida que denota su ligereza alcohólica. Limpio y cristalino.",
+        "nose": "Nariz punzante y fresca, dominada por notas de levadura fresca, almendra cruda y aceitunas verdes. Fondo salino con toques de masa de pan, manzana verde y hierbas secas (manzanilla, hinojo). En Finos con más crianza aparecen notas de avellana y un punto yodado.",
+        "palate": "Entrada seca y directa, con acidez viva y refrescante. Cuerpo ligero pero con estructura definida. Sabor almendrado persistente, con amargor noble en el final. Retrogusto largo y salino, con recuerdo de frutos secos. La flor aporta una textura sedosa característica."
+      },
+      "pairings": {
+        "dishes": [
+          "Jamón ibérico de bellota cortado a cuchillo",
+          "Gambas blancas de Huelva al ajillo",
+          "Fritura de pescado gaditana (chocos, boquerones, cazón)",
+          "Tortillitas de camarones",
+          "Almendras tostadas con sal marina",
+          "Aceitunas aliñadas (gordales, manzanillas)",
+          "Boquerones en vinagre",
+          "Sashimi de atún rojo",
+          "Ostras al natural",
+          "Ceviche de corvina"
+        ],
+        "cuisineTechniques": [
+          "Frituras ligeras en aceite de oliva",
+          "Marinados cítricos (ceviches, escabeches suaves)",
+          "Crudos y semicrudos de pescado",
+          "Salazones (mojama, huevas)",
+          "Encurtidos y fermentados suaves",
+          "Ahumados fríos de pescado"
+        ],
+        "ingredients": [
+          "Pescados blancos y azules",
+          "Mariscos (gambas, langostinos, cigalas)",
+          "Jamón ibérico",
+          "Almendras",
+          "Aceitunas",
+          "Alcaparras",
+          "Limón y cítricos",
+          "Hinojo fresco",
+          "Algas marinas"
+        ]
+      },
+      "serviceNotes": "Servir muy frío, entre 6-8°C, en copa de vino blanco tipo tulipa o catavinos tradicional. Abrir la botella y consumir preferiblemente en 1-2 días; el Fino pierde frescura rápidamente tras la apertura al cesar la protección del velo de flor. Para servicio en restauración, considerar formatos de media botella o sistemas de preservación con gas inerte. El Fino 'en rama' (sin filtrar) ofrece mayor expresividad pero menor estabilidad."
+    },
+    "en": {
+      "name": "Fino",
+      "shortDescription": "Dry, pale and delicate generoso wine, aged under flor. The lightest of all Sherry wines, with almond notes and characteristic salinity.",
+      "fullDescription": "Fino is the quintessential biologically aged Sherry wine. Made exclusively from Palomino Fino grapes, it is fortified to 15-15.5% ABV to allow the development of flor, a layer of indigenous yeasts (mainly Saccharomyces) that protects the wine from oxidation throughout its aging in the criaderas and soleras system. This biological aging, with a minimum of 2 years, gives Fino its characteristic profile: extremely dry, pale, with a unique aromatic finesse and a light but persistent palate. Bodegas in Jerez de la Frontera and El Puerto de Santa María produce Finos with differentiated nuances: those from Jerez tend to be more structured and almond-forward, while those from El Puerto usually show greater salinity and freshness due to maritime influence.",
+      "tastingNotes": {
+        "appearance": "Pale straw yellow color, bright, with greenish reflections in young wines. Fine and fluid tears denoting its alcoholic lightness. Clean and crystalline.",
+        "nose": "Pungent and fresh nose, dominated by notes of fresh yeast, raw almond and green olives. Saline background with touches of bread dough, green apple and dried herbs (chamomile, fennel). In Finos with more aging, hazelnut notes and an iodine point appear.",
+        "palate": "Dry and direct entry, with lively and refreshing acidity. Light body but with defined structure. Persistent almond flavor, with noble bitterness at the finish. Long and saline aftertaste, with memory of nuts. The flor provides a characteristic silky texture."
+      },
+      "pairings": {
+        "dishes": [
+          "Acorn-fed Iberian ham hand-carved",
+          "White prawns from Huelva with garlic",
+          "Fried fish from Cádiz (cuttlefish, anchovies, dogfish)",
+          "Shrimp fritters",
+          "Roasted almonds with sea salt",
+          "Seasoned olives (gordal, manzanilla)",
+          "Marinated anchovies",
+          "Bluefin tuna sashimi",
+          "Raw oysters",
+          "Sea bass ceviche"
+        ],
+        "cuisineTechniques": [
+          "Light frying in olive oil",
+          "Citrus marinades (ceviches, light escabeches)",
+          "Raw and semi-raw fish",
+          "Cured fish (mojama, roe)",
+          "Light pickles and ferments",
+          "Cold-smoked fish"
+        ],
+        "ingredients": [
+          "White and oily fish",
+          "Shellfish (prawns, langoustines, scampi)",
+          "Iberian ham",
+          "Almonds",
+          "Olives",
+          "Capers",
+          "Lemon and citrus",
+          "Fresh fennel",
+          "Seaweed"
+        ]
+      },
+      "serviceNotes": "Serve very cold, between 6-8°C, in a tulip-shaped white wine glass or traditional catavinos. Open the bottle and consume preferably within 1-2 days; Fino loses freshness quickly after opening when the protection of the flor ceases. For restaurant service, consider half-bottle formats or preservation systems with inert gas. Fino 'en rama' (unfiltered) offers greater expressiveness but less stability."
+    },
+    "fr": {
+      "name": "Fino",
+      "shortDescription": "Vin generoso sec, pâle et délicat, élevé sous voile de flor. Le plus léger des vins de Jerez, avec des notes d'amande et une salinité caractéristique.",
+      "fullDescription": "Le Fino est le vin de Jerez par excellence de l'élevage biologique. Élaboré exclusivement à partir de raisin Palomino Fino, il est muté jusqu'à 15-15,5% vol. pour permettre le développement du voile de flor, une couche de levures autochtones (principalement Saccharomyces) qui protège le vin de l'oxydation pendant tout son élevage dans le système de criaderas et soleras. Cet élevage biologique, d'une durée minimale de 2 ans, confère au Fino son profil caractéristique : extrêmement sec, pâle, avec une finesse aromatique unique et un passage en bouche léger mais persistant. Les bodegas de Jerez de la Frontera et d'El Puerto de Santa María produisent des Finos aux nuances différenciées : ceux de Jerez tendent à être plus structurés et marqués par l'amande, tandis que ceux d'El Puerto montrent généralement une plus grande salinité et fraîcheur due à l'influence maritime.",
+      "tastingNotes": {
+        "appearance": "Couleur jaune paille pâle, brillante, avec des reflets verdâtres dans les vins jeunes. Larme fine et fluide qui dénote sa légèreté alcoolique. Limpide et cristallin.",
+        "nose": "Nez piquant et frais, dominé par des notes de levure fraîche, d'amande crue et d'olives vertes. Fond salin avec des touches de pâte à pain, de pomme verte et d'herbes sèches (camomille, fenouil). Dans les Finos avec plus d'élevage apparaissent des notes de noisette et une pointe iodée.",
+        "palate": "Attaque sèche et directe, avec une acidité vive et rafraîchissante. Corps léger mais avec une structure définie. Saveur d'amande persistante, avec une amertume noble en finale. Rétro-olfaction longue et saline, avec un souvenir de fruits secs. La flor apporte une texture soyeuse caractéristique."
+      },
+      "pairings": {
+        "dishes": [
+          "Jambon ibérique de bellota coupé au couteau",
+          "Gambas blanches de Huelva à l'ail",
+          "Friture de poisson de Cadix (seiches, anchois, roussette)",
+          "Beignets de crevettes",
+          "Amandes grillées au sel marin",
+          "Olives assaisonnées (gordales, manzanillas)",
+          "Anchois marinés",
+          "Sashimi de thon rouge",
+          "Huîtres nature",
+          "Ceviche de bar"
+        ],
+        "cuisineTechniques": [
+          "Fritures légères à l'huile d'olive",
+          "Marinades citriques (ceviches, escabèches légères)",
+          "Crus et mi-crus de poisson",
+          "Salaisons (mojama, œufs de poisson)",
+          "Pickles et fermentations légères",
+          "Poissons fumés à froid"
+        ],
+        "ingredients": [
+          "Poissons blancs et gras",
+          "Fruits de mer (gambas, langoustines, cigales)",
+          "Jambon ibérique",
+          "Amandes",
+          "Olives",
+          "Câpres",
+          "Citron et agrumes",
+          "Fenouil frais",
+          "Algues marines"
+        ]
+      },
+      "serviceNotes": "Servir très frais, entre 6-8°C, dans un verre à vin blanc de type tulipe ou catavinos traditionnel. Ouvrir la bouteille et consommer de préférence sous 1-2 jours ; le Fino perd sa fraîcheur rapidement après ouverture lorsque la protection du voile de flor cesse. Pour le service en restauration, envisager des formats de demi-bouteille ou des systèmes de préservation avec gaz inerte. Le Fino 'en rama' (non filtré) offre une plus grande expressivité mais moins de stabilité."
+    },
+    "de": {
+      "name": "Fino",
+      "shortDescription": "Trockener, blasser und delikater Generoso-Wein, unter Flor gereift. Der leichteste aller Jerez-Weine, mit Mandelnoten und charakteristischer Salzigkeit.",
+      "fullDescription": "Fino ist der Jerez-Wein schlechthin der biologischen Reifung. Ausschließlich aus Palomino Fino-Trauben hergestellt, wird er auf 15-15,5% Vol. aufgespritet, um die Entwicklung der Flor zu ermöglichen, einer Schicht einheimischer Hefen (hauptsächlich Saccharomyces), die den Wein während seiner gesamten Reifung im Criaderas- und Soleras-System vor Oxidation schützt. Diese biologische Reifung, mit einem Minimum von 2 Jahren, verleiht dem Fino sein charakteristisches Profil: extrem trocken, blass, mit einer einzigartigen aromatischen Finesse und einem leichten, aber anhaltenden Gaumen. Bodegas in Jerez de la Frontera und El Puerto de Santa María produzieren Finos mit differenzierten Nuancen: die aus Jerez neigen dazu, strukturierter und mandelbetonter zu sein, während die aus El Puerto in der Regel mehr Salzigkeit und Frische durch den maritimen Einfluss zeigen.",
+      "tastingNotes": {
+        "appearance": "Blasse strohgelbe Farbe, brillant, mit grünlichen Reflexen bei jungen Weinen. Feine und fließende Tränen, die seine alkoholische Leichtigkeit anzeigen. Klar und kristallin.",
+        "nose": "Stechende und frische Nase, dominiert von Noten frischer Hefe, roher Mandel und grüner Oliven. Salziger Hintergrund mit Anklängen von Brotteig, grünem Apfel und getrockneten Kräutern (Kamille, Fenchel). Bei Finos mit mehr Reifung erscheinen Haselnussnoten und ein Jodpunkt.",
+        "palate": "Trockener und direkter Einstieg, mit lebhafter und erfrischender Säure. Leichter Körper, aber mit definierter Struktur. Anhaltender Mandelgeschmack, mit edler Bitterkeit im Abgang. Langer und salziger Nachgeschmack, mit Erinnerung an Nüsse. Die Flor verleiht eine charakteristische seidige Textur."
+      },
+      "pairings": {
+        "dishes": [
+          "Eichelmast-Iberico-Schinken handgeschnitten",
+          "Weiße Garnelen aus Huelva mit Knoblauch",
+          "Gebratener Fisch aus Cádiz (Tintenfisch, Sardellen, Hundshai)",
+          "Garnelen-Krapfen",
+          "Geröstete Mandeln mit Meersalz",
+          "Gewürzte Oliven (Gordal, Manzanilla)",
+          "Marinierte Sardellen",
+          "Blauflossen-Thunfisch-Sashimi",
+          "Rohe Austern",
+          "Wolfsbarsch-Ceviche"
+        ],
+        "cuisineTechniques": [
+          "Leichtes Frittieren in Olivenöl",
+          "Zitrus-Marinaden (Ceviches, leichte Escabeches)",
+          "Roher und halbroher Fisch",
+          "Gepökelter Fisch (Mojama, Rogen)",
+          "Leichte Pickles und Fermente",
+          "Kaltgeräucherter Fisch"
+        ],
+        "ingredients": [
+          "Weiße und fette Fische",
+          "Meeresfrüchte (Garnelen, Langustinen, Kaisergranaten)",
+          "Iberico-Schinken",
+          "Mandeln",
+          "Oliven",
+          "Kapern",
+          "Zitrone und Zitrusfrüchte",
+          "Frischer Fenchel",
+          "Meeresalgen"
+        ]
+      },
+      "serviceNotes": "Sehr kalt servieren, zwischen 6-8°C, in einem tulpenförmigen Weißweinglas oder traditionellem Catavinos. Die Flasche öffnen und vorzugsweise innerhalb von 1-2 Tagen konsumieren; Fino verliert nach dem Öffnen schnell an Frische, wenn der Schutz der Flor aufhört. Für den Restaurantservice sollten halbe Flaschenformate oder Konservierungssysteme mit Inertgas in Betracht gezogen werden. Fino 'en rama' (ungefiltert) bietet größere Ausdruckskraft, aber weniger Stabilität."
+    },
+    "pt": {
+      "name": "Fino",
+      "shortDescription": "Vinho generoso seco, pálido e delicado, criado sob véu de flor. O mais leve dos vinhos de Jerez, com notas de amêndoa e salinidade característica.",
+      "fullDescription": "O Fino é o vinho de Jerez por excelência da criação biológica. Elaborado exclusivamente com uva Palomino Fino, é fortificado até 15-15,5% vol. para permitir o desenvolvimento do véu de flor, uma camada de leveduras autóctones (principalmente Saccharomyces) que protege o vinho da oxidação durante toda a sua criação no sistema de criaderas e soleras. Esta criação biológica, com um mínimo de 2 anos, confere ao Fino o seu perfil característico: extremamente seco, pálido, com uma finura aromática única e uma passagem na boca leve mas persistente. As adegas de Jerez de la Frontera e El Puerto de Santa María produzem Finos com nuances diferenciadas: os de Jerez tendem a ser mais estruturados e amendoados, enquanto os de El Puerto costumam mostrar maior salinidade e frescura pela influência marinha.",
+      "tastingNotes": {
+        "appearance": "Cor amarelo palha pálido, brilhante, com reflexos esverdeados em vinhos jovens. Lágrima fina e fluida que denota a sua leveza alcoólica. Limpo e cristalino.",
+        "nose": "Nariz pungente e fresca, dominada por notas de levedura fresca, amêndoa crua e azeitonas verdes. Fundo salino com toques de massa de pão, maçã verde e ervas secas (camomila, funcho). Em Finos com mais criação aparecem notas de avelã e um ponto iodado.",
+        "palate": "Entrada seca e direta, com acidez viva e refrescante. Corpo leve mas com estrutura definida. Sabor amendoado persistente, com amargor nobre no final. Retrogosto longo e salino, com memória de frutos secos. A flor aporta uma textura sedosa característica."
+      },
+      "pairings": {
+        "dishes": [
+          "Presunto ibérico de bolota cortado à faca",
+          "Gambas brancas de Huelva ao alho",
+          "Fritura de peixe gaditana (chocos, boquerones, cação)",
+          "Tortilhas de camarão",
+          "Amêndoas torradas com sal marinho",
+          "Azeitonas temperadas (gordal, manzanilla)",
+          "Boquerones em vinagre",
+          "Sashimi de atum rabilho",
+          "Ostras ao natural",
+          "Ceviche de corvina"
+        ],
+        "cuisineTechniques": [
+          "Frituras leves em azeite",
+          "Marinados cítricos (ceviches, escabeches suaves)",
+          "Crus e semicrus de peixe",
+          "Salgados (mojama, ovas)",
+          "Pickles e fermentados suaves",
+          "Fumados frios de peixe"
+        ],
+        "ingredients": [
+          "Peixes brancos e azuis",
+          "Mariscos (gambas, lagostins, lagostim)",
+          "Presunto ibérico",
+          "Amêndoas",
+          "Azeitonas",
+          "Alcaparras",
+          "Limão e citrinos",
+          "Funcho fresco",
+          "Algas marinhas"
+        ]
+      },
+      "serviceNotes": "Servir muito frio, entre 6-8°C, em copo de vinho branco tipo tulipa ou catavinos tradicional. Abrir a garrafa e consumir preferencialmente em 1-2 dias; o Fino perde frescura rapidamente após a abertura ao cessar a proteção do véu de flor. Para serviço em restauração, considerar formatos de meia garrafa ou sistemas de preservação com gás inerte. O Fino 'en rama' (sem filtrar) oferece maior expressividade mas menor estabilidade."
+    },
+    "it": {
+      "name": "Fino",
+      "shortDescription": "Vino generoso secco, pallido e delicato, invecchiato sotto velo di flor. Il più leggero dei vini di Jerez, con note di mandorla e salinità caratteristica.",
+      "fullDescription": "Il Fino è il vino di Jerez per eccellenza dell'invecchiamento biologico. Elaborato esclusivamente con uva Palomino Fino, viene fortificato fino al 15-15,5% vol. per permettere lo sviluppo del velo di flor, uno strato di lieviti autoctoni (principalmente Saccharomyces) che protegge il vino dall'ossidazione durante tutto il suo invecchiamento nel sistema di criaderas e soleras. Questo invecchiamento biologico, con un minimo di 2 anni, conferisce al Fino il suo profilo caratteristico: estremamente secco, pallido, con una finezza aromatica unica e un passaggio in bocca leggero ma persistente. Le cantine di Jerez de la Frontera e El Puerto de Santa María producono Finos con sfumature differenziate: quelli di Jerez tendono ad essere più strutturati e mandorlati, mentre quelli di El Puerto mostrano solitamente maggiore salinità e freschezza per l'influenza marina.",
+      "tastingNotes": {
+        "appearance": "Colore giallo paglierino pallido, brillante, con riflessi verdognoli nei vini giovani. Lacrima fine e fluida che denota la sua leggerezza alcolica. Limpido e cristallino.",
+        "nose": "Naso pungente e fresco, dominato da note di lievito fresco, mandorla cruda e olive verdi. Fondo salino con tocchi di pasta di pane, mela verde ed erbe secche (camomilla, finocchio). Nei Finos con più invecchiamento appaiono note di nocciola e un punto iodato.",
+        "palate": "Entrata secca e diretta, con acidità viva e rinfrescante. Corpo leggero ma con struttura definita. Sapore di mandorla persistente, con amaro noble nel finale. Retrogusto lungo e salino, con ricordo di frutta secca. Il flor apporta una texture setosa caratteristica."
+      },
+      "pairings": {
+        "dishes": [
+          "Prosciutto iberico di bellota tagliato a coltello",
+          "Gamberi bianchi di Huelva all'aglio",
+          "Frittura di pesce gaditana (seppie, acciughe, palombo)",
+          "Frittelle di gamberi",
+          "Mandorle tostate con sale marino",
+          "Olive condite (gordal, manzanilla)",
+          "Acciughe marinate",
+          "Sashimi di tonno rosso",
+          "Ostriche al naturale",
+          "Ceviche di spigola"
+        ],
+        "cuisineTechniques": [
+          "Fritture leggere in olio d'oliva",
+          "Marinature citriche (ceviches, escabeche leggeri)",
+          "Crudi e semicrudi di pesce",
+          "Salumi di pesce (mojama, uova)",
+          "Sottaceti e fermentati leggeri",
+          "Affumicati a freddo di pesce"
+        ],
+        "ingredients": [
+          "Pesci bianchi e azzurri",
+          "Frutti di mare (gamberi, scampi, cicale)",
+          "Prosciutto iberico",
+          "Mandorle",
+          "Olive",
+          "Capperi",
+          "Limone e agrumi",
+          "Finocchio fresco",
+          "Alghe marine"
+        ]
+      },
+      "serviceNotes": "Servire molto freddo, tra 6-8°C, in calice da vino bianco tipo tulipano o catavinos tradizionale. Aprire la bottiglia e consumare preferibilmente entro 1-2 giorni; il Fino perde freschezza rapidamente dopo l'apertura quando cessa la protezione del velo di flor. Per il servizio in ristorazione, considerare formati da mezza bottiglia o sistemi di preservazione con gas inerte. Il Fino 'en rama' (non filtrato) offre maggiore espressività ma minore stabilità."
+    },
+    "zh": {
+      "name": "菲诺雪莉酒 (Fino)",
+      "shortDescription": "干型、淡色、精致的加强型葡萄酒,在酒花(flor)下陈酿。赫雷斯葡萄酒中最轻盈的类型,具有杏仁香气和特征性的咸味。",
+      "fullDescription": "菲诺是赫雷斯生物陈酿葡萄酒的典范。完全由帕洛米诺菲诺(Palomino Fino)葡萄酿制,加强至15-15.5%酒精度,以促进酒花(flor)的发展——一层本地酵母(主要是酿酒酵母属)在整个克里亚德拉斯和索莱拉(criaderas y soleras)陈酿系统中保护葡萄酒免受氧化。这种生物陈酿至少持续2年,赋予菲诺其特征性风格:极干、淡色、具有独特的芳香细腻度和轻盈但持久的口感。赫雷斯-德拉弗龙特拉和圣玛丽亚港的酒庄生产的菲诺具有不同的细微差别:赫雷斯的菲诺往往更有结构感和杏仁味,而圣玛丽亚港的菲诺通常因海洋影响而显示出更多的咸味和清新感。",
+      "tastingNotes": {
+        "appearance": "淡稻草黄色,明亮,年轻酒款带有绿色反光。细腻流畅的酒泪显示其酒精度的轻盈。清澈透明。",
+        "nose": "刺激而清新的香气,以新鲜酵母、生杏仁和青橄榄的香气为主。咸味背景,带有面包面团、青苹果和干草药(洋甘菊、茴香)的气息。陈酿时间较长的菲诺会出现榛子香气和碘味。",
+        "palate": "干爽直接的入口,酸度活泼清爽。酒体轻盈但结构明确。持久的杏仁味,尾韵带有高贵的苦味。悠长的咸味余韵,带有坚果的回忆。酒花赋予特征性的丝滑质地。"
+      },
+      "pairings": {
+        "dishes": [
+          "手工切片的橡果喂养伊比利亚火腿",
+          "韦尔瓦白虾配大蒜",
+          "加的斯炸鱼(墨鱼、凤尾鱼、角鲨)",
+          "虾饼",
+          "海盐烤杏仁",
+          "调味橄榄(戈达尔、曼萨尼亚)",
+          "醋渍凤尾鱼",
+          "蓝鳍金枪鱼刺身",
+          "生蚝",
+          "鲈鱼酸橘汁腌鱼"
+        ],
+        "cuisineTechniques": [
+          "橄榄油轻炸",
+          "柑橘腌制(酸橘汁腌鱼、清淡腌渍)",
+          "生鱼和半生鱼",
+          "腌制鱼(莫哈玛、鱼子)",
+          "清淡泡菜和发酵食品",
+          "冷熏鱼"
+        ],
+        "ingredients": [
+          "白鱼和油性鱼",
+          "贝类(虾、挪威龙虾、螯虾)",
+          "伊比利亚火腿",
+          "杏仁",
+          "橄榄",
+          "刺山柑",
+          "柠檬和柑橘",
+          "新鲜茴香",
+          "海藻"
+        ]
+      },
+      "serviceNotes": "需非常冰镇,6-8°C之间,使用郁金香型白葡萄酒杯或传统品酒杯。开瓶后最好在1-2天内饮用完毕;菲诺在开瓶后会迅速失去新鲜度,因为酒花的保护作用停止。对于餐厅服务,考虑使用半瓶装或惰性气体保鲜系统。'En rama'(未过滤)菲诺提供更强的表现力但稳定性较低。"
+    },
+    "ja": {
+      "name": "フィノ (Fino)",
+      "shortDescription": "フロール(酒花)の下で熟成された辛口で淡色の繊細な酒精強化ワイン。ヘレスワインの中で最も軽やかで、アーモンドの香りと特徴的な塩味を持つ。",
+      "fullDescription": "フィノは生物学的熟成のヘレスワインの真髄です。パロミノ・フィノ種のブドウのみから造られ、15〜15.5%のアルコール度数まで酒精強化され、フロール(酒花)の発達を可能にします。フロールは土着酵母(主にサッカロミセス属)の層で、クリアデラスとソレラ(criaderas y soleras)システムでの熟成期間中、ワインを酸化から保護します。最低2年間のこの生物学的熟成により、フィノは特徴的なプロファイルを獲得します:極めて辛口で淡色、独特の芳香の繊細さと軽やかながら持続的な口当たり。ヘレス・デ・ラ・フロンテーラとエル・プエルト・デ・サンタ・マリアのボデガは、異なるニュアンスを持つフィノを生産しています:ヘレスのものはより構造的でアーモンド風味が強い傾向があり、エル・プエルトのものは海洋の影響により、より強い塩味と爽やかさを示すことが多いです。",
+      "tastingNotes": {
+        "appearance": "淡い麦わら色、輝きがあり、若いワインでは緑がかった反射が見られる。アルコールの軽さを示す細く流動的な涙。清澄で透明。",
+        "nose": "刺激的で爽やかな香り、新鮮な酵母、生アーモンド、青オリーブの香りが支配的。パン生地、青リンゴ、乾燥ハーブ(カモミール、フェンネル)のタッチを伴う塩味の背景。熟成期間の長いフィノでは、ヘーゼルナッツの香りとヨード臭が現れる。",
+        "palate": "辛口で直接的なアタック、活発で爽やかな酸味。軽いボディだが明確な構造を持つ。持続的なアーモンド風味、フィニッシュに高貴な苦味。長く塩味のある余韻、ナッツの記憶。フロールが特徴的な絹のような質感を与える。"
+      },
+      "pairings": {
+        "dishes": [
+          "手切りのドングリ飼育イベリコハム",
+          "ウエルバ産白エビのニンニク風味",
+          "カディス風揚げ魚(イカ、アンチョビ、ドッグフィッシュ)",
+          "エビのフリッター",
+          "海塩ローストアーモンド",
+          "味付けオリーブ(ゴルダル、マンサニージャ)",
+          "マリネアンチョビ",
+          "本マグロの刺身",
+          "生牡蠣",
+          "スズキのセビーチェ"
+        ],
+        "cuisineTechniques": [
+          "オリーブオイルでの軽い揚げ物",
+          "柑橘類のマリネ(セビーチェ、軽いエスカベッシュ)",
+          "生魚と半生魚",
+          "塩漬け魚(モハマ、魚卵)",
+          "軽いピクルスと発酵食品",
+          "冷燻製魚"
+        ],
+        "ingredients": [
+          "白身魚と青魚",
+          "甲殻類(エビ、ラングスティーヌ、スカンピ)",
+          "イベリコハム",
+          "アーモンド",
+          "オリーブ",
+          "ケッパー",
+          "レモンと柑橘類",
+          "フレッシュフェンネル",
+          "海藻"
+        ]
+      },
+      "serviceNotes": "6〜8°Cで非常に冷やして、チューリップ型の白ワイングラスまたは伝統的なカタビノスで提供してください。ボトルを開けて1〜2日以内に消費することが望ましい。フィノは開栓後、フロールの保護が停止すると急速に鮮度を失います。レストランでのサービスには、ハーフボトル形式または不活性ガス保存システムの使用を検討してください。'En rama'(無濾過)フィノは、より大きな表現力を提供しますが、安定性は低くなります。"
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 15,
+      "max": 18,
+      "typical": 15
+    },
+    "residualSugar": {
+      "category": "dry",
+      "gPerLiter": {
+        "min": 0,
+        "max": 4
+      }
+    },
+    "agingType": "biological",
+    "minimumAging": "2 años",
+    "grapeVarieties": ["Palomino Fino"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 6,
+      "max": 8,
+      "ideal": 7
+    },
+    "glassType": "Copa de vino blanco tipo tulipa o catavinos tradicional",
+    "decanting": false,
+    "shelfLifeAfterOpening": "1-2 días (máximo frescura); hasta 1 semana refrigerado (con pérdida de cualidades)"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/fino",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440002",
+      "550e8400-e29b-41d4-a716-446655440003"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": true,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

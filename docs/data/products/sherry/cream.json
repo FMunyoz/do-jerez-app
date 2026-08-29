@@ -1,0 +1,297 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440008",
+  "slug": "cream",
+  "category": "sherry",
+  "type": "cream",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "Cream",
+      "shortDescription": "Vino generoso de licor dulce, elaborado a partir de Oloroso con adición de vino dulce (generalmente Pedro Ximénez). Untuoso, complejo y accesible.",
+      "fullDescription": "El Cream es el vino generoso de licor más popular del Marco de Jerez, especialmente en mercados internacionales como Reino Unido, donde nació su nombre en el siglo XIX. Se elabora partiendo de un Oloroso de calidad al que se añade vino dulce natural, generalmente Pedro Ximénez, aunque también puede usarse Moscatel o mosto concentrado rectificado. Esta mezcla ('cabeceo') combina la estructura, complejidad y notas de frutos secos del Oloroso con el dulzor, la untuosidad y las notas de pasificación del vino dulce. El resultado es un vino equilibrado, accesible y versátil, que conserva la profundidad del Oloroso pero con un perfil más amable y goloso. La proporción de dulce varía según el estilo de cada bodega, pero el Cream siempre se sitúa en la categoría de vino dulce (más de 115 g/L de azúcar residual).",
+      "tastingNotes": {
+        "appearance": "Color caoba oscuro a ébano, con reflejos cobrizos y anaranjados. Brillante y profundo. Lágrima densa y glicérica, evidenciando su contenido de azúcar y cuerpo.",
+        "nose": "Nariz compleja que combina las notas del Oloroso (nuez, frutos secos tostados, cuero, especias) con las del vino dulce (pasas, higos, dátiles, café, chocolate). Fondo de caramelo, vainilla, melaza y especias dulces. Armonioso y envolvente.",
+        "palate": "Entrada dulce y untuosa, con el dulzor bien integrado con la estructura del Oloroso. Cuerpo pleno y aterciopelado. Sabor de frutos secos, pasas, caramelo y especias, con un fondo de nuez y madera noble heredado del Oloroso. Final largo y persistente, con equilibrio entre dulzor y amargor noble."
+      },
+      "pairings": {
+        "dishes": [
+          "Tarta de nueces y caramelo",
+          "Brownie de chocolate con nueces",
+          "Queso azul con membrillo",
+          "Foie gras con reducción de Pedro Ximénez",
+          "Tarta de manzana con canela",
+          "Helado de turrón o praliné",
+          "Pudding de dátiles (sticky toffee pudding)",
+          "Crumble de frutas con especias",
+          "Queso Stilton con nueces",
+          "Frutos secos caramelizados"
+        ],
+        "cuisineTechniques": [
+          "Postres con frutos secos y caramelo",
+          "Salsas dulces para carnes (pato, cerdo)",
+          "Glaseados con especias",
+          "Reducciones para postres",
+          "[EDITORIAL] Base para cócteles clásicos",
+          "Maridajes con quesos azules"
+        ],
+        "ingredients": [
+          "Frutos secos (nueces, almendras, avellanas)",
+          "Chocolate con leche y negro",
+          "Caramelo y toffee",
+          "Quesos azules",
+          "Manzana y pera",
+          "Especias dulces (canela, nuez moscada)",
+          "Dátiles e higos",
+          "Membrillo"
+        ]
+      },
+      "serviceNotes": "Servir fresco: 12-14°C. Copa de vino dulce o catavinos. Muy estable tras la apertura: puede conservarse meses. El Cream es un excelente vino de iniciación al mundo del Jerez por su perfil accesible. También funciona bien como ingrediente en coctelería clásica. Para servicio profesional, considerar ofrecer como alternativa al Oporto o Madeira dulce."
+    },
+    "en": {
+      "name": "Cream",
+      "shortDescription": "Sweet generoso de licor wine, made from Oloroso with the addition of sweet wine (usually Pedro Ximénez). Unctuous, complex and accessible.",
+      "fullDescription": "Cream is the most popular generoso de licor wine from the Marco de Jerez, especially in international markets such as the United Kingdom, where its name was born in the 19th century. It is made starting from a quality Oloroso to which natural sweet wine is added, usually Pedro Ximénez, although Moscatel or rectified concentrated must can also be used. This blend ('cabeceo') combines the structure, complexity and nut notes of Oloroso with the sweetness, unctuousness and raisined notes of the sweet wine. The result is a balanced, accessible and versatile wine that retains the depth of Oloroso but with a more approachable and indulgent profile. The proportion of sweetness varies according to each bodega's style, but Cream always falls into the sweet wine category (more than 115 g/L residual sugar).",
+      "tastingNotes": {
+        "appearance": "Dark mahogany to ebony color, with coppery and orange reflections. Bright and deep. Dense and glyceric tears, evidencing its sugar content and body.",
+        "nose": "Complex nose combining Oloroso notes (walnut, toasted nuts, leather, spices) with those of sweet wine (raisins, figs, dates, coffee, chocolate). Background of caramel, vanilla, molasses and sweet spices. Harmonious and enveloping.",
+        "palate": "Sweet and unctuous entry, with sweetness well integrated with the Oloroso structure. Full and velvety body. Flavor of nuts, raisins, caramel and spices, with a background of walnut and noble wood inherited from Oloroso. Long and persistent finish, with balance between sweetness and noble bitterness."
+      },
+      "pairings": {
+        "dishes": [
+          "Walnut and caramel tart",
+          "Chocolate brownie with walnuts",
+          "Blue cheese with quince paste",
+          "Foie gras with Pedro Ximénez reduction",
+          "Apple tart with cinnamon",
+          "Nougat or praline ice cream",
+          "Sticky toffee pudding",
+          "Fruit crumble with spices",
+          "Stilton cheese with walnuts",
+          "Caramelized nuts"
+        ],
+        "cuisineTechniques": [
+          "Desserts with nuts and caramel",
+          "Sweet sauces for meats (duck, pork)",
+          "Glazes with spices",
+          "Reductions for desserts",
+          "[EDITORIAL] Base for classic cocktails",
+          "Pairings with blue cheeses"
+        ],
+        "ingredients": [
+          "Nuts (walnuts, almonds, hazelnuts)",
+          "Milk and dark chocolate",
+          "Caramel and toffee",
+          "Blue cheeses",
+          "Apple and pear",
+          "Sweet spices (cinnamon, nutmeg)",
+          "Dates and figs",
+          "Quince paste"
+        ]
+      },
+      "serviceNotes": "Serve cool: 12-14°C. Sweet wine glass or catavinos. Very stable after opening: can be kept for months. Cream is an excellent introductory wine to the world of Sherry due to its accessible profile. It also works well as an ingredient in classic cocktails. For professional service, consider offering as an alternative to sweet Port or Madeira."
+    },
+    "fr": {
+      "name": "Cream",
+      "shortDescription": "Vin generoso de licor doux, élaboré à partir d'Oloroso avec addition de vin doux (généralement Pedro Ximénez). Onctueux, complexe et accessible.",
+      "fullDescription": "Le Cream est le vin generoso de licor le plus populaire du Marco de Jerez, spécialement dans les marchés internationaux comme le Royaume-Uni, où son nom est né au XIXe siècle. Il est élaboré à partir d'un Oloroso de qualité auquel on ajoute du vin doux naturel, généralement du Pedro Ximénez, bien que l'on puisse aussi utiliser du Moscatel ou du moût concentré rectifié. Ce mélange ('cabeceo') combine la structure, la complexité et les notes de fruits secs de l'Oloroso avec la douceur, l'onctuosité et les notes de passerillage du vin doux. Le résultat est un vin équilibré, accessible et polyvalent, qui conserve la profondeur de l'Oloroso mais avec un profil plus aimable et gourmand. La proportion de douceur varie selon le style de chaque bodega, mais le Cream se situe toujours dans la catégorie des vins doux (plus de 115 g/L de sucre résiduel).",
+      "tastingNotes": {
+        "appearance": "Couleur acajou foncé à ébène, avec des reflets cuivrés et orangés. Brillant et profond. Larme dense et glycérique, témoignant de sa teneur en sucre et son corps.",
+        "nose": "Nez complexe qui combine les notes de l'Oloroso (noix, fruits secs grillés, cuir, épices) avec celles du vin doux (raisins secs, figues, dattes, café, chocolat). Fond de caramel, vanille, mélasse et épices douces. Harmonieux et enveloppant.",
+        "palate": "Attaque douce et onctueuse, avec la douceur bien intégrée à la structure de l'Oloroso. Corps plein et velouté. Saveur de fruits secs, raisins secs, caramel et épices, avec un fond de noix et bois noble hérité de l'Oloroso. Finale longue et persistante, avec équilibre entre douceur et amertume noble."
+      },
+      "pairings": {
+        "dishes": [
+          "Tarte aux noix et caramel",
+          "Brownie au chocolat avec noix",
+          "Fromage bleu avec pâte de coing",
+          "Foie gras avec réduction de Pedro Ximénez",
+          "Tarte aux pommes à la cannelle",
+          "Glace au nougat ou praliné",
+          "Pudding aux dattes (sticky toffee pudding)",
+          "Crumble de fruits aux épices",
+          "Fromage Stilton avec noix",
+          "Fruits secs caramélisés"
+        ],
+        "cuisineTechniques": [
+          "Desserts aux fruits secs et caramel",
+          "Sauces sucrées pour viandes (canard, porc)",
+          "Glaçages aux épices",
+          "Réductions pour desserts",
+          "[EDITORIAL] Base pour cocktails classiques",
+          "Accords avec fromages bleus"
+        ],
+        "ingredients": [
+          "Fruits secs (noix, amandes, noisettes)",
+          "Chocolat au lait et noir",
+          "Caramel et toffee",
+          "Fromages bleus",
+          "Pomme et poire",
+          "Épices douces (cannelle, noix de muscade)",
+          "Dattes et figues",
+          "Pâte de coing"
+        ]
+      },
+      "serviceNotes": "Servir frais : 12-14°C. Verre à vin doux ou catavinos. Très stable après ouverture : peut se conserver des mois. Le Cream est un excellent vin d'initiation au monde du Jerez grâce à son profil accessible. Il fonctionne aussi bien comme ingrédient en cocktails classiques. Pour le service professionnel, considérer comme alternative au Porto ou Madère doux."
+    },
+    "de": {
+      "name": "Cream",
+      "shortDescription": "Süßer Generoso de Licor-Wein, hergestellt aus Oloroso mit Zusatz von süßem Wein (normalerweise Pedro Ximénez). Samtig, komplex und zugänglich.",
+      "fullDescription": "Cream ist der beliebteste Generoso de Licor-Wein aus dem Marco de Jerez, besonders in internationalen Märkten wie dem Vereinigten Königreich, wo sein Name im 19. Jahrhundert entstand. Er wird aus einem hochwertigen Oloroso hergestellt, dem natürlicher süßer Wein hinzugefügt wird, normalerweise Pedro Ximénez, obwohl auch Moscatel oder rektifizierter konzentrierter Most verwendet werden kann. Diese Mischung ('cabeceo') kombiniert die Struktur, Komplexität und Nussnoten des Oloroso mit der Süße, Samtigkeit und Rosinennoten des süßen Weins. Das Ergebnis ist ein ausgewogener, zugänglicher und vielseitiger Wein, der die Tiefe des Oloroso bewahrt, aber mit einem zugänglicheren und genussvolleren Profil. Der Anteil der Süße variiert je nach Stil jeder Bodega, aber Cream fällt immer in die Kategorie der süßen Weine (mehr als 115 g/L Restzucker).",
+      "tastingNotes": {
+        "appearance": "Dunkle Mahagoni- bis Ebenholzfarbe, mit kupferfarbenen und orangefarbenen Reflexen. Brillant und tief. Dichte und glycerische Tränen, die den Zuckergehalt und Körper zeigen.",
+        "nose": "Komplexe Nase, die Oloroso-Noten (Walnuss, geröstete Nüsse, Leder, Gewürze) mit denen des süßen Weins (Rosinen, Feigen, Datteln, Kaffee, Schokolade) kombiniert. Hintergrund von Karamell, Vanille, Melasse und süßen Gewürzen. Harmonisch und umhüllend.",
+        "palate": "Süßer und samtiger Einstieg, mit Süße gut integriert in die Oloroso-Struktur. Voller und samtiger Körper. Geschmack von Nüssen, Rosinen, Karamell und Gewürzen, mit einem Hintergrund von Walnuss und edlem Holz, geerbt vom Oloroso. Langer und anhaltender Abgang, mit Balance zwischen Süße und edler Bitterkeit."
+      },
+      "pairings": {
+        "dishes": [
+          "Walnuss-Karamell-Torte",
+          "Schokoladen-Brownie mit Walnüssen",
+          "Blauschimmelkäse mit Quittengelee",
+          "Foie gras mit Pedro Ximénez-Reduktion",
+          "Apfeltorte mit Zimt",
+          "Nougat- oder Praliné-Eis",
+          "Dattel-Pudding (Sticky Toffee Pudding)",
+          "Frucht-Crumble mit Gewürzen",
+          "Stilton-Käse mit Walnüssen",
+          "Karamellisierte Nüsse"
+        ],
+        "cuisineTechniques": [
+          "Desserts mit Nüssen und Karamell",
+          "Süße Saucen für Fleisch (Ente, Schwein)",
+          "Glasuren mit Gewürzen",
+          "Reduktionen für Desserts",
+          "[EDITORIAL] Basis für klassische Cocktails",
+          "Kombinationen mit Blauschimmelkäse"
+        ],
+        "ingredients": [
+          "Nüsse (Walnüsse, Mandeln, Haselnüsse)",
+          "Milch- und Zartbitterschokolade",
+          "Karamell und Toffee",
+          "Blauschimmelkäse",
+          "Apfel und Birne",
+          "Süße Gewürze (Zimt, Muskatnuss)",
+          "Datteln und Feigen",
+          "Quittengelee"
+        ]
+      },
+      "serviceNotes": "Kühl servieren: 12-14°C. Süßweinglas oder Catavinos. Sehr stabil nach dem Öffnen: kann monatelang aufbewahrt werden. Cream ist ein ausgezeichneter Einführungswein in die Welt des Jerez aufgrund seines zugänglichen Profils. Er funktioniert auch gut als Zutat in klassischen Cocktails. Für professionellen Service als Alternative zu süßem Port oder Madeira in Betracht ziehen."
+    },
+    "ja": {
+      "name": "クリーム (Cream)",
+      "shortDescription": "オロロソに甘口ワイン(通常はペドロ・ヒメネス)を加えて造られる甘口の酒精強化ワイン。滑らかで複雑、親しみやすい。",
+      "fullDescription": "クリームは、マルコ・デ・ヘレスで最も人気のある甘口酒精強化ワインで、特に19世紀にその名が生まれたイギリスなどの国際市場で人気があります。高品質のオロロソをベースに、天然甘口ワイン(通常はペドロ・ヒメネス)を加えて造られますが、モスカテルや濃縮還元モストを使用することもあります。このブレンド(「カベセオ」)は、オロロソの構造、複雑さ、ナッツの香りと、甘口ワインの甘さ、滑らかさ、干しぶどうの香りを組み合わせます。その結果、オロロソの深みを保ちながらも、より親しみやすく贅沢なプロファイルを持つ、バランスの取れた、アクセスしやすい、多用途なワインが生まれます。甘さの割合は各ボデガのスタイルによって異なりますが、クリームは常に甘口ワインのカテゴリー(残糖115g/L以上)に分類されます。",
+      "tastingNotes": {
+        "appearance": "濃いマホガニーから黒檀色、銅色とオレンジ色の反射。明るく深い。糖分と濃厚さを示す、濃密でグリセリン質の涙。",
+        "nose": "オロロソの香り(クルミ、ローストナッツ、レザー、スパイス)と甘口ワインの香り(レーズン、イチジク、ナツメヤシ、コーヒー、チョコレート)を組み合わせた複雑な香り。キャラメル、バニラ、糖蜜、甘いスパイスの背景。調和的で包み込むような香り。",
+        "palate": "甘く滑らかなアタック、甘さがオロロソの構造とよく統合されている。フルでビロードのようなボディ。ナッツ、レーズン、キャラメル、スパイスの風味、オロロソから受け継いだクルミと高貴な木の背景。長く持続的なフィニッシュ、甘さと高貴な苦味のバランス。"
+      },
+      "pairings": {
+        "dishes": [
+          "クルミとキャラメルのタルト",
+          "クルミ入りチョコレートブラウニー",
+          "ブルーチーズとマルメロペースト",
+          "ペドロ・ヒメネス還元ソースのフォアグラ",
+          "シナモン風味のアップルタルト",
+          "ヌガーまたはプラリネアイスクリーム",
+          "スティッキートフィープディング",
+          "スパイス入りフルーツクランブル",
+          "スティルトンチーズとクルミ",
+          "キャラメリゼナッツ"
+        ],
+        "cuisineTechniques": [
+          "ナッツとキャラメルのデザート",
+          "肉用の甘いソース(鴨、豚)",
+          "スパイス入りグレーズ",
+          "デザート用還元ソース",
+          "[EDITORIAL] クラシックカクテルのベース",
+          "ブルーチーズとのペアリング"
+        ],
+        "ingredients": [
+          "ナッツ類(クルミ、アーモンド、ヘーゼルナッツ)",
+          "ミルクチョコレートとダークチョコレート",
+          "キャラメルとトフィー",
+          "ブルーチーズ",
+          "リンゴと梨",
+          "甘いスパイス(シナモン、ナツメグ)",
+          "ナツメヤシとイチジク",
+          "マルメロペースト"
+        ]
+      },
+      "serviceNotes": "冷やして提供:12-14°C。甘口ワイングラスまたはカタビノス。開栓後も非常に安定:数ヶ月保存可能。クリームは、そのアクセスしやすいプロファイルにより、ヘレスの世界への優れた入門ワインです。クラシックカクテルの材料としてもよく機能します。プロフェッショナルなサービスでは、甘口ポートまたはマデイラの代替として提供することを検討してください。"
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 15.5,
+      "max": 22,
+      "typical": 17.5
+    },
+    "residualSugar": {
+      "category": "sweet",
+      "gPerLiter": {
+        "min": 115,
+        "max": 140
+      }
+    },
+    "agingType": "oxidative",
+    "minimumAging": "2 años (el Oloroso base)",
+    "grapeVarieties": ["Palomino Fino", "Pedro Ximénez"],
+    "baseWine": "Oloroso + vino dulce (generalmente Pedro Ximénez)"
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 12,
+      "max": 14,
+      "ideal": 13
+    },
+    "glassType": "Copa de vino dulce, catavinos o copa pequeña tipo Oporto",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Meses; muy estable"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/types/cream",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440004",
+      "550e8400-e29b-41d4-a716-446655440006",
+      "550e8400-e29b-41d4-a716-446655440009",
+      "550e8400-e29b-41d4-a716-446655440010"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso_licor",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": false,
+    "fortified": true,
+    "vosVors": null,
+    "enRama": false
+  }
+}

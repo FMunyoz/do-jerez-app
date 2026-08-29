@@ -1,0 +1,504 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://do-jerez-app.local/schemas/product-card.schema.json",
+  "title": "ProductCard",
+  "description": "Esquema de ficha de producto para la app DO Jerez-Xérès-Sherry",
+  "type": "object",
+  "required": ["id", "slug", "category", "type", "do", "i18n", "technical", "service", "meta", "relations"],
+  
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Identificador único del producto"
+    },
+    
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Identificador URL-friendly, ej: 'amontillado', 'manzanilla-pasada'"
+    },
+    
+    "category": {
+      "type": "string",
+      "enum": ["sherry", "brandy", "vinegar", "vermouth"],
+      "description": "Categoría principal del producto"
+    },
+    
+    "type": {
+      "type": "string",
+      "description": "Subtipo dentro de la categoría, ej: 'fino', 'oloroso', 'solera_gran_reserva'"
+    },
+    
+    "do": {
+      "type": "object",
+      "required": ["protected"],
+      "properties": {
+        "protected": {
+          "type": "boolean",
+          "description": "true si el producto está amparado por una DO, false para vermouth"
+        },
+        "name": {
+          "type": ["string", "null"],
+          "enum": ["Jerez-Xérès-Sherry", "Manzanilla-Sanlúcar de Barrameda", null],
+          "description": "Nombre de la DO que ampara el producto, null para vermouth"
+        },
+        "disclaimer": {
+          "oneOf": [
+            {
+              "type": "object",
+              "description": "Texto aclaratorio obligatorio para productos sin DO (vermouth), localizado en los 8 idiomas soportados",
+              "propertyNames": {
+                "enum": ["es", "en", "fr", "de", "pt", "it", "zh", "ja"]
+              },
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1
+              },
+              "required": ["es", "en", "fr", "de", "pt", "it", "zh", "ja"]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "if": {
+        "properties": { "protected": { "const": false } }
+      },
+      "then": {
+        "required": ["disclaimer"],
+        "properties": {
+          "disclaimer": { 
+            "type": "object",
+            "propertyNames": {
+              "enum": ["es", "en", "fr", "de", "pt", "it", "zh", "ja"]
+            },
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": ["es", "en", "fr", "de", "pt", "it", "zh", "ja"]
+          }
+        }
+      }
+    },
+    
+    "i18n": {
+      "type": "object",
+      "description": "Contenido localizado por idioma",
+      "propertyNames": {
+        "enum": ["es", "en", "fr", "de", "pt", "it", "zh", "ja"]
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/LocalizedContent"
+      },
+      "minProperties": 1
+    },
+    
+    "technical": {
+      "$ref": "#/$defs/TechnicalData"
+    },
+    
+    "service": {
+      "$ref": "#/$defs/ServiceData"
+    },
+    
+    "meta": {
+      "$ref": "#/$defs/MetaData"
+    },
+    
+    "relations": {
+      "$ref": "#/$defs/Relations"
+    },
+    
+    "assets": {
+      "$ref": "#/$defs/Assets"
+    },
+    
+    "sherry": {
+      "$ref": "#/$defs/SherrySpecific",
+      "description": "Datos específicos para vinos de Jerez (solo si category='sherry')"
+    },
+    
+    "brandy": {
+      "$ref": "#/$defs/BrandySpecific",
+      "description": "Datos específicos para brandy (solo si category='brandy')"
+    },
+    
+    "vinegar": {
+      "$ref": "#/$defs/VinegarSpecific",
+      "description": "Datos específicos para vinagre (solo si category='vinegar')"
+    },
+    
+    "vermouth": {
+      "$ref": "#/$defs/VermouthSpecific",
+      "description": "Datos específicos para vermouth (solo si category='vermouth')"
+    }
+  },
+  
+  "allOf": [
+    {
+      "if": { "properties": { "category": { "const": "sherry" } } },
+      "then": { "required": ["sherry"] }
+    },
+    {
+      "if": { "properties": { "category": { "const": "brandy" } } },
+      "then": { "required": ["brandy"] }
+    },
+    {
+      "if": { "properties": { "category": { "const": "vinegar" } } },
+      "then": { "required": ["vinegar"] }
+    },
+    {
+      "if": { "properties": { "category": { "const": "vermouth" } } },
+      "then": { 
+        "required": ["vermouth"],
+        "properties": {
+          "do": {
+            "properties": {
+              "protected": { "const": false }
+            }
+          }
+        }
+      }
+    }
+  ],
+  
+  "$defs": {
+    "LocalizedContent": {
+      "type": "object",
+      "required": ["name", "shortDescription", "fullDescription", "tastingNotes", "pairings", "serviceNotes"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Nombre del tipo de producto en este idioma"
+        },
+        "shortDescription": {
+          "type": "string",
+          "maxLength": 280,
+          "description": "Descripción breve (1-2 frases) para listados"
+        },
+        "fullDescription": {
+          "type": "string",
+          "description": "Descripción completa del producto"
+        },
+        "tastingNotes": {
+          "type": "object",
+          "required": ["appearance", "nose", "palate"],
+          "properties": {
+            "appearance": {
+              "type": "string",
+              "description": "Notas visuales: color, lágrima, brillo"
+            },
+            "nose": {
+              "type": "string",
+              "description": "Notas aromáticas"
+            },
+            "palate": {
+              "type": "string",
+              "description": "Notas gustativas: sabor, textura, retrogusto"
+            }
+          }
+        },
+        "pairings": {
+          "type": "object",
+          "required": ["dishes", "cuisineTechniques", "ingredients"],
+          "properties": {
+            "dishes": {
+              "type": "array",
+              "items": { "type": "string" },
+              "description": "Platos específicos recomendados"
+            },
+            "cuisineTechniques": {
+              "type": "array",
+              "items": { "type": "string" },
+              "description": "Técnicas de cocina afines (para chefs)"
+            },
+            "ingredients": {
+              "type": "array",
+              "items": { "type": "string" },
+              "description": "Ingredientes con los que marida bien"
+            }
+          }
+        },
+        "serviceNotes": {
+          "type": "string",
+          "description": "Notas de servicio para sommelier"
+        },
+        "culinaryUses": {
+          "type": "string",
+          "description": "Usos en cocina (principalmente para vinagre y vermouth)"
+        }
+      }
+    },
+    
+    "TechnicalData": {
+      "type": "object",
+      "properties": {
+        "alcoholContent": {
+          "oneOf": [
+            {
+              "type": "object",
+              "required": ["min", "max"],
+              "properties": {
+                "min": { "type": "number", "minimum": 0, "maximum": 100 },
+                "max": { "type": "number", "minimum": 0, "maximum": 100 },
+                "typical": { "type": "number", "minimum": 0, "maximum": 100 }
+              }
+            },
+            { "type": "null" }
+          ],
+          "description": "Contenido alcohólico en % vol. Null para vinagre."
+        },
+        "acidity": {
+          "type": "object",
+          "properties": {
+            "min": { "type": "number", "description": "Acidez mínima en g/L de ácido acético" }
+          },
+          "description": "Solo para vinagre"
+        },
+        "residualSugar": {
+          "type": "object",
+          "properties": {
+            "category": {
+              "type": "string",
+              "enum": ["dry", "medium", "sweet", "very_sweet"]
+            },
+            "gPerLiter": {
+              "type": "object",
+              "properties": {
+                "min": { "type": "number" },
+                "max": { "type": "number" }
+              }
+            }
+          }
+        },
+        "agingType": {
+          "type": ["string", "null"],
+          "enum": ["biological", "oxidative", "mixed", "solera", null],
+          "description": "Tipo de crianza principal"
+        },
+        "minimumAging": {
+          "type": "string",
+          "description": "Crianza mínima requerida, ej: '2 años', 'VOS 20 años'"
+        },
+        "grapeVarieties": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Variedades de uva permitidas/usadas"
+        },
+        "baseWine": {
+          "type": "string",
+          "description": "Tipo de vino base (para brandy, vinagre, vermouth)"
+        }
+      }
+    },
+    
+    "ServiceData": {
+      "type": "object",
+      "required": ["temperature", "glassType", "shelfLifeAfterOpening"],
+      "properties": {
+        "temperature": {
+          "type": "object",
+          "required": ["min", "max"],
+          "properties": {
+            "min": { "type": "number", "description": "Temperatura mínima en °C" },
+            "max": { "type": "number", "description": "Temperatura máxima en °C" },
+            "ideal": { "type": "number", "description": "Temperatura ideal en °C" }
+          }
+        },
+        "glassType": {
+          "type": "string",
+          "description": "Tipo de copa recomendada"
+        },
+        "decanting": {
+          "type": "boolean",
+          "default": false,
+          "description": "¿Requiere o beneficia de decantación?"
+        },
+        "shelfLifeAfterOpening": {
+          "type": "string",
+          "description": "Vida útil tras abrir la botella, ej: '1-2 días', 'varias semanas'"
+        }
+      }
+    },
+    
+    "MetaData": {
+      "type": "object",
+      "required": ["createdAt", "updatedAt", "status"],
+      "properties": {
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "Fecha de última verificación por agente verificacion-fuentes"
+        },
+        "verificationSources": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "URLs o referencias de fuentes oficiales usadas para verificar"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "pending_verification", "verified", "published"],
+          "description": "Estado del contenido en el workflow editorial"
+        }
+      }
+    },
+    
+    "Relations": {
+      "type": "object",
+      "properties": {
+        "producers": {
+          "type": "array",
+          "items": { "type": "string", "format": "uuid" },
+          "description": "IDs de bodegas que producen este tipo de producto"
+        },
+        "relatedProducts": {
+          "type": "array",
+          "items": { "type": "string", "format": "uuid" },
+          "description": "IDs de productos relacionados (para navegación cruzada)"
+        },
+        "parentType": {
+          "type": "string",
+          "format": "uuid",
+          "description": "ID del tipo padre, si este es un subtipo"
+        }
+      }
+    },
+    
+    "Assets": {
+      "type": "object",
+      "properties": {
+        "heroImage": {
+          "type": "string",
+          "format": "uri",
+          "description": "Imagen principal (genérica del tipo, no de marca específica)"
+        },
+        "galleryImages": {
+          "type": "array",
+          "items": { "type": "string", "format": "uri" }
+        },
+        "icon": {
+          "type": "string",
+          "format": "uri",
+          "description": "Icono para uso en UI"
+        }
+      }
+    },
+    
+    "SherrySpecific": {
+      "type": "object",
+      "required": ["style", "agingSystem", "veloFlor", "fortified"],
+      "properties": {
+        "style": {
+          "type": "string",
+          "enum": ["generoso", "generoso_licor", "dulce_natural"],
+          "description": "Estilo según clasificación oficial"
+        },
+        "agingSystem": {
+          "type": "string",
+          "enum": ["criaderas_soleras", "añada", "mixed"],
+          "description": "Sistema de envejecimiento"
+        },
+        "veloFlor": {
+          "type": "boolean",
+          "description": "¿Tiene/tuvo crianza bajo velo de flor?"
+        },
+        "fortified": {
+          "type": "boolean",
+          "const": true,
+          "description": "Siempre true para vinos de Jerez (son encabezados)"
+        },
+        "vosVors": {
+          "type": ["string", "null"],
+          "enum": ["VOS", "VORS", null],
+          "description": "Mención de edad certificada, si aplica"
+        },
+        "enRama": {
+          "type": "boolean",
+          "description": "¿Es un embotellado 'en rama' (sin/mínima filtración)?"
+        }
+      }
+    },
+    
+    "BrandySpecific": {
+      "type": "object",
+      "required": ["grade"],
+      "properties": {
+        "grade": {
+          "type": "string",
+          "enum": ["solera", "solera_reserva", "solera_gran_reserva"],
+          "description": "Categoría de envejecimiento"
+        },
+        "caskType": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Tipos de bota usados para la crianza, ej: ['ex-oloroso', 'ex-pedro-ximenez']"
+        },
+        "distillationMethod": {
+          "type": "string",
+          "description": "Método de destilación si es relevante"
+        }
+      }
+    },
+    
+    "VinegarSpecific": {
+      "type": "object",
+      "required": ["grade", "acidityLevel"],
+      "properties": {
+        "grade": {
+          "type": "string",
+          "enum": ["standard", "reserva", "gran_reserva"],
+          "description": "Categoría de envejecimiento"
+        },
+        "infusion": {
+          "type": ["string", "null"],
+          "enum": ["pedro_ximenez", "moscatel", null],
+          "description": "Tipo de mosto añadido, si aplica"
+        },
+        "acidityLevel": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Acidez mínima en g/L de ácido acético"
+        }
+      }
+    },
+    
+    "VermouthSpecific": {
+      "type": "object",
+      "required": ["style", "baseWineType", "sweetness"],
+      "properties": {
+        "style": {
+          "type": "string",
+          "enum": ["blanco", "rojo", "reserva", "other"],
+          "description": "Estilo de vermouth"
+        },
+        "baseWineType": {
+          "type": "string",
+          "enum": ["fino", "manzanilla", "amontillado", "oloroso", "px", "blend"],
+          "description": "Tipo de vino de Jerez usado como base"
+        },
+        "botanicals": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Botánicos principales (si conocidos)"
+        },
+        "sweetness": {
+          "type": "string",
+          "enum": ["dry", "semi_dry", "semi_sweet", "sweet"],
+          "description": "Nivel de dulzor"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "$schema": "../../schemas/product-card.schema.json",
+  "id": "550e8400-e29b-41d4-a716-446655440012",
+  "slug": "vors",
+  "category": "sherry",
+  "type": "vors",
+  
+  "do": {
+    "protected": true,
+    "name": "Jerez-Xérès-Sherry",
+    "disclaimer": null
+  },
+  
+  "i18n": {
+    "es": {
+      "name": "VORS (Vinum Optimum Rare Signatum)",
+      "shortDescription": "La máxima distinción de los vinos de Jerez: más de 30 años de edad media certificada. Tesoros enológicos de complejidad inigualable. Solo Amontillado, Oloroso, Palo Cortado y Pedro Ximénez.",
+      "fullDescription": "VORS (Vinum Optimum Rare Signatum, o 'Very Old Rare Sherry') representa la cúspide absoluta de la pirámide de calidad del Marco de Jerez. Esta mención, certificada por el Consejo Regulador mediante rigurosos análisis científicos (carbono-14) y documentales, garantiza una edad media superior a 30 años en el sistema de criaderas y soleras. Solo cuatro tipos de vino pueden ostentar esta distinción: Amontillado, Oloroso, Palo Cortado y Pedro Ximénez. Los VORS son auténticos tesoros enológicos, resultado de décadas de paciente crianza en las catedrales del vino jerezanas. Son vinos de una complejidad prácticamente infinita, donde el tiempo ha destilado la esencia del terroir, la uva y el saber hacer de generaciones de capataces. Muchas soleras VORS tienen más de un siglo de historia, con fracciones de vino que datan de épocas remotas. Son, sin exageración, historia líquida.",
+      "tastingNotes": {
+        "appearance": "Concentración extrema visible en todos los tipos. Amontillado VORS: ámbar oscuro profundo con ribetes verdosos de oxidación noble. Oloroso VORS: caoba intenso a ébano con reflejos cobrizos. Palo Cortado VORS: caoba brillante con extraordinaria profundidad. Pedro Ximénez VORS: negro absoluto, opaco, con ribetes yodados. Lágrimas densísimas, casi oleosas, que descienden con extrema lentitud.",
+        "nose": "Imposible de describir completamente: cada copa revela nuevos matices durante horas. Complejidad que trasciende las categorías aromáticas convencionales. Notas comunes: madera antigua, cuero de biblioteca, tabaco de colección, especias centenarias, cera de iglesia, incienso, resinas nobles, frutos secos fosilizados. Aromas que evocan el paso del tiempo mismo. Cada tipo mantiene su identidad pero elevada a un plano casi metafísico.",
+        "palate": "Experiencia sensorial que trasciende la cata convencional. Concentración extrema pero con equilibrio perfecto logrado por décadas de evolución. Texturas que van desde la seda más fina hasta la untuosidad más profunda. Sabores que se despliegan en oleadas sucesivas, revelando capas de complejidad durante minutos. Final prácticamente eterno: la persistencia puede superar los 10 minutos, con el retrogusto evolucionando constantemente. Sensación de estar bebiendo tiempo condensado."
+      },
+      "pairings": {
+        "dishes": [
+          "[EDITORIAL] Vinos de meditación absoluta: el maridaje es la contemplación",
+          "Quesos azules centenarios de máxima expresión",
+          "Foie gras de excepcional calidad, solo",
+          "Chocolate negro de origen único (85%+)",
+          "Habanos de colección (maridaje tradicional de sobremesa)",
+          "[EDITORIAL] En alta cocina: gotas como firma del chef",
+          "Jamón ibérico de bellota de reserva excepcional (solo VORS secos)"
+        ],
+        "cuisineTechniques": [
+          "[EDITORIAL] Uso excepcional y reverencial en alta cocina",
+          "Gotas de acabado en platos de autor",
+          "Maridaje de cierre en menús degustación de élite",
+          "Contemplación gastronómica pura"
+        ],
+        "ingredients": [
+          "Solo ingredientes de calidad excepcional y maduración extrema",
+          "Quesos azules de larga curación",
+          "Foie gras de máxima calidad",
+          "Chocolate negro de origen",
+          "Productos de lujo gastronómico"
+        ]
+      },
+      "serviceNotes": "Servir a temperatura ambiente: 18-20°C para los secos, 16-18°C para el Pedro Ximénez VORS. Copa amplia tipo Borgoña grande o copa de coñac de calidad. Servir cantidades mínimas (20-30 ml): son vinos de contemplación reverencial. Dejar airear en copa al menos 10-15 minutos antes de la primera cata; el vino seguirá evolucionando durante horas. Absolutamente estables: pueden conservarse décadas tras la apertura. Precio muy elevado, justificado por ser tesoros irreemplazables. Tratar con el respeto debido a una obra de arte enológica."
+    }
+  },
+  
+  "technical": {
+    "alcoholContent": {
+      "min": 17,
+      "max": 22,
+      "typical": 20
+    },
+    "residualSugar": {
+      "category": "dry",
+      "gPerLiter": {
+        "min": 0,
+        "max": 4
+      }
+    },
+    "agingType": "oxidative",
+    "minimumAging": "Más de 30 años de edad media certificada",
+    "grapeVarieties": ["Palomino Fino", "Pedro Ximénez"]
+  },
+  
+  "service": {
+    "temperature": {
+      "min": 16,
+      "max": 20,
+      "ideal": 18
+    },
+    "glassType": "Copa amplia tipo Borgoña grande o copa de coñac de calidad",
+    "decanting": false,
+    "shelfLifeAfterOpening": "Décadas; prácticamente indefinido"
+  },
+  
+  "meta": {
+    "createdAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-28T12:00:00Z",
+    "verifiedAt": "2026-08-28T12:00:00Z",
+    "verificationSources": [
+      "https://www.sherry.wine/es/sherry/special-categories",
+      "Consejo Regulador DO Jerez-Xérès-Sherry"
+    ],
+    "status": "verified"
+  },
+  
+  "relations": {
+    "producers": [],
+    "relatedProducts": [
+      "550e8400-e29b-41d4-a716-446655440003",
+      "550e8400-e29b-41d4-a716-446655440004",
+      "550e8400-e29b-41d4-a716-446655440005",
+      "550e8400-e29b-41d4-a716-446655440006",
+      "550e8400-e29b-41d4-a716-446655440011"
+    ]
+  },
+  
+  "assets": {
+    "heroImage": null,
+    "galleryImages": [],
+    "icon": null
+  },
+  
+  "sherry": {
+    "style": "generoso",
+    "agingSystem": "criaderas_soleras",
+    "veloFlor": false,
+    "fortified": true,
+    "vosVors": "VORS",
+    "enRama": false
+  }
+}

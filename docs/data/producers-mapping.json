@@ -1,0 +1,433 @@
+{
+  "$schema": "../schemas/producer-card.schema.json",
+  "_meta": {
+    "version": "0.2.0",
+    "createdAt": "2026-08-28",
+    "updatedAt": "2026-08-28",
+    "createdBy": "agente-conocimiento-do-jerez",
+    "verifiedBy": "agente-verificacion-fuentes",
+    "status": "parcialmente_verificado",
+    "notes": "Mapeo inicial bodega → líneas de producto. Verificación parcial completada el 2026-08-28. Ver docs/verificacion-taxonomia.md para detalles completos."
+  },
+  
+  "producers": [
+    {
+      "id": "prod-001-dios-baco",
+      "slug": "dios-baco",
+      "name": "Dios Baco",
+      "shortName": "Dios Baco",
+      "foundedYear": 1848,
+      "location": {
+        "city": "jerez",
+        "address": null,
+        "coordinates": null
+      },
+      "denominations": ["Jerez-Xérès-Sherry"],
+      "i18n": {
+        "es": {
+          "description": "Bodega familiar ubicada en Jerez de la Frontera con una amplia gama de vinos de Jerez, brandy y vermouth. Fundada en 1848.",
+          "history": "Bodega con más de 175 años de historia, desde 1848.",
+          "philosophy": null
+        }
+      },
+      "productLines": {
+        "sherry": [
+          "fino",
+          "fino-en-rama",
+          "amontillado",
+          "oloroso",
+          "palo-cortado",
+          "pedro-ximenez",
+          "cream"
+        ],
+        "brandy": [
+          "solera-reserva",
+          "solera-gran-reserva"
+        ],
+        "vinegar": [],
+        "vermouth": [
+          "vermouth-rojo"
+        ]
+      },
+      "_verification": {
+        "status": "parcialmente_verificado",
+        "verifiedAt": "2026-08-28",
+        "verifiedBy": "agente-verificacion-fuentes",
+        "source": "palominoyvergara.com",
+        "notes": [
+          "Año de fundación: 1848 - CONFIRMADO (web oficial menciona 'desde 1848')",
+          "Ubicación: Jerez de la Frontera - CONFIRMADO",
+          "Produce Fino, Fino en Rama, Amontillado, Oloroso, Palo Cortado, PX, Cream - CONFIRMADO",
+          "Produce Brandy - CONFIRMADO",
+          "Produce Vermouth - CONFIRMADO",
+          "Produce Moscatel - NO VERIFICADO (no aparece en web)",
+          "Produce Vinagre - NO VERIFICADO (no aparece en web)"
+        ]
+      }
+    },
+    
+    {
+      "id": "prod-002-diez-merito",
+      "slug": "diez-merito",
+      "name": "Diez Mérito",
+      "shortName": "Diez Mérito",
+      "foundedYear": null,
+      "location": {
+        "city": "jerez",
+        "address": "Calle Clavel, Jerez de la Frontera",
+        "coordinates": null
+      },
+      "denominations": ["Jerez-Xérès-Sherry"],
+      "i18n": {
+        "es": {
+          "description": "Bodega histórica de Jerez, conocida por sus Olorosos de alta calidad y su línea de brandies. Conserva uno de los cascos más emblemáticos de Jerez con estructura abovedada y espléndidos arcos.",
+          "history": "Bodega histórica con soleras centenarias. Incorpora las antiguas bodegas Bertola fundadas en 1919.",
+          "philosophy": "Vinos cumbre de calidad, complejos e interesantes, únicos pero abiertos, frescos pero con experiencia. Bodegueros en la flor de la vida."
+        }
+      },
+      "productLines": {
+        "sherry": [
+          "manzanilla",
+          "fino",
+          "amontillado",
+          "palo-cortado",
+          "oloroso",
+          "cream",
+          "medium",
+          "pale-cream",
+          "pedro-ximenez"
+        ],
+        "brandy": [
+          "solera",
+          "solera-reserva",
+          "solera-gran-reserva"
+        ],
+        "vinegar": [
+          "vinagre-jerez"
+        ],
+        "vermouth": [
+          "vermouth-rojo"
+        ]
+      },
+      "_verification": {
+        "status": "parcialmente_verificado",
+        "verifiedAt": "2026-08-28",
+        "verifiedBy": "agente-verificacion-fuentes",
+        "source": "diezmerito.com",
+        "notes": [
+          "Año de fundación - NO VERIFICADO (web no especifica año exacto, solo 'histórica')",
+          "Ubicación: Jerez de la Frontera - CONFIRMADO",
+          "Gama completa de sherries incluyendo Manzanilla - CONFIRMADO",
+          "Produce Brandy (marca 'Brandys Mérito') - CONFIRMADO",
+          "Produce Vinagre - CONFIRMADO",
+          "Produce Vermouth - CONFIRMADO",
+          "Líneas VORS (Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera) - CONFIRMADO",
+          "Produce Moscatel - NO VERIFICADO (no aparece explícitamente en web)"
+        ]
+      }
+    },
+    
+    {
+      "id": "prod-003-tradicion",
+      "slug": "bodegas-tradicion",
+      "name": "Bodegas Tradición",
+      "shortName": "Tradición",
+      "foundedYear": 1998,
+      "location": {
+        "city": "jerez",
+        "address": null,
+        "coordinates": null
+      },
+      "denominations": ["Jerez-Xérès-Sherry"],
+      "i18n": {
+        "es": {
+          "description": "Bodega especializada exclusivamente en vinos muy viejos (VOS/VORS) de crianza oxidativa. No produce Fino ni Manzanilla. También alberga una importante colección de arte español.",
+          "history": "Fundada en 1998, aunque trabaja con soleras de gran antigüedad adquiridas de otras bodegas históricas.",
+          "philosophy": "Dedicación exclusiva a vinos de larga crianza oxidativa, sin producción de vinos de crianza biológica."
+        }
+      },
+      "productLines": {
+        "sherry": [
+          "amontillado-vors",
+          "oloroso-vors",
+          "palo-cortado-vors",
+          "pedro-ximenez-vos"
+        ],
+        "brandy": [
+          "solera-gran-reserva"
+        ],
+        "vinegar": [
+          "vinagre-reserva",
+          "vinagre-gran-reserva"
+        ],
+        "vermouth": [
+          "vermouth-rojo"
+        ]
+      },
+      "_verification": {
+        "status": "pendiente_verificar",
+        "notes": [
+          "Confirmar año exacto de fundación",
+          "Confirmar que NO produce Fino (característica distintiva)",
+          "Confirmar gamas exactas VOS/VORS",
+          "Confirmar línea de brandy",
+          "Confirmar línea de vinagre",
+          "Confirmar línea de vermouth"
+        ]
+      }
+    },
+    
+    {
+      "id": "prod-004-maestro-sierra",
+      "slug": "maestro-sierra",
+      "name": "Bodega Maestro Sierra",
+      "shortName": "Maestro Sierra",
+      "foundedYear": 1832,
+      "location": {
+        "city": "jerez",
+        "address": null,
+        "coordinates": null
+      },
+      "denominations": ["Jerez-Xérès-Sherry"],
+      "i18n": {
+        "es": {
+          "description": "Bodega artesanal y familiar, conocida por sus vinos 'en rama' y su excepcional Amontillado. Mantiene métodos tradicionales de elaboración.",
+          "history": null,
+          "philosophy": "Elaboración artesanal con mínima intervención, destacando los embotellados 'en rama'."
+        }
+      },
+      "productLines": {
+        "sherry": [
+          "fino",
+          "fino-en-rama",
+          "amontillado",
+          "oloroso",
+          "palo-cortado",
+          "pedro-ximenez",
+          "cream"
+        ],
+        "brandy": [],
+        "vinegar": [],
+        "vermouth": [
+          "vermouth-rojo"
+        ]
+      },
+      "_verification": {
+        "status": "pendiente_verificar",
+        "notes": [
+          "Confirmar año de fundación (1832)",
+          "Confirmar gama completa de sherries",
+          "Confirmar que NO produce brandy",
+          "Confirmar que NO produce vinagre",
+          "Confirmar línea de vermouth"
+        ]
+      }
+    },
+    
+    {
+      "id": "prod-005-yuste",
+      "slug": "bodegas-yuste",
+      "name": "Bodegas Yuste",
+      "shortName": "Yuste",
+      "foundedYear": null,
+      "location": {
+        "city": "sanlucar",
+        "address": null,
+        "coordinates": null
+      },
+      "denominations": [
+        "Jerez-Xérès-Sherry",
+        "Manzanilla-Sanlúcar de Barrameda"
+      ],
+      "i18n": {
+        "es": {
+          "description": "Bodega sanluqueña especializada en Manzanilla, con la particularidad de estar ubicada en Sanlúcar de Barrameda, lo que le permite elaborar vinos bajo ambas denominaciones.",
+          "history": null,
+          "philosophy": null
+        }
+      },
+      "productLines": {
+        "sherry": [
+          "manzanilla",
+          "manzanilla-pasada",
+          "amontillado",
+          "oloroso",
+          "pedro-ximenez"
+        ],
+        "brandy": [],
+        "vinegar": [],
+        "vermouth": [
+          "vermouth-blanco"
+        ]
+      },
+      "_verification": {
+        "status": "pendiente_verificar",
+        "notes": [
+          "Confirmar año de fundación",
+          "Confirmar gama completa (¿Palo Cortado? ¿Cream? ¿Moscatel?)",
+          "Confirmar que NO produce brandy",
+          "Confirmar que NO produce vinagre",
+          "Confirmar línea de vermouth y estilos"
+        ]
+      },
+      "_doNotes": {
+        "manzanilla": "DO Manzanilla-Sanlúcar de Barrameda",
+        "manzanilla-pasada": "DO Manzanilla-Sanlúcar de Barrameda",
+        "otros": "DO Jerez-Xérès-Sherry"
+      }
+    },
+    
+    {
+      "id": "prod-006-hidalgo",
+      "slug": "hidalgo-la-gitana",
+      "name": "Bodegas Hidalgo - La Gitana",
+      "shortName": "Hidalgo",
+      "foundedYear": 1792,
+      "location": {
+        "city": "sanlucar",
+        "address": null,
+        "coordinates": null
+      },
+      "denominations": [
+        "Jerez-Xérès-Sherry",
+        "Manzanilla-Sanlúcar de Barrameda"
+      ],
+      "i18n": {
+        "es": {
+          "description": "Bodega histórica de Sanlúcar de Barrameda, famosa mundialmente por su Manzanilla 'La Gitana'. Una de las bodegas más antiguas del Marco de Jerez.",
+          "history": "Fundada en 1792, es una de las bodegas más antiguas de Sanlúcar. La Manzanilla La Gitana es uno de los vinos de Jerez más reconocidos internacionalmente.",
+          "philosophy": null
+        }
+      },
+      "productLines": {
+        "sherry": [
+          "manzanilla",
+          "manzanilla-pasada",
+          "amontillado",
+          "oloroso",
+          "palo-cortado",
+          "pedro-ximenez",
+          "cream"
+        ],
+        "brandy": [],
+        "vinegar": [],
+        "vermouth": [
+          "vermouth-blanco",
+          "vermouth-rojo"
+        ]
+      },
+      "_verification": {
+        "status": "pendiente_verificar",
+        "notes": [
+          "Confirmar año de fundación (1792)",
+          "Confirmar nombres comerciales: La Gitana, Pastrana, Napoleón, Faraón",
+          "Confirmar gama completa",
+          "Confirmar si produce brandy",
+          "Confirmar si produce vinagre",
+          "Confirmar línea de vermouth (¿La Gitana Vermouth?)"
+        ]
+      },
+      "_doNotes": {
+        "manzanilla": "DO Manzanilla-Sanlúcar de Barrameda",
+        "manzanilla-pasada": "DO Manzanilla-Sanlúcar de Barrameda (Pastrana)",
+        "otros": "DO Jerez-Xérès-Sherry"
+      }
+    },
+    
+    {
+      "id": "prod-007-xeranthia",
+      "slug": "xeranthia",
+      "name": "Xeranthia Artisan Wines",
+      "shortName": "Xeranthia",
+      "foundedYear": 2017,
+      "location": {
+        "city": "jerez",
+        "address": "C/ Camino Cruz del Canto, Nº3 Pta 7, 11408 Jerez de la Frontera, Cádiz",
+        "coordinates": null
+      },
+      "denominations": ["Jerez-Xérès-Sherry"],
+      "i18n": {
+        "es": {
+          "description": "Bodega fundada en 2017 por el enólogo Antonio José Bustillo Pérez, especializada en vermouth artesanal de alta calidad elaborado con vinos de Jerez como base. También produce una selección limitada de vinos de Jerez (Oloroso, Pedro Ximénez, Cream).",
+          "history": "Fundada en 2017 a partir de las raíces vitivinícolas de la familia del fundador, dedicada al viñedo generación tras generación desde finales del siglo XIX en la finca 'Ntra. Sra. De Palomares', ubicada en el Pago de Añina.",
+          "philosophy": "Bodega joven que apuesta por la comercialización de vinos de alta calidad aportando nuevos matices a los vinos del marco del Jerez. Reconocimiento a las mujeres de la familia que han aportado con su trabajo al cultivo de la vid durante décadas."
+        }
+      },
+      "productLines": {
+        "sherry": [
+          "oloroso",
+          "pedro-ximenez",
+          "cream"
+        ],
+        "brandy": [],
+        "vinegar": [],
+        "vermouth": [
+          "vermouth-blanco",
+          "vermouth-rojo",
+          "vermouth-reserva"
+        ]
+      },
+      "_verification": {
+        "status": "verificado",
+        "verifiedAt": "2026-08-28",
+        "verifiedBy": "agente-verificacion-fuentes",
+        "source": "xeranthia.com",
+        "notes": [
+          "Año de fundación: 2017 - CONFIRMADO",
+          "Ubicación: C/ Camino Cruz del Canto, Nº3 Pta 7, 11408 Jerez - CONFIRMADO",
+          "Fundador: Antonio José Bustillo Pérez - CONFIRMADO",
+          "Produce vinos de Jerez con DO (Oloroso, PX, Cream) - CONFIRMADO",
+          "Especializada en vermouth (sin DO) - CONFIRMADO",
+          "Viñedo propio: 4 hectáreas en Pago de Añina - CONFIRMADO"
+        ]
+      },
+      "_important": "CORRECCIÓN: Xeranthia SÍ produce vinos de Jerez con DO (Oloroso, Pedro Ximénez, Cream), aunque su producto principal y especialización es el vermouth artesanal (sin DO). No es exclusivamente productora de vermouth como se indicaba inicialmente."
+    }
+  ],
+  
+  "_productTypesReference": {
+    "sherry": {
+      "generosos": [
+        { "slug": "fino", "do": "Jerez-Xérès-Sherry", "notes": "Crianza biológica en Jerez o El Puerto" },
+        { "slug": "manzanilla", "do": "Manzanilla-Sanlúcar de Barrameda", "notes": "Crianza biológica exclusiva de Sanlúcar" },
+        { "slug": "manzanilla-pasada", "do": "Manzanilla-Sanlúcar de Barrameda", "notes": "Manzanilla con crianza extendida" },
+        { "slug": "amontillado", "do": "Jerez-Xérès-Sherry", "notes": "Crianza biológica + oxidativa" },
+        { "slug": "oloroso", "do": "Jerez-Xérès-Sherry", "notes": "Crianza oxidativa desde el inicio" },
+        { "slug": "palo-cortado", "do": "Jerez-Xérès-Sherry", "notes": "Crianza mixta, poco frecuente" }
+      ],
+      "generosos_licor": [
+        { "slug": "pale-cream", "do": "Jerez-Xérès-Sherry", "notes": "Fino/Manzanilla + dulce" },
+        { "slug": "medium", "do": "Jerez-Xérès-Sherry", "notes": "Amontillado + dulce" },
+        { "slug": "cream", "do": "Jerez-Xérès-Sherry", "notes": "Oloroso + dulce" }
+      ],
+      "dulces_naturales": [
+        { "slug": "pedro-ximenez", "do": "Jerez-Xérès-Sherry", "notes": "Uva PX pasificada" },
+        { "slug": "moscatel", "do": "Jerez-Xérès-Sherry", "notes": "Uva Moscatel pasificada" }
+      ],
+      "menciones_edad": [
+        { "slug": "vos", "notes": "20+ años certificados. Aplica a: Amontillado, Oloroso, Palo Cortado, Pedro Ximénez" },
+        { "slug": "vors", "notes": "30+ años certificados. Aplica a: Amontillado, Oloroso, Palo Cortado, Pedro Ximénez" }
+      ],
+      "especiales": [
+        { "slug": "fino-en-rama", "do": "Jerez-Xérès-Sherry", "notes": "Sin/mínima filtración" }
+      ]
+    },
+    "brandy": [
+      { "slug": "solera", "notes": "Crianza mínima ~6 meses-1 año" },
+      { "slug": "solera-reserva", "notes": "Crianza mínima ~1-3 años" },
+      { "slug": "solera-gran-reserva", "notes": "Crianza mínima ~3+ años" }
+    ],
+    "vinegar": [
+      { "slug": "vinagre-jerez", "notes": "Crianza 6 meses - 2 años. Acidez mínima 70 g/L" },
+      { "slug": "vinagre-reserva", "notes": "Crianza 2-10 años. Acidez mínima 70 g/L" },
+      { "slug": "vinagre-gran-reserva", "notes": "Crianza mínima 10+ años. Acidez mínima 80 g/L" },
+      { "slug": "vinagre-al-px", "notes": "Con mosto de Pedro Ximénez. Crianza mínima 6 meses. Acidez mínima 60 g/L" },
+      { "slug": "vinagre-al-moscatel", "notes": "Con mosto de Moscatel. Crianza mínima 6 meses. Acidez mínima 60 g/L" }
+    ],
+    "vermouth": [
+      { "slug": "vermouth-blanco", "notes": "Base Fino/Manzanilla, seco o semiseco" },
+      { "slug": "vermouth-rojo", "notes": "Base Amontillado/Oloroso, más dulce" },
+      { "slug": "vermouth-reserva", "notes": "Envejecido en bota" }
+    ]
+  }
+}
