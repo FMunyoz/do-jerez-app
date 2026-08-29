@@ -40,7 +40,7 @@
           "Marinados dulces con notas florales",
           "Salsas para postres de frutas",
           "Acompañamiento de helados de frutas",
-          "[EDITORIAL] Coctelería con base de Moscatel",
+          "Coctelería con base de Moscatel",
           "Reducciones para postres ligeros"
         ],
         "ingredients": [
@@ -55,6 +55,314 @@
         ]
       },
       "serviceNotes": "Servir fresco: 10-12°C para resaltar su frescura aromática. Copa pequeña tipo copita de licor o copa de vino dulce. Muy estable tras la apertura: puede conservarse meses o años. Servir en cantidades moderadas (40-60 ml). Excelente como aperitivo dulce o con postres de frutas. Alternativa más ligera y fresca al Pedro Ximénez para quienes prefieren dulzores menos intensos."
+    },
+    "en": {
+      "name": "Moscatel",
+      "shortDescription": "Naturally sweet wine made from sun-dried Moscatel de Alejandría grapes. Aromatic, floral and fruity, with less density than Pedro Ximénez.",
+      "fullDescription": "Moscatel de Jerez is a naturally sweet wine made from the Moscatel de Alejandría variety (also called Moscatel Gordo or Moscatel de Chipiona), grown mainly in the coastal areas of the Marco, especially in Chipiona. Like Pedro Ximénez, the grapes undergo sun-drying ('soleo') to concentrate their sugars, although the process is usually shorter due to the characteristics of the variety. Moscatel retains the distinctive aromatic character of the grape: intensely floral and fruity, with notes of orange blossom, rose, fresh grape and citrus that clearly differentiate it from PX. After partial fermentation and fortification, it ages in the criaderas and soleras system, developing complexity while maintaining its characteristic aromatic freshness. It is a lighter and fresher sweet wine than Pedro Ximénez, ideal for those seeking sweetness with greater vivacity.",
+      "tastingNotes": {
+        "appearance": "Golden amber to mahogany color, lighter than Pedro Ximénez. Bright and luminous, with coppery reflections. Dense and glyceric tears, although less viscous than PX.",
+        "nose": "Intensely aromatic and floral nose, distinctive of the Moscatel variety. Notes of orange blossom, rose, jasmine and white flowers. Background of raisins, orange blossom honey, candied orange, dried peach and soft spices. Fresher and less toasted than Pedro Ximénez.",
+        "palate": "Sweet and unctuous entry, but with greater freshness and vivacity than PX. Medium-high body. Flavor of raisins, honey, candied citrus and flowers. More present acidity than in PX, providing balance and length. Long and aromatic finish, with persistent floral and fruity memory."
+      },
+      "pairings": {
+        "dishes": [
+          "Fresh fruit tart",
+          "Orange sponge cake",
+          "Almond cake",
+          "Fresh seasonal fruits (peach, apricot, grape)",
+          "Lemon or orange sorbet",
+          "Fresh cheese with honey",
+          "Foie gras with orange compote",
+          "Crepes suzette",
+          "Panna cotta with fruit coulis",
+          "Jijona nougat",
+          "Pestiños and wine rings"
+        ],
+        "cuisineTechniques": [
+          "Desserts with citrus and fruits",
+          "Sweet marinades with floral notes",
+          "Sauces for fruit desserts",
+          "Accompaniment for fruit ice creams",
+          "Cocktails with Moscatel base",
+          "Reductions for light desserts"
+        ],
+        "ingredients": [
+          "Fresh and candied fruits",
+          "Citrus (orange, lemon, grapefruit)",
+          "Orange blossom honey",
+          "Almonds and marzipan",
+          "Fresh and creamy cheeses",
+          "Foie gras",
+          "Edible flowers",
+          "Soft spices (vanilla, cinnamon)"
+        ]
+      },
+      "serviceNotes": "Serve cool: 10-12°C to highlight its aromatic freshness. Small liqueur glass or sweet wine glass. Very stable after opening: can be kept for months or years. Serve in moderate quantities (40-60 ml). Excellent as a sweet aperitif or with fruit desserts. Lighter and fresher alternative to Pedro Ximénez for those who prefer less intense sweetness."
+    },
+    "fr": {
+      "name": "Moscatel",
+      "shortDescription": "Vin doux naturel élaboré avec des raisins Moscatel de Alejandría passerillés. Aromatique, floral et fruité, avec moins de densité que le Pedro Ximénez.",
+      "fullDescription": "Le Moscatel de Jerez est un vin doux naturel élaboré avec la variété Moscatel de Alejandría (aussi appelée Moscatel Gordo ou Moscatel de Chipiona), cultivée principalement dans les zones côtières du Marco, spécialement à Chipiona. Comme le Pedro Ximénez, les raisins sont soumis au passerillage au soleil ('soleo') pour concentrer leurs sucres, bien que le processus soit généralement plus court en raison des caractéristiques de la variété. Le Moscatel conserve le caractère aromatique distinctif du raisin : intensément floral et fruité, avec des notes de fleur d'oranger, rose, raisin frais et agrumes qui le différencient clairement du PX. Après fermentation partielle et mutage, il vieillit dans le système de criaderas et soleras, développant de la complexité tout en maintenant sa fraîcheur aromatique caractéristique. C'est un vin doux plus léger et frais que le Pedro Ximénez, idéal pour ceux qui recherchent de la douceur avec plus de vivacité.",
+      "tastingNotes": {
+        "appearance": "Couleur ambre doré à acajou, plus clair que le Pedro Ximénez. Brillant et lumineux, avec des reflets cuivrés. Larme dense et glycérique, bien que moins visqueuse que le PX.",
+        "nose": "Nez intensément aromatique et floral, distinctif de la variété Moscatel. Notes de fleur d'oranger, rose, jasmin et fleurs blanches. Fond de raisins secs, miel de fleur d'oranger, orange confite, pêche séchée et épices douces. Plus frais et moins torréfié que le Pedro Ximénez.",
+        "palate": "Attaque douce et onctueuse, mais avec plus de fraîcheur et vivacité que le PX. Corps moyen-élevé. Saveur de raisins secs, miel, agrumes confits et fleurs. Acidité plus présente que dans le PX, apportant équilibre et longueur. Finale longue et aromatique, avec souvenir floral et fruité persistant."
+      },
+      "pairings": {
+        "dishes": [
+          "Tarte aux fruits frais",
+          "Gâteau à l'orange",
+          "Gâteau aux amandes",
+          "Fruits frais de saison (pêche, abricot, raisin)",
+          "Sorbet au citron ou à l'orange",
+          "Fromage frais avec miel",
+          "Foie gras avec compote d'orange",
+          "Crêpes suzette",
+          "Panna cotta avec coulis de fruits",
+          "Nougat de Jijona",
+          "Pestiños et couronnes au vin"
+        ],
+        "cuisineTechniques": [
+          "Desserts aux agrumes et fruits",
+          "Marinades douces avec notes florales",
+          "Sauces pour desserts de fruits",
+          "Accompagnement de glaces aux fruits",
+          "Cocktails à base de Moscatel",
+          "Réductions pour desserts légers"
+        ],
+        "ingredients": [
+          "Fruits frais et confits",
+          "Agrumes (orange, citron, pamplemousse)",
+          "Miel de fleur d'oranger",
+          "Amandes et massepain",
+          "Fromages frais et crémeux",
+          "Foie gras",
+          "Fleurs comestibles",
+          "Épices douces (vanille, cannelle)"
+        ]
+      },
+      "serviceNotes": "Servir frais : 10-12°C pour mettre en valeur sa fraîcheur aromatique. Petite coupe type verre à liqueur ou verre à vin doux. Très stable après ouverture : peut se conserver des mois ou des années. Servir en quantités modérées (40-60 ml). Excellent comme apéritif doux ou avec des desserts de fruits. Alternative plus légère et fraîche au Pedro Ximénez pour ceux qui préfèrent des douceurs moins intenses."
+    },
+    "de": {
+      "name": "Moscatel",
+      "shortDescription": "Natürlich süßer Wein aus sonnengetrockneten Moscatel de Alejandría-Trauben. Aromatisch, blumig und fruchtig, mit geringerer Dichte als Pedro Ximénez.",
+      "fullDescription": "Moscatel de Jerez ist ein natürlich süßer Wein aus der Sorte Moscatel de Alejandría (auch Moscatel Gordo oder Moscatel de Chipiona genannt), die hauptsächlich in den Küstengebieten des Marco angebaut wird, insbesondere in Chipiona. Wie beim Pedro Ximénez werden die Trauben einer Sonnentrocknung ('soleo') unterzogen, um ihre Zucker zu konzentrieren, obwohl der Prozess aufgrund der Eigenschaften der Sorte normalerweise kürzer ist. Moscatel behält den charakteristischen aromatischen Charakter der Traube: intensiv blumig und fruchtig, mit Noten von Orangenblüte, Rose, frischer Traube und Zitrusfrüchten, die ihn deutlich vom PX unterscheiden. Nach teilweiser Gärung und Aufspritung reift er im Criaderas- und Soleras-System und entwickelt Komplexität, während er seine charakteristische aromatische Frische beibehält. Es ist ein leichterer und frischerer Süßwein als Pedro Ximénez, ideal für diejenigen, die Süße mit größerer Lebendigkeit suchen.",
+      "tastingNotes": {
+        "appearance": "Goldene Bernstein- bis Mahagonifarbe, heller als Pedro Ximénez. Brillant und leuchtend, mit kupferfarbenen Reflexen. Dichte und glycerische Tränen, obwohl weniger viskos als PX.",
+        "nose": "Intensiv aromatische und blumige Nase, charakteristisch für die Moscatel-Sorte. Noten von Orangenblüte, Rose, Jasmin und weißen Blumen. Hintergrund von Rosinen, Orangenblütenhonig, kandierten Orangen, getrockneten Pfirsichen und sanften Gewürzen. Frischer und weniger geröstet als Pedro Ximénez.",
+        "palate": "Süßer und geschmeidiger Einstieg, aber mit größerer Frische und Lebendigkeit als PX. Mittlerer bis hoher Körper. Geschmack von Rosinen, Honig, kandierten Zitrusfrüchten und Blumen. Präsentere Säure als bei PX, die Balance und Länge verleiht. Langer und aromatischer Abgang mit anhaltendem blumigem und fruchtigem Gedächtnis."
+      },
+      "pairings": {
+        "dishes": [
+          "Frische Obsttorte",
+          "Orangen-Biskuitkuchen",
+          "Mandelkuchen",
+          "Frische Saisonfrüchte (Pfirsich, Aprikose, Traube)",
+          "Zitronen- oder Orangensorbet",
+          "Frischkäse mit Honig",
+          "Foie gras mit Orangenkompott",
+          "Crêpes suzette",
+          "Panna cotta mit Fruchtcoulis",
+          "Jijona-Nougat",
+          "Pestiños und Weinringe"
+        ],
+        "cuisineTechniques": [
+          "Desserts mit Zitrusfrüchten und Früchten",
+          "Süße Marinaden mit blumigen Noten",
+          "Saucen für Fruchtdesserts",
+          "Begleitung von Fruchteis",
+          "Cocktails mit Moscatel-Basis",
+          "Reduktionen für leichte Desserts"
+        ],
+        "ingredients": [
+          "Frische und kandierte Früchte",
+          "Zitrusfrüchte (Orange, Zitrone, Grapefruit)",
+          "Orangenblütenhonig",
+          "Mandeln und Marzipan",
+          "Frische und cremige Käse",
+          "Foie gras",
+          "Essbare Blumen",
+          "Sanfte Gewürze (Vanille, Zimt)"
+        ]
+      },
+      "serviceNotes": "Kühl servieren: 10-12°C, um seine aromatische Frische hervorzuheben. Kleines Likörglas oder Süßweinglas. Sehr stabil nach dem Öffnen: kann Monate oder Jahre aufbewahrt werden. In moderaten Mengen servieren (40-60 ml). Ausgezeichnet als süßer Aperitif oder mit Fruchtdesserts. Leichtere und frischere Alternative zu Pedro Ximénez für diejenigen, die weniger intensive Süße bevorzugen."
+    },
+    "pt": {
+      "name": "Moscatel",
+      "shortDescription": "Vinho doce natural elaborado com uvas Moscatel de Alejandría passificadas. Aromático, floral e afrutado, com menor densidade que o Pedro Ximénez.",
+      "fullDescription": "O Moscatel de Jerez é um vinho doce natural elaborado com a variedade Moscatel de Alejandría (também chamada Moscatel Gordo ou Moscatel de Chipiona), cultivada principalmente nas zonas costeiras do Marco, especialmente em Chipiona. Tal como o Pedro Ximénez, as uvas são submetidas a passificação ao sol ('soleo') para concentrar os seus açúcares, embora o processo seja geralmente mais breve devido às características da variedade. O Moscatel conserva o caráter aromático distintivo da uva: intensamente floral e afrutado, com notas de flor de laranjeira, rosa, uva fresca e citrinos que o diferenciam claramente do PX. Após a fermentação parcial e a fortificação, envelhece no sistema de criaderas e soleras, desenvolvendo complexidade enquanto mantém a sua frescura aromática característica. É um vinho doce mais leve e fresco que o Pedro Ximénez, ideal para quem procura doçura com maior vivacidade.",
+      "tastingNotes": {
+        "appearance": "Cor âmbar dourado a mogno, mais claro que o Pedro Ximénez. Brilhante e luminoso, com reflexos acobreados. Lágrima densa e glicérica, embora menos viscosa que o PX.",
+        "nose": "Nariz intensamente aromático e floral, distintivo da variedade Moscatel. Notas de flor de laranjeira, rosa, jasmim e flores brancas. Fundo de uva passa, mel de flor de laranjeira, laranja cristalizada, pêssego seco e especiarias suaves. Mais fresco e menos torrado que o Pedro Ximénez.",
+        "palate": "Entrada doce e untuosa, mas com maior frescura e vivacidade que o PX. Corpo médio-alto. Sabor de uva passa, mel, citrinos cristalizados e flores. Acidez mais presente que no PX, aportando equilíbrio e longitude. Final longo e aromático, com persistente memória floral e afrutada."
+      },
+      "pairings": {
+        "dishes": [
+          "Tarte de frutas frescas",
+          "Bolo de laranja",
+          "Bolo de amêndoa",
+          "Frutas frescas de época (pêssego, alperce, uva)",
+          "Sorvete de limão ou laranja",
+          "Queijo fresco com mel",
+          "Foie gras com compota de laranja",
+          "Crepes suzette",
+          "Panna cotta com coulis de frutas",
+          "Turrão de Jijona",
+          "Pestiños e roscos de vinho"
+        ],
+        "cuisineTechniques": [
+          "Sobremesas com citrinos e frutas",
+          "Marinados doces com notas florais",
+          "Molhos para sobremesas de frutas",
+          "Acompanhamento de gelados de frutas",
+          "Coquetelaria com base de Moscatel",
+          "Reduções para sobremesas leves"
+        ],
+        "ingredients": [
+          "Frutas frescas e cristalizadas",
+          "Citrinos (laranja, limão, toranja)",
+          "Mel de flor de laranjeira",
+          "Amêndoas e maçapão",
+          "Queijos frescos e cremosos",
+          "Foie gras",
+          "Flores comestíveis",
+          "Especiarias suaves (baunilha, canela)"
+        ]
+      },
+      "serviceNotes": "Servir fresco: 10-12°C para realçar a sua frescura aromática. Copo pequeno tipo copinho de licor ou copo de vinho doce. Muito estável após a abertura: pode conservar-se meses ou anos. Servir em quantidades moderadas (40-60 ml). Excelente como aperitivo doce ou com sobremesas de frutas. Alternativa mais leve e fresca ao Pedro Ximénez para quem prefere doçuras menos intensas."
+    },
+    "it": {
+      "name": "Moscatel",
+      "shortDescription": "Vino dolce naturale elaborato con uve Moscatel de Alejandría appassite. Aromatico, floreale e fruttato, con minore densità del Pedro Ximénez.",
+      "fullDescription": "Il Moscatel de Jerez è un vino dolce naturale elaborato con la varietà Moscatel de Alejandría (anche chiamata Moscatel Gordo o Moscatel de Chipiona), coltivata principalmente nelle zone costiere del Marco, specialmente a Chipiona. Come il Pedro Ximénez, le uve sono sottoposte ad appassimento al sole ('soleo') per concentrare i loro zuccheri, benché il processo sia generalmente più breve a causa delle caratteristiche della varietà. Il Moscatel conserva il carattere aromatico distintivo dell'uva: intensamente floreale e fruttato, con note di fiori d'arancio, rosa, uva fresca e agrumi che lo differenziano chiaramente dal PX. Dopo la fermentazione parziale e la fortificazione, invecchia nel sistema di criaderas e soleras, sviluppando complessità mentre mantiene la sua freschezza aromatica caratteristica. È un vino dolce più leggero e fresco del Pedro Ximénez, ideale per chi cerca dolcezza con maggiore vivacità.",
+      "tastingNotes": {
+        "appearance": "Colore ambra dorato a mogano, più chiaro del Pedro Ximénez. Brillante e luminoso, con riflessi ramati. Lacrima densa e glicerica, benché meno viscosa del PX.",
+        "nose": "Naso intensamente aromatico e floreale, distintivo della varietà Moscatel. Note di fiori d'arancio, rosa, gelsomino e fiori bianchi. Fondo di uvetta, miele di fiori d'arancio, arancia candita, pesca secca e spezie dolci. Più fresco e meno tostato del Pedro Ximénez.",
+        "palate": "Entrata dolce e untuosa, ma con maggiore freschezza e vivacità del PX. Corpo medio-alto. Sapore di uvetta, miele, agrumi canditi e fiori. Acidità più presente che nel PX, apportando equilibrio e lunghezza. Finale lungo e aromatico, con persistente ricordo floreale e fruttato."
+      },
+      "pairings": {
+        "dishes": [
+          "Crostata di frutta fresca",
+          "Torta all'arancia",
+          "Torta di mandorle",
+          "Frutta fresca di stagione (pesca, albicocca, uva)",
+          "Sorbetto al limone o arancia",
+          "Formaggio fresco con miele",
+          "Foie gras con composta d'arancia",
+          "Crêpes suzette",
+          "Panna cotta con coulis di frutta",
+          "Torrone di Jijona",
+          "Pestiños e ciambelle al vino"
+        ],
+        "cuisineTechniques": [
+          "Dolci con agrumi e frutta",
+          "Marinature dolci con note floreali",
+          "Salse per dolci di frutta",
+          "Accompagnamento di gelati alla frutta",
+          "Cocktail con base di Moscatel",
+          "Riduzioni per dolci leggeri"
+        ],
+        "ingredients": [
+          "Frutta fresca e candita",
+          "Agrumi (arancia, limone, pompelmo)",
+          "Miele di fiori d'arancio",
+          "Mandorle e marzapane",
+          "Formaggi freschi e cremosi",
+          "Foie gras",
+          "Fiori commestibili",
+          "Spezie dolci (vaniglia, cannella)"
+        ]
+      },
+      "serviceNotes": "Servire fresco: 10-12°C per esaltare la sua freschezza aromatica. Bicchierino tipo liquore o bicchiere da vino dolce. Molto stabile dopo l'apertura: può conservarsi mesi o anni. Servire in quantità moderate (40-60 ml). Eccellente come aperitivo dolce o con dolci di frutta. Alternativa più leggera e fresca al Pedro Ximénez per chi preferisce dolcezze meno intense."
+    },
+    "zh": {
+      "name": "莫斯卡特雪莉酒 (Moscatel)",
+      "shortDescription": "由晒干的亚历山大麝香葡萄酿制的天然甜葡萄酒。芳香、花香和果香,密度低于佩德罗-希梅内斯。",
+      "fullDescription": "赫雷斯莫斯卡特是一种天然甜葡萄酒,由亚历山大麝香品种(也称为大麝香或奇皮奥纳麝香)酿制,主要种植在赫雷斯产区的沿海地区,特别是奇皮奥纳。与佩德罗-希梅内斯一样,葡萄经过阳光晒干('soleo')以浓缩糖分,尽管由于品种特性,这一过程通常较短。莫斯卡特保留了葡萄独特的芳香特征:强烈的花香和果香,带有橙花、玫瑰、新鲜葡萄和柑橘的香气,与PX明显不同。经过部分发酵和加强后,它在克里亚德拉斯和索莱拉系统中陈酿,发展出复杂性,同时保持其特征性的芳香清新度。它是一种比佩德罗-希梅内斯更轻盈、更清新的甜酒,非常适合那些寻求更有活力的甜味的人。",
+      "tastingNotes": {
+        "appearance": "金琥珀色至红褐色,比佩德罗-希梅内斯更浅。明亮而有光泽,带有铜色反光。浓密而富含甘油的酒泪,尽管不如PX粘稠。",
+        "nose": "强烈芳香和花香的香气,莫斯卡特品种的特征。橙花、玫瑰、茉莉和白花的香气。葡萄干、橙花蜂蜜、蜜饯橙子、干桃子和柔和香料的底蕴。比佩德罗-希梅内斯更清新,烘烤感更少。",
+        "palate": "甜美而醇厚的入口,但比PX更清新、更有活力。中高酒体。葡萄干、蜂蜜、蜜饯柑橘和花朵的风味。酸度比PX更明显,提供平衡和长度。悠长而芳香的余味,带有持久的花香和果香记忆。"
+      },
+      "pairings": {
+        "dishes": [
+          "新鲜水果挞",
+          "橙子海绵蛋糕",
+          "杏仁蛋糕",
+          "时令新鲜水果(桃子、杏子、葡萄)",
+          "柠檬或橙子冰沙",
+          "新鲜奶酪配蜂蜜",
+          "鹅肝配橙子果酱",
+          "苏塞特可丽饼",
+          "意式奶冻配水果酱",
+          "希霍纳牛轧糖",
+          "佩斯蒂尼奥斯和葡萄酒圈"
+        ],
+        "cuisineTechniques": [
+          "柑橘和水果甜点",
+          "带花香的甜腌料",
+          "水果甜点酱汁",
+          "水果冰淇淋伴侣",
+          "莫斯卡特基底鸡尾酒",
+          "清淡甜点的浓缩"
+        ],
+        "ingredients": [
+          "新鲜和蜜饯水果",
+          "柑橘(橙子、柠檬、葡萄柚)",
+          "橙花蜂蜜",
+          "杏仁和杏仁糖",
+          "新鲜和奶油奶酪",
+          "鹅肝",
+          "可食用花卉",
+          "柔和香料(香草、肉桂)"
+        ]
+      },
+      "serviceNotes": "冷藏侍酒:10-12°C以突出其芳香清新度。小型利口酒杯或甜酒杯。开瓶后非常稳定:可保存数月或数年。适量供应(40-60毫升)。作为甜开胃酒或搭配水果甜点非常出色。对于喜欢不太浓烈甜味的人来说,是佩德罗-希梅内斯更轻盈、更清新的替代品。"
+    },
+    "ja": {
+      "name": "モスカテル (Moscatel)",
+      "shortDescription": "天日干しされたモスカテル・デ・アレハンドリア種のブドウから作られた天然甘口ワイン。芳香的、花の香り、フルーティーで、ペドロ・ヒメネスよりも密度が低い。",
+      "fullDescription": "ヘレス・モスカテルは、モスカテル・デ・アレハンドリア品種(モスカテル・ゴルドまたはモスカテル・デ・チピオナとも呼ばれる)から作られた天然甘口ワインで、主にヘレス産区の沿岸地域、特にチピオナで栽培されています。ペドロ・ヒメネスと同様に、ブドウは糖分を濃縮するために天日干し('soleo')されますが、品種の特性により、このプロセスは通常短くなります。モスカテルはブドウの独特の芳香特性を保持しています:強烈に花の香りとフルーティーで、オレンジの花、バラ、新鮮なブドウ、柑橘類の香りがあり、PXとは明確に異なります。部分発酵と酒精強化の後、クリアデラスとソレラシステムで熟成し、特徴的な芳香の新鮮さを維持しながら複雑さを発展させます。ペドロ・ヒメネスよりも軽くて新鮮な甘口ワインで、より活気のある甘さを求める人に最適です。",
+      "tastingNotes": {
+        "appearance": "金色の琥珀からマホガニー色、ペドロ・ヒメネスよりも明るい。明るく輝きがあり、銅色の反射がある。濃密でグリセリン質の涙、ただしPXほど粘性はない。",
+        "nose": "強烈に芳香的で花の香りの鼻、モスカテル品種の特徴。オレンジの花、バラ、ジャスミン、白い花の香り。レーズン、オレンジの花の蜂蜜、砂糖漬けオレンジ、乾燥桃、柔らかいスパイスの背景。ペドロ・ヒメネスよりも新鮮でローストされていない。",
+        "palate": "甘く滑らかなアタック、しかしPXよりも新鮮さと活気がある。中程度から高いボディ。レーズン、蜂蜜、砂糖漬け柑橘類、花の風味。PXよりも酸味が顕著で、バランスと長さを提供。長く芳香的なフィニッシュ、持続的な花とフルーツの記憶。"
+      },
+      "pairings": {
+        "dishes": [
+          "フレッシュフルーツタルト",
+          "オレンジスポンジケーキ",
+          "アーモンドケーキ",
+          "季節のフレッシュフルーツ(桃、アプリコット、ブドウ)",
+          "レモンまたはオレンジシャーベット",
+          "フレッシュチーズとハチミツ",
+          "オレンジコンポート添えフォアグラ",
+          "クレープシュゼット",
+          "フルーツクーリ添えパンナコッタ",
+          "ヒホナヌガー",
+          "ペスティーニョスとワインリング"
+        ],
+        "cuisineTechniques": [
+          "柑橘類とフルーツのデザート",
+          "花の香りの甘いマリネ",
+          "フルーツデザート用ソース",
+          "フルーツアイスクリームの伴奏",
+          "モスカテルベースのカクテル",
+          "軽いデザートの還元"
+        ],
+        "ingredients": [
+          "フレッシュおよび砂糖漬けフルーツ",
+          "柑橘類(オレンジ、レモン、グレープフルーツ)",
+          "オレンジの花のハチミツ",
+          "アーモンドとマジパン",
+          "フレッシュでクリーミーなチーズ",
+          "フォアグラ",
+          "食用花",
+          "柔らかいスパイス(バニラ、シナモン)"
+        ]
+      },
+      "serviceNotes": "冷やして提供:10〜12°Cでその芳香の新鮮さを強調。小さなリキュールグラスまたは甘口ワイングラス。開栓後非常に安定:数ヶ月または数年保存可能。適度な量で提供(40〜60ml)。甘いアペリティフまたはフルーツデザートと一緒に優れている。より強烈でない甘さを好む人のための、ペドロ・ヒメネスよりも軽くて新鮮な代替品。"
     }
   },
   
@@ -89,13 +397,15 @@
   
   "meta": {
     "createdAt": "2026-08-28T12:00:00Z",
-    "updatedAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-29T12:00:00Z",
     "verifiedAt": "2026-08-28T12:00:00Z",
     "verificationSources": [
       "https://www.sherry.wine/es/sherry/types/moscatel",
       "Consejo Regulador DO Jerez-Xérès-Sherry"
     ],
-    "status": "verified"
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
   },
   
   "relations": {

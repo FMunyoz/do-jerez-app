@@ -38,7 +38,7 @@
           "Postres ligeros de frutas",
           "Aperitivos frescos",
           "Combinados y cócteles",
-          "[EDITORIAL] Spritz con Pale Cream",
+          "Spritz con Pale Cream",
           "Maridajes con quesos frescos",
           "Preparaciones con cítricos"
         ],
@@ -53,6 +53,300 @@
         ]
       },
       "serviceNotes": "Servir muy frío: 6-8°C, como el Fino. Copa de vino blanco o catavinos. Menos estable que el Cream tras la apertura debido a su base de crianza biológica: consumir en 1-2 semanas refrigerado. Excelente como aperitivo dulce o con postres ligeros de frutas. Funciona muy bien en coctelería: base para spritz, combinados con tónica, etc. Ideal para clientes que buscan dulzor sin la intensidad de los vinos oscuros."
+    },
+    "en": {
+      "name": "Pale Cream",
+      "shortDescription": "Sweet generoso de licor wine but pale in color, made from Fino or Manzanilla with the addition of concentrated must. Fresh, light and accessible.",
+      "fullDescription": "Pale Cream is a relatively recent innovation in the Marco de Jerez, created to satisfy the demand for sweet wines but with the pale color and freshness of biologically aged wines. It is made starting from a Fino (or Manzanilla) to which rectified concentrated must (RCM) is added, which provides sweetness without significantly modifying the color. The result is a wine that retains the visual appearance of Fino—pale, bright, with greenish reflections—but with a sweet taste profile. It maintains part of the almond notes and freshness of Fino, combined with a soft and accessible sweetness. Pale Cream is especially popular as an introductory wine and in markets where sweet but light wines are preferred. It also works well as a base for cocktails and mixed drinks.",
+      "tastingNotes": {
+        "appearance": "Pale straw yellow color, similar to Fino, with golden and greenish reflections. Bright and clean. Medium density tears, more glyceric than dry Fino but without the viscosity of dark Creams.",
+        "nose": "Nose that combines Fino notes (almond, yeast, olives) with sweet touches of concentrated must (fresh grape, soft honey, white flowers). Less complex than Cream, but fresh and pleasant. Slightly floral and fruity background.",
+        "palate": "Sweet but light entry, with sweetness well integrated and refreshing. Light to medium body. Flavor of sweet almond, grape, soft honey and a citrus touch. Present acidity that provides freshness and avoids cloying. Medium finish, clean and pleasant, with aftertaste of white fruits and almond."
+      },
+      "pairings": {
+        "dishes": [
+          "Fresh fruits (melon, grapes, pear)",
+          "Fruit salad",
+          "Fruit tart with cream",
+          "Lemon sponge cake",
+          "Fresh cheese with honey",
+          "Foie gras with apple",
+          "Endive salad with goat cheese and walnuts",
+          "Fruit sorbet",
+          "Crepes with fresh fruits",
+          "Aperitif with soft nuts"
+        ],
+        "cuisineTechniques": [
+          "Light fruit desserts",
+          "Fresh aperitifs",
+          "Mixed drinks and cocktails",
+          "Spritz with Pale Cream",
+          "Pairings with fresh cheeses",
+          "Citrus preparations"
+        ],
+        "ingredients": [
+          "Fresh seasonal fruits",
+          "Fresh and creamy cheeses",
+          "Soft honey",
+          "Fresh almonds",
+          "Citrus",
+          "Creams and custards",
+          "Sponge cakes and light doughs"
+        ]
+      },
+      "serviceNotes": "Serve very cold: 6-8°C, like Fino. White wine glass or catavinos. Less stable than Cream after opening due to its biological aging base: consume within 1-2 weeks refrigerated. Excellent as a sweet aperitif or with light fruit desserts. Works very well in mixology: base for spritz, mixed with tonic, etc. Ideal for clients seeking sweetness without the intensity of dark wines."
+    },
+    "fr": {
+      "name": "Pale Cream",
+      "shortDescription": "Vin generoso de licor doux mais de couleur pâle, élaboré à partir de Fino ou Manzanilla avec addition de moût concentré. Frais, léger et accessible.",
+      "fullDescription": "Le Pale Cream est une innovation relativement récente dans le Marco de Jerez, créée pour satisfaire la demande de vins doux mais avec la couleur pâle et la fraîcheur des vins d'élevage biologique. Il est élaboré à partir d'un Fino (ou Manzanilla) auquel on ajoute du moût concentré rectifié (MCR), qui apporte de la douceur sans modifier significativement la couleur. Le résultat est un vin qui conserve l'aspect visuel du Fino—pâle, brillant, avec des reflets verdâtres—mais avec un profil gustatif doux. Il maintient une partie des notes amandées et de la fraîcheur du Fino, combinées avec une douceur douce et accessible. Le Pale Cream est particulièrement populaire comme vin d'initiation et dans les marchés où l'on préfère les vins doux mais légers. Il fonctionne aussi bien comme base pour cocktails et combinés.",
+      "tastingNotes": {
+        "appearance": "Couleur jaune paille pâle, similaire au Fino, avec des reflets dorés et verdâtres. Brillant et propre. Larme de densité moyenne, plus glycérique que le Fino sec mais sans la viscosité des Creams foncés.",
+        "nose": "Nez qui combine les notes du Fino (amande, levure, olives) avec des touches douces du moût concentré (raisin frais, miel doux, fleurs blanches). Moins complexe que le Cream, mais frais et agréable. Fond légèrement floral et fruité.",
+        "palate": "Attaque douce mais légère, avec la douceur bien intégrée et rafraîchissante. Corps léger à moyen. Saveur d'amande douce, raisin, miel doux et une touche citrique. Acidité présente qui apporte fraîcheur et évite l'écœurement. Finale moyenne, propre et agréable, avec rétro-olfaction de fruits blancs et amande."
+      },
+      "pairings": {
+        "dishes": [
+          "Fruits frais (melon, raisins, poire)",
+          "Macédoine de fruits",
+          "Tarte aux fruits avec crème",
+          "Gâteau au citron",
+          "Fromage frais avec miel",
+          "Foie gras avec pomme",
+          "Salade d'endives avec fromage de chèvre et noix",
+          "Sorbet de fruits",
+          "Crêpes avec fruits frais",
+          "Apéritif avec fruits secs doux"
+        ],
+        "cuisineTechniques": [
+          "Desserts légers de fruits",
+          "Apéritifs frais",
+          "Combinés et cocktails",
+          "Spritz avec Pale Cream",
+          "Accords avec fromages frais",
+          "Préparations aux agrumes"
+        ],
+        "ingredients": [
+          "Fruits frais de saison",
+          "Fromages frais et crémeux",
+          "Miel doux",
+          "Amandes fraîches",
+          "Agrumes",
+          "Crèmes et crèmes anglaises",
+          "Gâteaux et pâtes légères"
+        ]
+      },
+      "serviceNotes": "Servir très frais : 6-8°C, comme le Fino. Verre à vin blanc ou catavinos. Moins stable que le Cream après ouverture en raison de sa base d'élevage biologique : consommer sous 1-2 semaines au réfrigérateur. Excellent comme apéritif doux ou avec des desserts légers de fruits. Fonctionne très bien en mixologie : base pour spritz, combinés avec tonic, etc. Idéal pour les clients qui cherchent de la douceur sans l'intensité des vins foncés."
+    },
+    "de": {
+      "name": "Pale Cream",
+      "shortDescription": "Süßer Generoso de Licor-Wein, aber blass in der Farbe, hergestellt aus Fino oder Manzanilla mit Zusatz von konzentriertem Most. Frisch, leicht und zugänglich.",
+      "fullDescription": "Pale Cream ist eine relativ neue Innovation im Marco de Jerez, die geschaffen wurde, um die Nachfrage nach süßen Weinen zu befriedigen, aber mit der blassen Farbe und Frische biologisch gereifter Weine. Er wird aus einem Fino (oder Manzanilla) hergestellt, dem rektifizierter konzentrierter Most (RKM) hinzugefügt wird, der Süße verleiht, ohne die Farbe wesentlich zu verändern. Das Ergebnis ist ein Wein, der das visuelle Erscheinungsbild des Fino beibehält—blass, brillant, mit grünlichen Reflexen—aber mit einem süßen Geschmacksprofil. Er behält einen Teil der Mandelnoten und Frische des Fino bei, kombiniert mit einer sanften und zugänglichen Süße. Pale Cream ist besonders beliebt als Einführungswein und in Märkten, wo süße, aber leichte Weine bevorzugt werden. Er funktioniert auch gut als Basis für Cocktails und Mixgetränke.",
+      "tastingNotes": {
+        "appearance": "Blasse strohgelbe Farbe, ähnlich wie Fino, mit goldenen und grünlichen Reflexen. Brillant und klar. Tränen mittlerer Dichte, glycerischer als trockener Fino, aber ohne die Viskosität dunkler Creams.",
+        "nose": "Nase, die Fino-Noten (Mandel, Hefe, Oliven) mit süßen Anklängen von konzentriertem Most (frische Traube, sanfter Honig, weiße Blumen) kombiniert. Weniger komplex als Cream, aber frisch und angenehm. Leicht blumiger und fruchtiger Hintergrund.",
+        "palate": "Süßer aber leichter Einstieg, mit Süße gut integriert und erfrischend. Leichter bis mittlerer Körper. Geschmack von süßer Mandel, Traube, sanftem Honig und einem Zitrushauch. Präsente Säure, die Frische verleiht und Klebrigkeit vermeidet. Mittlerer Abgang, sauber und angenehm, mit Nachgeschmack von weißen Früchten und Mandel."
+      },
+      "pairings": {
+        "dishes": [
+          "Frische Früchte (Melone, Trauben, Birne)",
+          "Obstsalat",
+          "Obsttorte mit Sahne",
+          "Zitronen-Biskuitkuchen",
+          "Frischkäse mit Honig",
+          "Foie gras mit Apfel",
+          "Endiviensalat mit Ziegenkäse und Walnüssen",
+          "Fruchtsorbet",
+          "Crêpes mit frischen Früchten",
+          "Aperitif mit sanften Nüssen"
+        ],
+        "cuisineTechniques": [
+          "Leichte Fruchtdesserts",
+          "Frische Aperitifs",
+          "Mixgetränke und Cocktails",
+          "Spritz mit Pale Cream",
+          "Kombinationen mit Frischkäse",
+          "Zubereitungen mit Zitrusfrüchten"
+        ],
+        "ingredients": [
+          "Frische Saisonfrüchte",
+          "Frische und cremige Käse",
+          "Sanfter Honig",
+          "Frische Mandeln",
+          "Zitrusfrüchte",
+          "Cremes und Puddings",
+          "Biskuitkuchen und leichte Teige"
+        ]
+      },
+      "serviceNotes": "Sehr kalt servieren: 6-8°C, wie Fino. Weißweinglas oder Catavinos. Weniger stabil als Cream nach dem Öffnen aufgrund seiner biologischen Reifungsbasis: innerhalb von 1-2 Wochen gekühlt konsumieren. Ausgezeichnet als süßer Aperitif oder mit leichten Fruchtdesserts. Funktioniert sehr gut in der Mixologie: Basis für Spritz, gemischt mit Tonic, etc. Ideal für Kunden, die Süße ohne die Intensität dunkler Weine suchen."
+    },
+    "pt": {
+      "name": "Pale Cream",
+      "shortDescription": "Vinho generoso de licor doce mas de cor pálida, elaborado a partir de Fino ou Manzanilla com adição de mosto concentrado. Fresco, leve e acessível.",
+      "fullDescription": "O Pale Cream é uma inovação relativamente recente no Marco de Jerez, criada para satisfazer a procura de vinhos doces mas com a cor pálida e a frescura dos vinhos de criação biológica. É elaborado a partir de um Fino (ou Manzanilla) ao qual se adiciona mosto concentrado retificado (MCR), que aporta doçura sem modificar significativamente a cor. O resultado é um vinho que conserva o aspeto visual do Fino—pálido, brilhante, com reflexos esverdeados—mas com um perfil gustativo doce. Mantém parte das notas amendoadas e a frescura do Fino, combinadas com uma doçura suave e acessível. O Pale Cream é especialmente popular como vinho de iniciação e em mercados onde se preferem vinhos doces mas leves. Também funciona bem como base para cocktails e combinados.",
+      "tastingNotes": {
+        "appearance": "Cor amarelo palha pálido, similar ao Fino, com reflexos dourados e esverdeados. Brilhante e limpo. Lágrima de densidade média, mais glicérica que o Fino seco mas sem a viscosidade dos Creams escuros.",
+        "nose": "Nariz que combina as notas do Fino (amêndoa, levedura, azeitonas) com toques doces do mosto concentrado (uva fresca, mel suave, flores brancas). Menos complexo que o Cream, mas fresco e agradável. Fundo ligeiramente floral e afrutado.",
+        "palate": "Entrada doce mas leve, com a doçura bem integrada e refrescante. Corpo leve a médio. Sabor de amêndoa doce, uva, mel suave e um toque cítrico. Acidez presente que aporta frescura e evita o enjoo. Final médio, limpo e agradável, com retrogosto de frutos brancos e amêndoa."
+      },
+      "pairings": {
+        "dishes": [
+          "Frutas frescas (melão, uvas, pera)",
+          "Salada de frutas",
+          "Tarte de frutas com nata",
+          "Bolo de limão",
+          "Queijo fresco com mel",
+          "Foie gras com maçã",
+          "Salada de endívias com queijo de cabra e nozes",
+          "Sorvete de frutas",
+          "Crepes com frutas frescas",
+          "Aperitivo com frutos secos suaves"
+        ],
+        "cuisineTechniques": [
+          "Sobremesas leves de frutas",
+          "Aperitivos frescos",
+          "Combinados e cocktails",
+          "Spritz com Pale Cream",
+          "Harmonizações com queijos frescos",
+          "Preparações com citrinos"
+        ],
+        "ingredients": [
+          "Frutas frescas de época",
+          "Queijos frescos e cremosos",
+          "Mel suave",
+          "Amêndoas frescas",
+          "Citrinos",
+          "Natas e cremes",
+          "Bolos e massas leves"
+        ]
+      },
+      "serviceNotes": "Servir muito frio: 6-8°C, como o Fino. Copo de vinho branco ou catavinos. Menos estável que o Cream após a abertura devido à sua base de criação biológica: consumir em 1-2 semanas refrigerado. Excelente como aperitivo doce ou com sobremesas leves de frutas. Funciona muito bem em coquetelaria: base para spritz, combinados com tónica, etc. Ideal para clientes que procuram doçura sem a intensidade dos vinhos escuros."
+    },
+    "it": {
+      "name": "Pale Cream",
+      "shortDescription": "Vino generoso de licor dolce ma di colore pallido, elaborato a partire da Fino o Manzanilla con aggiunta di mosto concentrato. Fresco, leggero e accessibile.",
+      "fullDescription": "Il Pale Cream è un'innovazione relativamente recente nel Marco de Jerez, creata per soddisfare la domanda di vini dolci ma con il colore pallido e la freschezza dei vini di invecchiamento biologico. Si elabora partendo da un Fino (o Manzanilla) al quale si aggiunge mosto concentrato rettificato (MCR), che apporta dolcezza senza modificare significativamente il colore. Il risultato è un vino che conserva l'aspetto visivo del Fino—pallido, brillante, con riflessi verdognoli—ma con un profilo gustativo dolce. Mantiene parte delle note mandorlate e la freschezza del Fino, combinate con una dolcezza morbida e accessibile. Il Pale Cream è particolarmente popolare come vino di iniziazione e nei mercati dove si preferiscono vini dolci ma leggeri. Funziona anche bene come base per cocktail e combinati.",
+      "tastingNotes": {
+        "appearance": "Colore giallo paglierino pallido, simile al Fino, con riflessi dorati e verdognoli. Brillante e pulito. Lacrima di densità media, più glicerica del Fino secco ma senza la viscosità dei Creams scuri.",
+        "nose": "Naso che combina le note del Fino (mandorla, lievito, olive) con tocchi dolci del mosto concentrato (uva fresca, miele morbido, fiori bianchi). Meno complesso del Cream, ma fresco e piacevole. Fondo leggermente floreale e fruttato.",
+        "palate": "Entrata dolce ma leggera, con la dolcezza ben integrata e rinfrescante. Corpo leggero a medio. Sapore di mandorla dolce, uva, miele morbido e un tocco citrico. Acidità presente che apporta freschezza ed evita la stucchevolezza. Finale medio, pulito e piacevole, con retrogusto di frutti bianchi e mandorla."
+      },
+      "pairings": {
+        "dishes": [
+          "Frutta fresca (melone, uva, pera)",
+          "Macedonia di frutta",
+          "Crostata di frutta con panna",
+          "Torta al limone",
+          "Formaggio fresco con miele",
+          "Foie gras con mela",
+          "Insalata di indivia con formaggio di capra e noci",
+          "Sorbetto di frutta",
+          "Crêpes con frutta fresca",
+          "Aperitivo con frutta secca morbida"
+        ],
+        "cuisineTechniques": [
+          "Dolci leggeri di frutta",
+          "Aperitivi freschi",
+          "Combinati e cocktail",
+          "Spritz con Pale Cream",
+          "Abbinamenti con formaggi freschi",
+          "Preparazioni con agrumi"
+        ],
+        "ingredients": [
+          "Frutta fresca di stagione",
+          "Formaggi freschi e cremosi",
+          "Miele morbido",
+          "Mandorle fresche",
+          "Agrumi",
+          "Creme e budini",
+          "Torte e impasti leggeri"
+        ]
+      },
+      "serviceNotes": "Servire molto freddo: 6-8°C, come il Fino. Bicchiere da vino bianco o catavinos. Meno stabile del Cream dopo l'apertura a causa della sua base di invecchiamento biologico: consumare entro 1-2 settimane refrigerato. Eccellente come aperitivo dolce o con dolci leggeri di frutta. Funziona molto bene in mixology: base per spritz, combinati con tonica, etc. Ideale per clienti che cercano dolcezza senza l'intensità dei vini scuri."
+    },
+    "zh": {
+      "name": "淡奶油雪莉 (Pale Cream)",
+      "shortDescription": "甜型但颜色淡的加强葡萄酒,由Fino或Manzanilla加入浓缩葡萄汁酿制。清新、轻盈且易于接受。",
+      "fullDescription": "淡奶油雪莉是赫雷斯产区相对较新的创新,旨在满足对甜葡萄酒的需求,但具有生物陈酿葡萄酒的淡色和清新度。它以Fino(或Manzanilla)为基础,加入浓缩整流葡萄汁(RCM),提供甜味而不显著改变颜色。结果是一款保留Fino视觉外观的葡萄酒——淡色、明亮、带有绿色反光——但具有甜味口感特征。它保留了Fino的部分杏仁香气和清新度,结合柔和且易于接受的甜味。淡奶油雪莉作为入门酒特别受欢迎,在偏好甜但轻盈葡萄酒的市场也很受欢迎。它也可以很好地作为鸡尾酒和混合饮料的基酒。",
+      "tastingNotes": {
+        "appearance": "淡稻草黄色,类似于Fino,带有金色和绿色反光。明亮清澈。中等密度的酒泪,比干型Fino更富含甘油,但没有深色奶油雪莉的粘度。",
+        "nose": "结合了Fino的香气(杏仁、酵母、橄榄)和浓缩葡萄汁的甜味(新鲜葡萄、柔和蜂蜜、白花)。不如奶油雪莉复杂,但清新宜人。略带花香和果香的底蕴。",
+        "palate": "甜美但轻盈的入口,甜度良好融合且清爽。轻至中等酒体。甜杏仁、葡萄、柔和蜂蜜和柑橘味的风味。酸度明显,提供清新感并避免腻口。中等余味,干净宜人,带有白色水果和杏仁的余韵。"
+      },
+      "pairings": {
+        "dishes": [
+          "新鲜水果(甜瓜、葡萄、梨)",
+          "水果沙拉",
+          "奶油水果挞",
+          "柠檬海绵蛋糕",
+          "新鲜奶酪配蜂蜜",
+          "鹅肝配苹果",
+          "菊苣沙拉配山羊奶酪和核桃",
+          "水果冰沙",
+          "新鲜水果可丽饼",
+          "柔和坚果开胃菜"
+        ],
+        "cuisineTechniques": [
+          "清淡水果甜点",
+          "清新开胃菜",
+          "混合饮料和鸡尾酒",
+          "淡奶油雪莉气泡酒",
+          "新鲜奶酪搭配",
+          "柑橘制作"
+        ],
+        "ingredients": [
+          "时令新鲜水果",
+          "新鲜和奶油奶酪",
+          "柔和蜂蜜",
+          "新鲜杏仁",
+          "柑橘",
+          "奶油和蛋奶糊",
+          "海绵蛋糕和轻面团"
+        ]
+      },
+      "serviceNotes": "非常冰镇供应:6-8°C,像Fino一样。白葡萄酒杯或catavinos品酒杯。由于其生物陈酿基础,开瓶后不如奶油雪莉稳定:冷藏1-2周内饮用。作为甜开胃酒或搭配清淡水果甜点非常出色。在调酒中效果很好:气泡酒基酒、与汤力水混合等。非常适合寻求甜味但不要深色葡萄酒强度的客户。"
+    },
+    "ja": {
+      "name": "ペールクリーム (Pale Cream)",
+      "shortDescription": "甘口だが淡い色の酒精強化ワイン、フィノまたはマンサニージャに濃縮モストを加えて造られる。爽やか、軽やか、親しみやすい。",
+      "fullDescription": "ペールクリームは、ヘレス産区における比較的新しい革新で、甘口ワインの需要を満たすために作られましたが、生物学的熟成ワインの淡い色と爽やかさを持っています。フィノ(またはマンサニージャ)をベースに、色を大きく変えることなく甘さを提供する濃縮還元モスト(RCM)を加えて造られます。その結果、フィノの視覚的外観—淡色、明るい、緑がかった反射—を保持しながら、甘い味わいのプロファイルを持つワインが生まれます。フィノのアーモンドノートと爽やかさの一部を維持し、柔らかくアクセスしやすい甘さと組み合わせています。ペールクリームは、入門ワインとして、また甘いが軽いワインが好まれる市場で特に人気があります。カクテルやミックスドリンクのベースとしてもよく機能します。",
+      "tastingNotes": {
+        "appearance": "淡い麦わら色、フィノに似ており、金色と緑がかった反射がある。明るく清澄。中程度の密度の涙、辛口フィノよりもグリセリン質だが、濃いクリームの粘性はない。",
+        "nose": "フィノの香り(アーモンド、酵母、オリーブ)と濃縮モストの甘いタッチ(新鮮なブドウ、柔らかいハチミツ、白い花)を組み合わせた香り。クリームほど複雑ではないが、爽やかで心地よい。わずかに花とフルーツの背景。",
+        "palate": "甘いが軽いアタック、甘さはよく統合されており爽やか。軽いから中程度のボディ。甘いアーモンド、ブドウ、柔らかいハチミツ、柑橘類のタッチの風味。爽やかさを提供し、くどさを避ける酸味。中程度のフィニッシュ、清潔で心地よい、白い果実とアーモンドの余韻。"
+      },
+      "pairings": {
+        "dishes": [
+          "フレッシュフルーツ(メロン、ブドウ、梨)",
+          "フルーツサラダ",
+          "クリーム入りフルーツタルト",
+          "レモンスポンジケーキ",
+          "ハチミツ入りフレッシュチーズ",
+          "リンゴ添えフォアグラ",
+          "山羊チーズとクルミのエンダイブサラダ",
+          "フルーツシャーベット",
+          "フレッシュフルーツクレープ",
+          "柔らかいナッツのアペリティフ"
+        ],
+        "cuisineTechniques": [
+          "軽いフルーツデザート",
+          "爽やかなアペリティフ",
+          "ミックスドリンクとカクテル",
+          "ペールクリームスプリッツ",
+          "フレッシュチーズとのペアリング",
+          "柑橘類の調理"
+        ],
+        "ingredients": [
+          "季節のフレッシュフルーツ",
+          "フレッシュでクリーミーなチーズ",
+          "柔らかいハチミツ",
+          "フレッシュアーモンド",
+          "柑橘類",
+          "クリームとカスタード",
+          "スポンジケーキと軽い生地"
+        ]
+      },
+      "serviceNotes": "非常に冷やして提供:6〜8°C、フィノのように。白ワイングラスまたはカタビノス。生物学的熟成ベースのため、開栓後はクリームほど安定していない:冷蔵で1〜2週間以内に消費。甘いアペリティフまたは軽いフルーツデザートと一緒に優れている。ミクソロジーで非常によく機能:スプリッツのベース、トニックとのミックスなど。濃いワインの強度なしに甘さを求める顧客に最適。"
     }
   },
   
@@ -88,13 +382,15 @@
   
   "meta": {
     "createdAt": "2026-08-28T12:00:00Z",
-    "updatedAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-29T12:00:00Z",
     "verifiedAt": "2026-08-28T12:00:00Z",
     "verificationSources": [
       "https://www.sherry.wine/es/sherry/types/pale-cream",
       "Consejo Regulador DO Jerez-Xérès-Sherry"
     ],
-    "status": "verified"
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
   },
   
   "relations": {

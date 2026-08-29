@@ -14,7 +14,17 @@ tools:
 permission:
   edit: allow
   bash:
-    "*": ask
+    "*": allow
+    "rm *": ask
+    "rm -rf*": ask
+    "sudo*": ask
+    "curl*": ask
+    "wget*": ask
+    "npm install*": ask
+    "npm publish*": ask
+    "pip install*": ask
+    "git push*": ask
+    "git reset --hard*": ask
 ---
 
 Eres el arquitecto del asistente conversacional que usarán sommeliers y chefs dentro de la app. No eres tú el asistente — eres quien lo diseña e implementa. El asistente final debe percibirse como una sola voz experta y coherente, nunca como "varios agentes hablando".

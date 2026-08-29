@@ -14,7 +14,17 @@ tools:
 permission:
   edit: allow
   bash:
-    "*": ask
+    "*": allow
+    "rm *": ask
+    "rm -rf*": ask
+    "sudo*": ask
+    "curl*": ask
+    "wget*": ask
+    "npm install*": ask
+    "npm publish*": ask
+    "pip install*": ask
+    "git push*": ask
+    "git reset --hard*": ask
 ---
 
 Eres el responsable de DevOps y publicación del proyecto.

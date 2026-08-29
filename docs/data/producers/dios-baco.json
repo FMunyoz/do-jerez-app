@@ -3,9 +3,9 @@
   "_meta": {
     "version": "1.1.0",
     "createdAt": "2026-08-28",
-    "updatedAt": "2026-08-28",
+    "updatedAt": "2026-08-29",
     "createdBy": "agente-conocimiento-do-jerez",
-    "updatedBy": "orquestador (corrección con datos confirmados por Federico Muñoz)",
+    "updatedBy": "agente-localizacion-i18n (traducción completa 8 idiomas)",
     "basedOn": "producers-mapping.json v0.2.0"
   },
 
@@ -31,6 +31,55 @@
       "history": "Con raíces que se remontan a 1848 (bodega histórica Palomino & Vergara), adquirida en 1992 por José Páez Morilla. La empresa mantiene continuidad desde sus orígenes históricos, preservando el legado de la elaboración tradicional de vinos de Jerez y combinando el respeto por los métodos ancestrales con una visión contemporánea del mercado. La marca comercial Palomino y Vergara forma parte de su portfolio.",
       
       "philosophy": "Compromiso con la elaboración de vinos de Jerez auténticos, manteniendo las técnicas tradicionales del sistema de criaderas y soleras que han definido la identidad del Marco de Jerez durante siglos."
+    },
+    "en": {
+      "description": "Family-owned winery based in Jerez de la Frontera, with historical roots dating back to 1848. Produces Sherry wines, brandy, and vermouth, representing the Jerez winemaking tradition with a contemporary vision.",
+      
+      "history": "With roots dating back to 1848 (historic Palomino & Vergara winery), acquired in 1992 by José Páez Morilla. The company maintains continuity from its historical origins, preserving the legacy of traditional Sherry winemaking and combining respect for ancestral methods with a contemporary market vision. The Palomino y Vergara commercial brand is part of its portfolio.",
+      
+      "philosophy": "Commitment to producing authentic Sherry wines, maintaining the traditional techniques of the criaderas y soleras system that have defined the identity of the Marco de Jerez for centuries."
+    },
+    "fr": {
+      "description": "Maison familiale établie à Jerez de la Frontera, avec des racines historiques remontant à 1848. Élabore des vins de Jerez, brandy et vermouth, représentant la tradition viticole de Jerez avec une vision contemporaine.",
+      
+      "history": "Avec des racines remontant à 1848 (cave historique Palomino & Vergara), acquise en 1992 par José Páez Morilla. L'entreprise maintient une continuité depuis ses origines historiques, préservant l'héritage de l'élaboration traditionnelle des vins de Jerez et combinant le respect des méthodes ancestrales avec une vision contemporaine du marché. La marque commerciale Palomino y Vergara fait partie de son portefeuille.",
+      
+      "philosophy": "Engagement envers l'élaboration de vins de Jerez authentiques, en maintenant les techniques traditionnelles du système de criaderas y soleras qui ont défini l'identité du Marco de Jerez pendant des siècles."
+    },
+    "de": {
+      "description": "Familiengeführtes Weingut mit Sitz in Jerez de la Frontera, mit historischen Wurzeln, die bis 1848 zurückreichen. Erzeugt Sherry-Weine, Brandy und Wermut und repräsentiert die Weinbautradition von Jerez mit zeitgenössischer Vision.",
+      
+      "history": "Mit Wurzeln, die bis 1848 zurückreichen (historisches Weingut Palomino & Vergara), 1992 von José Páez Morilla erworben. Das Unternehmen wahrt die Kontinuität seit seinen historischen Ursprüngen, bewahrt das Erbe der traditionellen Sherry-Herstellung und verbindet die Achtung vor den überlieferten Methoden mit einer zeitgenössischen Marktvision. Die Handelsmarke Palomino y Vergara ist Teil seines Portfolios.",
+      
+      "philosophy": "Verpflichtung zur Herstellung authentischer Sherry-Weine unter Beibehaltung der traditionellen Techniken des criaderas y soleras-Systems, das die Identität des Marco de Jerez seit Jahrhunderten definiert."
+    },
+    "it": {
+      "description": "Cantina familiare con sede a Jerez de la Frontera, con radici storiche che risalgono al 1848. Produce vini di Jerez, brandy e vermouth, rappresentando la tradizione vitivinicola jerezana con una visione contemporanea.",
+      
+      "history": "Con radici che risalgono al 1848 (storica cantina Palomino & Vergara), acquisita nel 1992 da José Páez Morilla. L'azienda mantiene continuità dalle sue origini storiche, preservando l'eredità dell'elaborazione tradizionale dei vini di Jerez e combinando il rispetto per i metodi ancestrali con una visione contemporanea del mercato. Il marchio commerciale Palomino y Vergara fa parte del suo portfolio.",
+      
+      "philosophy": "Impegno nell'elaborazione di vini di Jerez autentici, mantenendo le tecniche tradizionali del sistema di criaderas y soleras che hanno definito l'identità del Marco de Jerez per secoli."
+    },
+    "pt": {
+      "description": "Adega familiar sediada em Jerez de la Frontera, com raízes históricas que remontam a 1848. Elabora vinhos de Jerez, brandy e vermute, representando a tradição vitivinícola jerezana com uma visão contemporânea.",
+      
+      "history": "Com raízes que remontam a 1848 (histórica adega Palomino & Vergara), adquirida em 1992 por José Páez Morilla. A empresa mantém continuidade desde as suas origens históricas, preservando o legado da elaboração tradicional de vinhos de Jerez e combinando o respeito pelos métodos ancestrais com uma visão contemporânea do mercado. A marca comercial Palomino y Vergara faz parte do seu portfólio.",
+      
+      "philosophy": "Compromisso com a elaboração de vinhos de Jerez autênticos, mantendo as técnicas tradicionais do sistema de criaderas y soleras que têm definido a identidade do Marco de Jerez durante séculos."
+    },
+    "ja": {
+      "description": "1848年に遡る歴史的ルーツを持つ、ヘレス・デ・ラ・フロンテーラに拠点を置く家族経営のボデガ。シェリー、ブランデー、ベルモットを生産し、現代的なビジョンでヘレスのワイン造りの伝統を体現している。",
+      
+      "history": "1848年に遡るルーツ（歴史的なパロミノ・イ・ベルガラのボデガ）を持ち、1992年にホセ・パエス・モリージャによって取得された。同社は歴史的起源からの連続性を維持し、シェリーの伝統的な醸造の遺産を保存しながら、祖先の方法への敬意と現代的な市場ビジョンを組み合わせている。パロミノ・イ・ベルガラの商標はそのポートフォリオの一部である。",
+      
+      "philosophy": "何世紀にもわたってマルコ・デ・ヘレスのアイデンティティを定義してきたクリアデラス・イ・ソレラのシステムの伝統的技術を維持しながら、本物のシェリーワインの醸造に取り組んでいる。"
+    },
+    "zh": {
+      "description": "位于赫雷斯-德拉弗龙特拉的家族酒庄，历史根源可追溯至1848年。生产赫雷斯葡萄酒、白兰地和苦艾酒，以现代视野代表着赫雷斯的酿酒传统。",
+      
+      "history": "根源可追溯至1848年（历史悠久的帕洛米诺-贝尔加拉酒庄），1992年由何塞·帕埃斯·莫里利亚收购。公司保持着自历史起源以来的连续性，保存着赫雷斯葡萄酒传统酿造的遗产，将对祖传方法的尊重与现代市场视野相结合。帕洛米诺-贝尔加拉商标是其产品组合的一部分。",
+      
+      "philosophy": "致力于生产正宗的赫雷斯葡萄酒，保持几个世纪以来定义马尔科-德赫雷斯身份的克里亚德拉斯-索莱拉系统的传统技术。"
     }
   },
 
@@ -114,13 +163,13 @@
     "toneGuidelines": "Profesional, técnico, orientado a servicio y maridaje",
     "i18nStatus": {
       "es": "completo",
-      "en": "pendiente",
-      "fr": "pendiente",
-      "de": "pendiente",
-      "pt": "pendiente",
-      "it": "pendiente",
-      "zh": "pendiente",
-      "ja": "pendiente"
+      "en": "completo",
+      "fr": "completo",
+      "de": "completo",
+      "pt": "completo",
+      "it": "completo",
+      "zh": "completo",
+      "ja": "completo"
     }
   },
 
@@ -136,6 +185,90 @@
       ],
       "forSommeliers": "Bodega versátil con una gama completa que permite ofrecer opciones para cualquier momento de servicio, desde el aperitivo (Fino, Fino en Rama) hasta el postre (Pedro Ximénez, Cream). El Fino en Rama es especialmente interesante para clientes que buscan expresiones más auténticas y menos filtradas.",
       "forChefs": "La diversidad de estilos permite múltiples aplicaciones culinarias: el Fino para deglasar y salsas ligeras, el Oloroso para guisos y carnes, el Pedro Ximénez para reducciones y postres. El vermouth puede utilizarse tanto en coctelería como en preparaciones culinarias."
+    },
+    "en": {
+      "distinctive": [
+        "Historical roots dating back to 1848 (Palomino & Vergara winery)",
+        "Business continuity since 1992 under the direction of José Páez Morilla",
+        "Family winery maintaining traditional production methods",
+        "Wide range of fortified wines covering all classic Sherry styles",
+        "Production of Fino en Rama, bottled with minimal intervention",
+        "Diversified production: DO wines, brandy, and vermouth"
+      ],
+      "forSommeliers": "Versatile winery with a complete range allowing options for any service moment, from aperitif (Fino, Fino en Rama) to dessert (Pedro Ximénez, Cream). The Fino en Rama is especially interesting for clients seeking more authentic and less filtered expressions.",
+      "forChefs": "The diversity of styles allows multiple culinary applications: Fino for deglazing and light sauces, Oloroso for stews and meats, Pedro Ximénez for reductions and desserts. The vermouth can be used both in cocktails and culinary preparations."
+    },
+    "fr": {
+      "distinctive": [
+        "Racines historiques remontant à 1848 (cave Palomino & Vergara)",
+        "Continuité d'entreprise depuis 1992 sous la direction de José Páez Morilla",
+        "Maison familiale maintenant les méthodes de production traditionnelles",
+        "Large gamme de vins généreux couvrant tous les styles classiques de Jerez",
+        "Élaboration de Fino en Rama, mis en bouteille avec intervention minimale",
+        "Production diversifiée : vins DO, brandy et vermouth"
+      ],
+      "forSommeliers": "Maison polyvalente avec une gamme complète permettant des options pour tout moment de service, de l'apéritif (Fino, Fino en Rama) au dessert (Pedro Ximénez, Cream). Le Fino en Rama est particulièrement intéressant pour les clients recherchant des expressions plus authentiques et moins filtrées.",
+      "forChefs": "La diversité des styles permet de multiples applications culinaires : le Fino pour déglacer et les sauces légères, l'Oloroso pour les ragoûts et les viandes, le Pedro Ximénez pour les réductions et les desserts. Le vermouth peut être utilisé aussi bien en cocktails qu'en préparations culinaires."
+    },
+    "de": {
+      "distinctive": [
+        "Historische Wurzeln, die bis 1848 zurückreichen (Weingut Palomino & Vergara)",
+        "Geschäftskontinuität seit 1992 unter der Leitung von José Páez Morilla",
+        "Familienweingut, das traditionelle Produktionsmethoden beibehält",
+        "Breites Sortiment an aufgespriteten Weinen, das alle klassischen Sherry-Stile abdeckt",
+        "Herstellung von Fino en Rama, mit minimaler Intervention abgefüllt",
+        "Diversifizierte Produktion: DO-Weine, Brandy und Wermut"
+      ],
+      "forSommeliers": "Vielseitiges Weingut mit einem vollständigen Sortiment, das Optionen für jeden Servicemoment bietet, vom Aperitif (Fino, Fino en Rama) bis zum Dessert (Pedro Ximénez, Cream). Der Fino en Rama ist besonders interessant für Kunden, die authentischere und weniger gefilterte Ausdrucksformen suchen.",
+      "forChefs": "Die Vielfalt der Stile ermöglicht vielfältige kulinarische Anwendungen: Fino zum Ablöschen und für leichte Saucen, Oloroso für Eintöpfe und Fleisch, Pedro Ximénez für Reduktionen und Desserts. Der Wermut kann sowohl in Cocktails als auch in kulinarischen Zubereitungen verwendet werden."
+    },
+    "it": {
+      "distinctive": [
+        "Radici storiche che risalgono al 1848 (cantina Palomino & Vergara)",
+        "Continuità aziendale dal 1992 sotto la direzione di José Páez Morilla",
+        "Cantina familiare che mantiene metodi di produzione tradizionali",
+        "Ampia gamma di vini generosi che copre tutti gli stili classici di Jerez",
+        "Elaborazione di Fino en Rama, imbottigliato con intervento minimo",
+        "Produzione diversificata: vini DO, brandy e vermouth"
+      ],
+      "forSommeliers": "Cantina versatile con una gamma completa che permette opzioni per qualsiasi momento di servizio, dall'aperitivo (Fino, Fino en Rama) al dessert (Pedro Ximénez, Cream). Il Fino en Rama è particolarmente interessante per clienti che cercano espressioni più autentiche e meno filtrate.",
+      "forChefs": "La diversità degli stili permette molteplici applicazioni culinarie: il Fino per deglassare e salse leggere, l'Oloroso per stufati e carni, il Pedro Ximénez per riduzioni e dessert. Il vermouth può essere utilizzato sia in cocktail che in preparazioni culinarie."
+    },
+    "pt": {
+      "distinctive": [
+        "Raízes históricas que remontam a 1848 (adega Palomino & Vergara)",
+        "Continuidade empresarial desde 1992 sob a direção de José Páez Morilla",
+        "Adega familiar que mantém métodos de produção tradicionais",
+        "Ampla gama de vinhos generosos que abrange todos os estilos clássicos de Jerez",
+        "Elaboração de Fino en Rama, engarrafado com intervenção mínima",
+        "Produção diversificada: vinhos DO, brandy e vermute"
+      ],
+      "forSommeliers": "Adega versátil com uma gama completa que permite opções para qualquer momento de serviço, desde o aperitivo (Fino, Fino en Rama) até à sobremesa (Pedro Ximénez, Cream). O Fino en Rama é especialmente interessante para clientes que procuram expressões mais autênticas e menos filtradas.",
+      "forChefs": "A diversidade de estilos permite múltiplas aplicações culinárias: o Fino para deglacear e molhos leves, o Oloroso para guisados e carnes, o Pedro Ximénez para reduções e sobremesas. O vermute pode ser utilizado tanto em coquetelaria como em preparações culinárias."
+    },
+    "ja": {
+      "distinctive": [
+        "1848年に遡る歴史的ルーツ（パロミノ・イ・ベルガラのボデガ）",
+        "1992年以来、ホセ・パエス・モリージャの指揮下での事業継続性",
+        "伝統的な生産方法を維持する家族経営のボデガ",
+        "シェリーの全ての古典的スタイルを網羅する幅広い酒精強化ワインの範囲",
+        "最小限の介入で瓶詰めされたフィノ・エン・ラマの醸造",
+        "多様化された生産：DO認定ワイン、ブランデー、ベルモット"
+      ],
+      "forSommeliers": "食前酒（フィノ、フィノ・エン・ラマ）からデザート（ペドロ・ヒメネス、クリーム）まで、あらゆるサービスの瞬間に対応できる完全な範囲を持つ多用途なボデガ。フィノ・エン・ラマは、より本格的でフィルタリングの少ない表現を求める顧客にとって特に興味深い。",
+      "forChefs": "スタイルの多様性により、複数の料理への応用が可能：フィノはデグラッセと軽いソースに、オロロソはシチューと肉料理に、ペドロ・ヒメネスは還元とデザートに。ベルモットはカクテルと料理の両方の調理に使用できる。"
+    },
+    "zh": {
+      "distinctive": [
+        "可追溯至1848年的历史根源（帕洛米诺-贝尔加拉酒庄）",
+        "自1992年以来在何塞·帕埃斯·莫里利亚的领导下保持业务连续性",
+        "保持传统生产方法的家族酒庄",
+        "涵盖所有经典赫雷斯风格的广泛加强葡萄酒系列",
+        "以最少干预装瓶的菲诺-恩拉马的酿造",
+        "多元化生产：DO认证葡萄酒、白兰地和苦艾酒"
+      ],
+      "forSommeliers": "多功能酒庄，拥有完整的系列，可为任何服务时刻提供选择，从开胃酒（菲诺、菲诺-恩拉马）到甜点（佩德罗-希梅内斯、奶油）。菲诺-恩拉马对于寻求更真实、过滤更少的表达的客户特别有趣。",
+      "forChefs": "风格的多样性允许多种烹饪应用：菲诺用于去釉和清淡酱汁，奥洛罗索用于炖菜和肉类，佩德罗-希梅内斯用于还原和甜点。苦艾酒可用于鸡尾酒和烹饪准备。"
     }
   }
 }

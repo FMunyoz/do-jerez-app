@@ -23,16 +23,16 @@
       },
       "pairings": {
         "dishes": [
-          "[EDITORIAL] Vinos de meditación absoluta: el maridaje es la contemplación",
+          "Vinos de meditación absoluta: el maridaje es la contemplación",
           "Quesos azules centenarios de máxima expresión",
           "Foie gras de excepcional calidad, solo",
           "Chocolate negro de origen único (85%+)",
           "Habanos de colección (maridaje tradicional de sobremesa)",
-          "[EDITORIAL] En alta cocina: gotas como firma del chef",
+          "Uso excepcional en alta cocina: gotas como firma del chef",
           "Jamón ibérico de bellota de reserva excepcional (solo VORS secos)"
         ],
         "cuisineTechniques": [
-          "[EDITORIAL] Uso excepcional y reverencial en alta cocina",
+          "Uso excepcional y reverencial en alta cocina",
           "Gotas de acabado en platos de autor",
           "Maridaje de cierre en menús degustación de élite",
           "Contemplación gastronómica pura"
@@ -46,6 +46,251 @@
         ]
       },
       "serviceNotes": "Servir a temperatura ambiente: 18-20°C para los secos, 16-18°C para el Pedro Ximénez VORS. Copa amplia tipo Borgoña grande o copa de coñac de calidad. Servir cantidades mínimas (20-30 ml): son vinos de contemplación reverencial. Dejar airear en copa al menos 10-15 minutos antes de la primera cata; el vino seguirá evolucionando durante horas. Absolutamente estables: pueden conservarse décadas tras la apertura. Precio muy elevado, justificado por ser tesoros irreemplazables. Tratar con el respeto debido a una obra de arte enológica."
+    },
+    "en": {
+      "name": "VORS (Vinum Optimum Rare Signatum)",
+      "shortDescription": "The highest distinction of Sherry wines: over 30 years of certified average age. Oenological treasures of unparalleled complexity. Only Amontillado, Oloroso, Palo Cortado and Pedro Ximénez.",
+      "fullDescription": "VORS (Vinum Optimum Rare Signatum, or 'Very Old Rare Sherry') represents the absolute pinnacle of the Marco de Jerez quality pyramid. This designation, certified by the Regulatory Council through rigorous scientific (carbon-14) and documentary analyses, guarantees an average age exceeding 30 years in the criaderas and soleras system. Only four wine types can bear this distinction: Amontillado, Oloroso, Palo Cortado and Pedro Ximénez. VORS are authentic oenological treasures, the result of decades of patient aging in the Sherry wine cathedrals. They are wines of practically infinite complexity, where time has distilled the essence of terroir, grape and the know-how of generations of cellar masters. Many VORS soleras have over a century of history, with wine fractions dating from remote eras. They are, without exaggeration, liquid history.",
+      "tastingNotes": {
+        "appearance": "Extreme concentration visible in all types. Amontillado VORS: deep dark amber with greenish rims of noble oxidation. Oloroso VORS: intense mahogany to ebony with coppery reflections. Palo Cortado VORS: brilliant mahogany with extraordinary depth. Pedro Ximénez VORS: absolute black, opaque, with iodine rims. Extremely dense, almost oily tears that descend with extreme slowness.",
+        "nose": "Impossible to describe completely: each glass reveals new nuances for hours. Complexity that transcends conventional aromatic categories. Common notes: ancient wood, library leather, collection tobacco, centennial spices, church wax, incense, noble resins, fossilized nuts. Aromas that evoke the passage of time itself. Each type maintains its identity but elevated to an almost metaphysical plane.",
+        "palate": "Sensory experience that transcends conventional tasting. Extreme concentration but with perfect balance achieved through decades of evolution. Textures ranging from the finest silk to the deepest unctuousness. Flavors that unfold in successive waves, revealing layers of complexity for minutes. Practically eternal finish: persistence can exceed 10 minutes, with aftertaste constantly evolving. Sensation of drinking condensed time."
+      },
+      "pairings": {
+        "dishes": [
+          "Absolute meditation wines: pairing is contemplation",
+          "Centennial blue cheeses of maximum expression",
+          "Foie gras of exceptional quality, alone",
+          "Single-origin dark chocolate (85%+)",
+          "Collection Habanos (traditional after-dinner pairing)",
+          "Exceptional use in haute cuisine: drops as chef's signature",
+          "Exceptional reserve acorn-fed Iberian ham (only dry VORS)"
+        ],
+        "cuisineTechniques": [
+          "Exceptional and reverential use in haute cuisine",
+          "Finishing drops on signature dishes",
+          "Closing pairing in elite tasting menus",
+          "Pure gastronomic contemplation"
+        ],
+        "ingredients": [
+          "Only ingredients of exceptional quality and extreme maturation",
+          "Long-aged blue cheeses",
+          "Highest quality foie gras",
+          "Single-origin dark chocolate",
+          "Gastronomic luxury products"
+        ]
+      },
+      "serviceNotes": "Serve at room temperature: 18-20°C for dry wines, 16-18°C for Pedro Ximénez VORS. Large Burgundy-type glass or quality cognac glass. Serve minimal quantities (20-30 ml): these are wines of reverential contemplation. Let aerate in glass at least 10-15 minutes before first tasting; wine will continue evolving for hours. Absolutely stable: can be kept for decades after opening. Very high price, justified by being irreplaceable treasures. Treat with the respect due to an oenological work of art."
+    },
+    "fr": {
+      "name": "VORS (Vinum Optimum Rare Signatum)",
+      "shortDescription": "La plus haute distinction des vins de Jerez : plus de 30 ans d'âge moyen certifié. Trésors œnologiques de complexité inégalée. Seulement Amontillado, Oloroso, Palo Cortado et Pedro Ximénez.",
+      "fullDescription": "VORS (Vinum Optimum Rare Signatum, ou 'Very Old Rare Sherry') représente le sommet absolu de la pyramide de qualité du Marco de Jerez. Cette mention, certifiée par le Conseil Régulateur au moyen d'analyses scientifiques (carbone-14) et documentaires rigoureuses, garantit un âge moyen supérieur à 30 ans dans le système de criaderas et soleras. Seuls quatre types de vin peuvent arborer cette distinction : Amontillado, Oloroso, Palo Cortado et Pedro Ximénez. Les VORS sont d'authentiques trésors œnologiques, résultat de décennies d'élevage patient dans les cathédrales du vin de Jerez. Ce sont des vins d'une complexité pratiquement infinie, où le temps a distillé l'essence du terroir, du raisin et du savoir-faire de générations de maîtres de chai. De nombreuses soleras VORS ont plus d'un siècle d'histoire, avec des fractions de vin datant d'époques lointaines. Ce sont, sans exagération, de l'histoire liquide.",
+      "tastingNotes": {
+        "appearance": "Concentration extrême visible dans tous les types. Amontillado VORS : ambre foncé profond avec bords verdâtres d'oxydation noble. Oloroso VORS : acajou intense à ébène avec reflets cuivrés. Palo Cortado VORS : acajou brillant avec profondeur extraordinaire. Pedro Ximénez VORS : noir absolu, opaque, avec bords iodés. Larmes extrêmement denses, presque huileuses, qui descendent avec une extrême lenteur.",
+        "nose": "Impossible à décrire complètement : chaque verre révèle de nouvelles nuances pendant des heures. Complexité qui transcende les catégories aromatiques conventionnelles. Notes communes : bois ancien, cuir de bibliothèque, tabac de collection, épices centenaires, cire d'église, encens, résines nobles, fruits secs fossilisés. Arômes qui évoquent le passage du temps lui-même. Chaque type maintient son identité mais élevée à un plan presque métaphysique.",
+        "palate": "Expérience sensorielle qui transcende la dégustation conventionnelle. Concentration extrême mais avec équilibre parfait obtenu par des décennies d'évolution. Textures allant de la soie la plus fine à l'onctuosité la plus profonde. Saveurs qui se déploient en vagues successives, révélant des couches de complexité pendant des minutes. Finale pratiquement éternelle : la persistance peut dépasser 10 minutes, avec rétro-olfaction évoluant constamment. Sensation de boire du temps condensé."
+      },
+      "pairings": {
+        "dishes": [
+          "Vins de méditation absolue : l'accord est la contemplation",
+          "Fromages bleus centenaires de maximum expression",
+          "Foie gras de qualité exceptionnelle, seul",
+          "Chocolat noir d'origine unique (85%+)",
+          "Habanos de collection (accord traditionnel d'après-repas)",
+          "Usage exceptionnel en haute cuisine : gouttes comme signature du chef",
+          "Jambon ibérique de bellota de réserve exceptionnelle (seulement VORS secs)"
+        ],
+        "cuisineTechniques": [
+          "Usage exceptionnel et révérenciel en haute cuisine",
+          "Gouttes de finition sur plats d'auteur",
+          "Accord de clôture dans menus dégustation d'élite",
+          "Contemplation gastronomique pure"
+        ],
+        "ingredients": [
+          "Seulement ingrédients de qualité exceptionnelle et maturation extrême",
+          "Fromages bleus de longue maturation",
+          "Foie gras de qualité maximale",
+          "Chocolat noir d'origine",
+          "Produits de luxe gastronomique"
+        ]
+      },
+      "serviceNotes": "Servir à température ambiante : 18-20°C pour les secs, 16-18°C pour le Pedro Ximénez VORS. Grand verre type Bourgogne ou verre à cognac de qualité. Servir des quantités minimales (20-30 ml) : ce sont des vins de contemplation révérencielle. Laisser aérer dans le verre au moins 10-15 minutes avant la première dégustation ; le vin continuera d'évoluer pendant des heures. Absolument stables : peuvent se conserver des décennies après ouverture. Prix très élevé, justifié par être des trésors irremplaçables. Traiter avec le respect dû à une œuvre d'art œnologique."
+    },
+    "de": {
+      "name": "VORS (Vinum Optimum Rare Signatum)",
+      "shortDescription": "Die höchste Auszeichnung der Sherry-Weine: über 30 Jahre zertifiziertes Durchschnittsalter. Önologische Schätze von unvergleichlicher Komplexität. Nur Amontillado, Oloroso, Palo Cortado und Pedro Ximénez.",
+      "fullDescription": "VORS (Vinum Optimum Rare Signatum, oder 'Very Old Rare Sherry') repräsentiert die absolute Spitze der Qualitätspyramide des Marco de Jerez. Diese Bezeichnung, vom Regulierungsrat durch rigorose wissenschaftliche (Kohlenstoff-14) und dokumentarische Analysen zertifiziert, garantiert ein Durchschnittsalter von über 30 Jahren im Criaderas- und Soleras-System. Nur vier Weintypen können diese Auszeichnung tragen: Amontillado, Oloroso, Palo Cortado und Pedro Ximénez. VORS sind authentische önologische Schätze, das Ergebnis jahrzehntelanger geduldiger Reifung in den Sherry-Wein-Kathedralen. Sie sind Weine von praktisch unendlicher Komplexität, wo die Zeit die Essenz von Terroir, Traube und dem Know-how von Generationen von Kellermeistern destilliert hat. Viele VORS-Soleras haben über ein Jahrhundert Geschichte, mit Weinfraktionen aus fernen Epochen. Sie sind, ohne Übertreibung, flüssige Geschichte.",
+      "tastingNotes": {
+        "appearance": "Extreme Konzentration sichtbar in allen Typen. Amontillado VORS: tiefes dunkles Bernstein mit grünlichen Rändern edler Oxidation. Oloroso VORS: intensives Mahagoni bis Ebenholz mit kupferfarbenen Reflexen. Palo Cortado VORS: brillantes Mahagoni mit außergewöhnlicher Tiefe. Pedro Ximénez VORS: absolutes Schwarz, undurchsichtig, mit Jodrändern. Extrem dichte, fast ölige Tränen, die mit extremer Langsamkeit herabfließen.",
+        "nose": "Unmöglich vollständig zu beschreiben: jedes Glas offenbart stundenlang neue Nuancen. Komplexität, die konventionelle aromatische Kategorien transzendiert. Gemeinsame Noten: altes Holz, Bibliotheksleder, Sammlungstabak, jahrhundertealte Gewürze, Kirchenwachs, Weihrauch, edle Harze, fossilisierte Nüsse. Aromen, die den Lauf der Zeit selbst heraufbeschwören. Jeder Typ behält seine Identität bei, aber auf eine fast metaphysische Ebene erhoben.",
+        "palate": "Sensorisches Erlebnis, das die konventionelle Verkostung transzendiert. Extreme Konzentration, aber mit perfekter Balance, die durch Jahrzehnte der Evolution erreicht wurde. Texturen von feinster Seide bis tiefster Geschmeidigkeit. Geschmäcker, die sich in aufeinanderfolgenden Wellen entfalten und minutenlang Schichten von Komplexität offenbaren. Praktisch ewiger Abgang: Persistenz kann 10 Minuten überschreiten, mit sich ständig entwickelndem Nachgeschmack. Gefühl, kondensierte Zeit zu trinken."
+      },
+      "pairings": {
+        "dishes": [
+          "Absolute Meditationsweine: Paarung ist Kontemplation",
+          "Jahrhundertealte Blauschimmelkäse maximaler Ausdruck",
+          "Foie gras außergewöhnlicher Qualität, allein",
+          "Single-Origin dunkle Schokolade (85%+)",
+          "Sammlungs-Habanos (traditionelle After-Dinner-Paarung)",
+          "Außergewöhnliche Verwendung in Haute Cuisine: Tropfen als Signatur des Chefs",
+          "Außergewöhnliche Reserve Eichelmast-Iberico-Schinken (nur trockene VORS)"
+        ],
+        "cuisineTechniques": [
+          "Außergewöhnliche und ehrfürchtige Verwendung in Haute Cuisine",
+          "Finishing-Tropfen auf Signature-Gerichten",
+          "Abschluss-Paarung in Elite-Verkostungsmenüs",
+          "Reine gastronomische Kontemplation"
+        ],
+        "ingredients": [
+          "Nur Zutaten außergewöhnlicher Qualität und extremer Reifung",
+          "Lang gereifte Blauschimmelkäse",
+          "Foie gras höchster Qualität",
+          "Single-Origin dunkle Schokolade",
+          "Gastronomische Luxusprodukte"
+        ]
+      },
+      "serviceNotes": "Bei Raumtemperatur servieren: 18-20°C für trockene Weine, 16-18°C für Pedro Ximénez VORS. Großes Burgunder-Glas oder hochwertiges Cognacglas. Minimale Mengen servieren (20-30 ml): Dies sind Weine ehrfürchtiger Kontemplation. Mindestens 10-15 Minuten im Glas belüften lassen vor der ersten Verkostung; Wein wird stundenlang weiter evolvieren. Absolut stabil: können Jahrzehnte nach dem Öffnen aufbewahrt werden. Sehr hoher Preis, gerechtfertigt durch unersetzliche Schätze. Mit dem Respekt behandeln, der einem önologischen Kunstwerk gebührt."
+    },
+    "pt": {
+      "name": "VORS (Vinum Optimum Rare Signatum)",
+      "shortDescription": "A máxima distinção dos vinhos de Jerez: mais de 30 anos de idade média certificada. Tesouros enológicos de complexidade inigualável. Apenas Amontillado, Oloroso, Palo Cortado e Pedro Ximénez.",
+      "fullDescription": "VORS (Vinum Optimum Rare Signatum, ou 'Very Old Rare Sherry') representa o cume absoluto da pirâmide de qualidade do Marco de Jerez. Esta menção, certificada pelo Conselho Regulador mediante rigorosas análises científicas (carbono-14) e documentais, garante uma idade média superior a 30 anos no sistema de criaderas e soleras. Apenas quatro tipos de vinho podem ostentar esta distinção: Amontillado, Oloroso, Palo Cortado e Pedro Ximénez. Os VORS são autênticos tesouros enológicos, resultado de décadas de paciente criação nas catedrais do vinho jerezano. São vinhos de uma complexidade praticamente infinita, onde o tempo destilou a essência do terroir, da uva e do saber fazer de gerações de capatazes. Muitas soleras VORS têm mais de um século de história, com frações de vinho que datam de épocas remotas. São, sem exagero, história líquida.",
+      "tastingNotes": {
+        "appearance": "Concentração extrema visível em todos os tipos. Amontillado VORS: âmbar escuro profundo com rebordos esverdeados de oxidação nobre. Oloroso VORS: mogno intenso a ébano com reflexos acobreados. Palo Cortado VORS: mogno brilhante com extraordinária profundidade. Pedro Ximénez VORS: negro absoluto, opaco, com rebordos iodados. Lágrimas densíssimas, quase oleosas, que descem com extrema lentidão.",
+        "nose": "Impossível de descrever completamente: cada copo revela novos matizes durante horas. Complexidade que transcende as categorias aromáticas convencionais. Notas comuns: madeira antiga, couro de biblioteca, tabaco de coleção, especiarias centenárias, cera de igreja, incenso, resinas nobres, frutos secos fossilizados. Aromas que evocam a passagem do tempo mesmo. Cada tipo mantém a sua identidade mas elevada a um plano quase metafísico.",
+        "palate": "Experiência sensorial que transcende a prova convencional. Concentração extrema mas com equilíbrio perfeito conseguido por décadas de evolução. Texturas que vão desde a seda mais fina até à untuosidade mais profunda. Sabores que se desdobram em ondas sucessivas, revelando camadas de complexidade durante minutos. Final praticamente eterno: a persistência pode superar os 10 minutos, com o retrogosto evoluindo constantemente. Sensação de estar a beber tempo condensado."
+      },
+      "pairings": {
+        "dishes": [
+          "Vinhos de meditação absoluta: a harmonização é a contemplação",
+          "Queijos azuis centenários de máxima expressão",
+          "Foie gras de qualidade excecional, só",
+          "Chocolate negro de origem única (85%+)",
+          "Habanos de coleção (harmonização tradicional de sobremesa)",
+          "Uso excecional em alta cozinha: gotas como assinatura do chef",
+          "Presunto ibérico de bolota de reserva excecional (só VORS secos)"
+        ],
+        "cuisineTechniques": [
+          "Uso excecional e reverencial em alta cozinha",
+          "Gotas de acabamento em pratos de autor",
+          "Harmonização de fecho em menus degustação de elite",
+          "Contemplação gastronómica pura"
+        ],
+        "ingredients": [
+          "Apenas ingredientes de qualidade excecional e maturação extrema",
+          "Queijos azuis de longa cura",
+          "Foie gras de máxima qualidade",
+          "Chocolate negro de origem",
+          "Produtos de luxo gastronómico"
+        ]
+      },
+      "serviceNotes": "Servir à temperatura ambiente: 18-20°C para os secos, 16-18°C para o Pedro Ximénez VORS. Copo amplo tipo Borgonha grande ou copo de conhaque de qualidade. Servir quantidades mínimas (20-30 ml): são vinhos de contemplação reverencial. Deixar arejar no copo pelo menos 10-15 minutos antes da primeira prova; o vinho continuará a evoluir durante horas. Absolutamente estáveis: podem conservar-se décadas após a abertura. Preço muito elevado, justificado por serem tesouros insubstituíveis. Tratar com o respeito devido a uma obra de arte enológica."
+    },
+    "it": {
+      "name": "VORS (Vinum Optimum Rare Signatum)",
+      "shortDescription": "La massima distinzione dei vini di Jerez: oltre 30 anni di età media certificata. Tesori enologici di complessità ineguagliabile. Solo Amontillado, Oloroso, Palo Cortado e Pedro Ximénez.",
+      "fullDescription": "VORS (Vinum Optimum Rare Signatum, o 'Very Old Rare Sherry') rappresenta il vertice assoluto della piramide di qualità del Marco de Jerez. Questa menzione, certificata dal Consiglio Regolatore mediante rigorose analisi scientifiche (carbonio-14) e documentali, garantisce un'età media superiore a 30 anni nel sistema di criaderas e soleras. Solo quattro tipi di vino possono fregiarsi di questa distinzione: Amontillado, Oloroso, Palo Cortado e Pedro Ximénez. I VORS sono autentici tesori enologici, risultato di decenni di paziente invecchiamento nelle cattedrali del vino di Jerez. Sono vini di una complessità praticamente infinita, dove il tempo ha distillato l'essenza del terroir, dell'uva e del sapere fare di generazioni di capimastri. Molte soleras VORS hanno oltre un secolo di storia, con frazioni di vino che datano da epoche remote. Sono, senza esagerazione, storia liquida.",
+      "tastingNotes": {
+        "appearance": "Concentrazione estrema visibile in tutti i tipi. Amontillado VORS: ambra scuro profondo con bordi verdognoli di ossidazione nobile. Oloroso VORS: mogano intenso a ebano con riflessi ramati. Palo Cortado VORS: mogano brillante con straordinaria profondità. Pedro Ximénez VORS: nero assoluto, opaco, con bordi iodati. Lacrime densissime, quasi oleose, che scendono con estrema lentezza.",
+        "nose": "Impossibile da descrivere completamente: ogni bicchiere rivela nuove sfumature per ore. Complessità che trascende le categorie aromatiche convenzionali. Note comuni: legno antico, cuoio di biblioteca, tabacco da collezione, spezie centenarie, cera di chiesa, incenso, resine nobili, frutta secca fossilizzata. Aromi che evocano il passaggio del tempo stesso. Ogni tipo mantiene la sua identità ma elevata a un piano quasi metafisico.",
+        "palate": "Esperienza sensoriale che trascende la degustazione convenzionale. Concentrazione estrema ma con equilibrio perfetto ottenuto da decenni di evoluzione. Texture che vanno dalla seta più fine all'untuosità più profonda. Sapori che si dispiegano in onde successive, rivelando strati di complessità per minuti. Finale praticamente eterno: la persistenza può superare i 10 minuti, con retrogusto in costante evoluzione. Sensazione di bere tempo condensato."
+      },
+      "pairings": {
+        "dishes": [
+          "Vini di meditazione assoluta: l'abbinamento è la contemplazione",
+          "Formaggi erborinati centenari di massima espressione",
+          "Foie gras di qualità eccezionale, da solo",
+          "Cioccolato fondente di origine unica (85%+)",
+          "Habanos da collezione (abbinamento tradizionale dopocena)",
+          "Uso eccezionale in alta cucina: gocce come firma dello chef",
+          "Prosciutto iberico di bellota di riserva eccezionale (solo VORS secchi)"
+        ],
+        "cuisineTechniques": [
+          "Uso eccezionale e reverenziale in alta cucina",
+          "Gocce di finitura su piatti d'autore",
+          "Abbinamento di chiusura in menu degustazione d'élite",
+          "Contemplazione gastronomica pura"
+        ],
+        "ingredients": [
+          "Solo ingredienti di qualità eccezionale e maturazione estrema",
+          "Formaggi erborinati di lunga stagionatura",
+          "Foie gras di massima qualità",
+          "Cioccolato fondente di origine",
+          "Prodotti di lusso gastronomico"
+        ]
+      },
+      "serviceNotes": "Servire a temperatura ambiente: 18-20°C per i secchi, 16-18°C per il Pedro Ximénez VORS. Bicchiere ampio tipo Borgogna grande o bicchiere da cognac di qualità. Servire quantità minime (20-30 ml): sono vini di contemplazione reverenziale. Lasciare aerare nel bicchiere almeno 10-15 minuti prima della prima degustazione; il vino continuerà a evolvere per ore. Assolutamente stabili: possono conservarsi decenni dopo l'apertura. Prezzo molto elevato, giustificato dall'essere tesori insostituibili. Trattare con il rispetto dovuto a un'opera d'arte enologica."
+    },
+    "zh": {
+      "name": "VORS (Vinum Optimum Rare Signatum)",
+      "shortDescription": "赫雷斯葡萄酒的最高荣誉:认证平均陈年超过30年。无与伦比复杂性的酿酒珍宝。仅Amontillado、Oloroso、Palo Cortado和Pedro Ximénez。",
+      "fullDescription": "VORS(Vinum Optimum Rare Signatum,或'Very Old Rare Sherry')代表了赫雷斯产区质量金字塔的绝对顶峰。这一标识由监管委员会通过严格的科学(碳14)和文件分析认证,保证在克里亚德拉斯和索莱拉系统中的平均陈年超过30年。只有四种葡萄酒类型可以获得这一荣誉:Amontillado、Oloroso、Palo Cortado和Pedro Ximénez。VORS是真正的酿酒珍宝,是在赫雷斯葡萄酒大教堂中数十年耐心陈酿的结果。它们是具有几乎无限复杂性的葡萄酒,时间已经蒸馏出风土、葡萄和几代酒窖大师技艺的精华。许多VORS索莱拉拥有超过一个世纪的历史,其中的葡萄酒部分可以追溯到遥远的时代。毫不夸张地说,它们是液体历史。",
+      "tastingNotes": {
+        "appearance": "所有类型都可见极端浓度。Amontillado VORS:深琥珀色,带有高贵氧化的绿色边缘。Oloroso VORS:强烈的红褐色至乌木色,带有铜色反光。Palo Cortado VORS:明亮的红褐色,具有非凡的深度。Pedro Ximénez VORS:绝对黑色,不透明,带有碘色边缘。极其浓密,几乎油状的酒泪,以极慢的速度下降。",
+        "nose": "无法完全描述:每个杯子都会在数小时内揭示新的细微差别。超越传统芳香类别的复杂性。常见香气:古老木材、图书馆皮革、收藏烟草、百年香料、教堂蜡、熏香、高贵树脂、化石坚果。唤起时间流逝本身的香气。每种类型都保持其身份,但提升到几乎形而上学的层面。",
+        "palate": "超越传统品鉴的感官体验。极端浓度,但通过数十年的演变实现了完美平衡。质地从最精细的丝绸到最深的丰满。风味以连续的波浪展开,在数分钟内揭示复杂性的层次。几乎永恒的余味:持久性可以超过10分钟,余韵不断演变。喝浓缩时间的感觉。"
+      },
+      "pairings": {
+        "dishes": [
+          "绝对冥想葡萄酒:搭配就是沉思",
+          "最高表达的百年蓝纹奶酪",
+          "卓越品质的鹅肝,单独享用",
+          "单一产地黑巧克力(85%+)",
+          "收藏哈瓦那雪茄(传统餐后搭配)",
+          "高级烹饪中的特殊用途:作为厨师签名的滴",
+          "卓越陈酿橡果喂养伊比利亚火腿(仅干型VORS)"
+        ],
+        "cuisineTechniques": [
+          "高级烹饪中的特殊和虔诚使用",
+          "特色菜肴上的收尾滴",
+          "精英品鉴菜单的收尾搭配",
+          "纯粹的美食沉思"
+        ],
+        "ingredients": [
+          "仅卓越品质和极端熟成的食材",
+          "长期熟成的蓝纹奶酪",
+          "最高品质鹅肝",
+          "单一产地黑巧克力",
+          "美食奢侈品"
+        ]
+      },
+      "serviceNotes": "在室温下供应:干型葡萄酒18-20°C,Pedro Ximénez VORS 16-18°C。大型勃艮第型杯或优质白兰地杯。供应最少量(20-30毫升):这些是虔诚沉思的葡萄酒。在首次品尝前至少在杯中通气10-15分钟;葡萄酒将继续演变数小时。绝对稳定:开瓶后可保存数十年。非常高的价格,因为是不可替代的珍宝而得到证明。以对待酿酒艺术品应有的尊重对待。"
+    },
+    "ja": {
+      "name": "VORS (Vinum Optimum Rare Signatum)",
+      "shortDescription": "ヘレスワインの最高の栄誉:認証された平均熟成年数30年以上。比類のない複雑さの醸造学的宝物。アモンティリャード、オロロソ、パロコルタド、ペドロ・ヒメネスのみ。",
+      "fullDescription": "VORS(Vinum Optimum Rare Signatum、または'Very Old Rare Sherry')は、ヘレス産区の品質ピラミッドの絶対的な頂点を表しています。この表示は、規制評議会によって厳格な科学的(炭素14)および文書分析を通じて認証され、クリアデラスとソレラシステムで平均30年以上の熟成を保証します。この栄誉を持つことができるのは、アモンティリャード、オロロソ、パロコルタド、ペドロ・ヒメネスの4種類のワインのみです。VORSは本物の醸造学的宝物であり、ヘレスワインの大聖堂で数十年の忍耐強い熟成の結果です。これらは実質的に無限の複雑さを持つワインであり、時間がテロワール、ブドウ、そして何世代ものセラーマスターのノウハウの本質を蒸留しました。多くのVORSソレラは1世紀以上の歴史を持ち、遠い時代からのワインの断片を含んでいます。誇張なしに、それらは液体の歴史です。",
+      "tastingNotes": {
+        "appearance": "すべてのタイプで極端な濃度が見られる。アモンティリャードVORS:高貴な酸化の緑がかった縁を持つ深い濃い琥珀色。オロロソVORS:銅色の反射を持つ強烈なマホガニーから黒檀色。パロコルタドVORS:並外れた深さを持つ輝くマホガニー。ペドロ・ヒメネスVORS:絶対的な黒、不透明、ヨード色の縁。極めて濃密で、ほぼ油状の涙が極めてゆっくりと下降する。",
+        "nose": "完全に説明することは不可能:各グラスは何時間も新しいニュアンスを明らかにします。従来の芳香カテゴリーを超越する複雑さ。共通の香り:古代の木材、図書館の革、コレクションタバコ、百年のスパイス、教会のワックス、お香、高貴な樹脂、化石化したナッツ。時間の経過そのものを呼び起こす香り。各タイプはそのアイデンティティを維持しますが、ほぼ形而上学的な平面に高められています。",
+        "palate": "従来の試飲を超越する感覚体験。極端な濃度だが、数十年の進化によって達成された完璧なバランス。最も細かい絹から最も深い豊満さまでの質感。連続した波で展開し、数分間複雑さの層を明らかにする風味。実質的に永遠のフィニッシュ:持続性は10分を超える可能性があり、余韻は絶えず進化します。凝縮された時間を飲んでいる感覚。"
+      },
+      "pairings": {
+        "dishes": [
+          "絶対的な瞑想ワイン:ペアリングは瞑想",
+          "最大表現の百年ブルーチーズ",
+          "卓越した品質のフォアグラ、単独で",
+          "シングルオリジンダークチョコレート(85%以上)",
+          "コレクションハバノス(伝統的な食後のペアリング)",
+          "オートキュイジーヌでの例外的な使用:シェフの署名としての滴",
+          "卓越したリザーブドングリ飼育イベリコハム(辛口VORSのみ)"
+        ],
+        "cuisineTechniques": [
+          "オートキュイジーヌでの例外的で敬虔な使用",
+          "シグネチャー料理の仕上げの滴",
+          "エリート試飲メニューのクロージングペアリング",
+          "純粋な美食的瞑想"
+        ],
+        "ingredients": [
+          "卓越した品質と極端な熟成の食材のみ",
+          "長期熟成ブルーチーズ",
+          "最高品質のフォアグラ",
+          "シングルオリジンダークチョコレート",
+          "美食的高級製品"
+        ]
+      },
+      "serviceNotes": "室温で提供:辛口ワインは18〜20°C、ペドロ・ヒメネスVORSは16〜18°C。大型ブルゴーニュタイプグラスまたは高品質コニャックグラス。最小量を提供(20〜30ml):これらは敬虔な瞑想のワインです。最初の試飲前にグラスで少なくとも10〜15分間通気させます;ワインは何時間も進化し続けます。絶対的に安定:開栓後何十年も保存可能。非常に高価格、かけがえのない宝物であることによって正当化されます。醸造学的芸術作品に相応しい敬意を持って扱ってください。"
     }
   },
   
@@ -80,13 +325,15 @@
   
   "meta": {
     "createdAt": "2026-08-28T12:00:00Z",
-    "updatedAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-29T12:00:00Z",
     "verifiedAt": "2026-08-28T12:00:00Z",
     "verificationSources": [
       "https://www.sherry.wine/es/sherry/special-categories",
       "Consejo Regulador DO Jerez-Xérès-Sherry"
     ],
-    "status": "verified"
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
   },
   
   "relations": {

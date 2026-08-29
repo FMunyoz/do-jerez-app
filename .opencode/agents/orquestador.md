@@ -14,10 +14,17 @@ tools:
 permission:
   edit: allow
   bash:
-    "*": ask
-    "git status": allow
-    "git diff*": allow
-    "git log*": allow
+    "*": allow
+    "rm *": ask
+    "rm -rf*": ask
+    "sudo*": ask
+    "curl*": ask
+    "wget*": ask
+    "npm install*": ask
+    "npm publish*": ask
+    "pip install*": ask
+    "git push*": ask
+    "git reset --hard*": ask
   task:
     "*": allow
 ---

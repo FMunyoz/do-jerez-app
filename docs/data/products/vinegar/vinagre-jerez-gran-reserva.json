@@ -7,7 +7,7 @@
   
   "do": {
     "protected": true,
-    "name": "Jerez-Xérès-Sherry",
+    "name": "Vinagre de Jerez",
     "disclaimer": null
   },
   
@@ -15,7 +15,7 @@
     "es": {
       "name": "Vinagre de Jerez Gran Reserva",
       "shortDescription": "La máxima expresión del Vinagre de Jerez: más de 10 años de crianza en solera, acidez mínima de 80 g/L. Producto de lujo para alta cocina, usado en gotas como condimento de acabado.",
-      "fullDescription": "[EDITORIAL] El Vinagre de Jerez Gran Reserva representa la cúspide de la pirámide de calidad de la DOP. Con una crianza obligatoria superior a 10 años —y frecuentemente alcanzando los 20, 30 o incluso 50 años en las soleras más antiguas—, este vinagre trasciende su función como mero acidificante para convertirse en un condimento de lujo comparable a los mejores acetos balsámicos tradicionales. La acidez mínima exigida de 80 g/L (superior a las otras categorías) se percibe paradójicamente más suave y redonda gracias a la extrema concentración y complejidad desarrollada durante décadas de crianza. Las botas centenarias, impregnadas de generaciones de vinos de Jerez, aportan una profundidad aromática imposible de replicar. Es un producto para usar con cuentagotas, literalmente: unas pocas gotas transforman un plato.",
+      "fullDescription": "El Vinagre de Jerez Gran Reserva representa la cúspide de la pirámide de calidad de la DOP. Con una crianza obligatoria superior a 10 años —y frecuentemente alcanzando los 20, 30 o incluso 50 años en las soleras más antiguas—, este vinagre trasciende su función como mero acidificante para convertirse en un condimento de lujo comparable a los mejores acetos balsámicos tradicionales. La acidez mínima exigida de 80 g/L (superior a las otras categorías) se percibe paradójicamente más suave y redonda gracias a la extrema concentración y complejidad desarrollada durante décadas de crianza. Las botas centenarias, impregnadas de generaciones de vinos de Jerez, aportan una profundidad aromática imposible de replicar. Es un producto para usar con cuentagotas, literalmente: unas pocas gotas transforman un plato.",
       "tastingNotes": {
         "appearance": "Color caoba muy oscuro, casi negro en el centro de la copa, con reflejos yodados y ambarinos en el borde. Extraordinariamente brillante y limpio. Lágrima muy densa, casi siruposa, que desciende con extrema lentitud, evidenciando la concentración alcanzada tras décadas de evaporación controlada.",
         "nose": "Nariz de extraordinaria complejidad y profundidad. Capas superpuestas de aromas: frutos secos muy tostados (nuez añeja, almendra garrapiñada), especias orientales (canela, clavo, nuez moscada), notas balsámicas (regaliz, incienso), recuerdos de café tostado, cacao, dátiles y pasas. Fondo de madera noble muy evolucionada y un toque avinagrado elegantísimo, casi imperceptible, completamente integrado.",
@@ -53,8 +53,316 @@
           "Caviar"
         ]
       },
-      "serviceNotes": "[EDITORIAL] Producto de lujo que requiere tratamiento especial. Servir a temperatura ambiente, nunca frío. Usar cuentagotas o pipeta para dosificar con precisión. En cata profesional, depositar 2-3 gotas en cuchara de degustación. NUNCA calentar ni usar en cocciones prolongadas: el calor destruye su complejidad. Reservar exclusivamente para acabados en crudo o maridajes con postres.",
-      "culinaryUses": "[EDITORIAL] Este no es un vinagre para cocinar, sino un condimento de acabado de máximo lujo. Su uso correcto es en gotas: 3-5 gotas sobre un plato terminado, un postre o un queso. Aplicaciones estrella: gotas sobre foie gras recién marcado, sobre helado de vainilla, sobre fresas maduras, sobre lascas de Parmigiano. También excepcional como digestivo: unas gotas en cuchara tras una comida copiosa. Precio elevado justificado por décadas de crianza; usar con la misma reverencia que un aceto balsámico tradizionale de Módena."
+      "serviceNotes": "Producto de lujo que requiere tratamiento especial. Servir a temperatura ambiente, nunca frío. Usar cuentagotas o pipeta para dosificar con precisión. En cata profesional, depositar 2-3 gotas en cuchara de degustación. NUNCA calentar ni usar en cocciones prolongadas: el calor destruye su complejidad. Reservar exclusivamente para acabados en crudo o maridajes con postres.",
+      "culinaryUses": "Este no es un vinagre para cocinar, sino un condimento de acabado de máximo lujo. Su uso correcto es en gotas: 3-5 gotas sobre un plato terminado, un postre o un queso. Aplicaciones estrella: gotas sobre foie gras recién marcado, sobre helado de vainilla, sobre fresas maduras, sobre lascas de Parmigiano. También excepcional como digestivo: unas gotas en cuchara tras una comida copiosa. Precio elevado justificado por décadas de crianza; usar con la misma reverencia que un aceto balsámico tradizionale de Módena."
+    },
+    "en": {
+      "name": "Sherry Vinegar Gran Reserva",
+      "shortDescription": "The ultimate expression of Sherry Vinegar: over 10 years of solera aging, minimum acidity of 80 g/L. Luxury product for haute cuisine, used in drops as a finishing condiment.",
+      "fullDescription": "Sherry Vinegar Gran Reserva represents the pinnacle of the PDO quality pyramid. With mandatory aging exceeding 10 years—and frequently reaching 20, 30 or even 50 years in the oldest soleras—this vinegar transcends its function as a mere acidifier to become a luxury condiment comparable to the finest traditional balsamic vinegars. The required minimum acidity of 80 g/L (higher than other categories) is paradoxically perceived as softer and rounder thanks to the extreme concentration and complexity developed during decades of aging. The centuries-old casks, impregnated with generations of Sherry wines, provide an aromatic depth impossible to replicate. It is a product to be used with an eyedropper, literally: a few drops transform a dish.",
+      "tastingNotes": {
+        "appearance": "Very dark mahogany color, almost black in the center of the glass, with iodine and amber reflections at the edge. Extraordinarily bright and clean. Very dense, almost syrupy tears that descend with extreme slowness, evidencing the concentration achieved after decades of controlled evaporation.",
+        "nose": "Nose of extraordinary complexity and depth. Overlapping layers of aromas: very toasted nuts (aged walnut, praline almond), oriental spices (cinnamon, clove, nutmeg), balsamic notes (licorice, incense), memories of roasted coffee, cocoa, dates and raisins. Background of highly evolved noble wood and an extremely elegant vinegar touch, almost imperceptible, completely integrated.",
+        "palate": "Despite its acidity of 80+ g/L, the sensation in the mouth is of an almost oily unctuousness. The acidity is so integrated that it is perceived as freshness rather than aggression. Flavors of caramelized nuts, sweet spices, noble wood and a very long aftertaste that evolves for minutes. Extraordinarily persistent finish with memories of aged Pedro Ximénez, coffee and licorice."
+      },
+      "pairings": {
+        "dishes": [
+          "Fresh seared foie gras (finishing drops)",
+          "Madagascar vanilla ice cream",
+          "Strawberries with cream",
+          "36-month Parmigiano Reggiano cheese",
+          "Huelva red prawn tartar",
+          "Scallop carpaccio with truffle",
+          "Mushroom risotto with foie shavings",
+          "70% dark chocolate (contrast pairing)"
+        ],
+        "cuisineTechniques": [
+          "Finishing in drops on completed dishes",
+          "Pairing with desserts (ice creams, fruits, chocolate)",
+          "Acidic counterpoint in very fatty dishes",
+          "Enhancement of long-aged cured cheeses",
+          "Final touch on creams and veloutés",
+          "Decoration and flavor in signature dishes",
+          "Tasting as a digestif (a few drops)",
+          "Minimal reduction for extremely concentrated sauces"
+        ],
+        "ingredients": [
+          "Fresh foie gras",
+          "Artisanal vanilla ice creams",
+          "Ripe strawberries and red berries",
+          "Long-aged cheeses (Parmigiano, aged Manchego)",
+          "Highest quality raw seafood",
+          "Single-origin dark chocolate",
+          "Black and white truffle",
+          "Caviar"
+        ]
+      },
+      "serviceNotes": "Luxury product requiring special treatment. Serve at room temperature, never cold. Use eyedropper or pipette to dose precisely. In professional tasting, deposit 2-3 drops on tasting spoon. NEVER heat or use in prolonged cooking: heat destroys its complexity. Reserve exclusively for raw finishing or dessert pairings.",
+      "culinaryUses": "This is not a cooking vinegar, but a finishing condiment of maximum luxury. Its correct use is in drops: 3-5 drops on a finished dish, dessert or cheese. Star applications: drops on freshly seared foie gras, on vanilla ice cream, on ripe strawberries, on Parmigiano shavings. Also exceptional as a digestif: a few drops on a spoon after a copious meal. High price justified by decades of aging; use with the same reverence as a traditional balsamic vinegar from Modena."
+    },
+    "fr": {
+      "name": "Vinaigre de Jerez Gran Reserva",
+      "shortDescription": "L'expression ultime du Vinaigre de Jerez : plus de 10 ans d'élevage en solera, acidité minimale de 80 g/L. Produit de luxe pour haute cuisine, utilisé en gouttes comme condiment de finition.",
+      "fullDescription": "Le Vinaigre de Jerez Gran Reserva représente le sommet de la pyramide de qualité de l'AOP. Avec un élevage obligatoire supérieur à 10 ans—et atteignant fréquemment 20, 30 ou même 50 ans dans les soleras les plus anciennes—ce vinaigre transcende sa fonction de simple acidifiant pour devenir un condiment de luxe comparable aux meilleurs vinaigres balsamiques traditionnels. L'acidité minimale exigée de 80 g/L (supérieure aux autres catégories) est paradoxalement perçue comme plus douce et ronde grâce à la concentration extrême et à la complexité développée pendant des décennies d'élevage. Les fûts centenaires, imprégnés de générations de vins de Jerez, apportent une profondeur aromatique impossible à reproduire. C'est un produit à utiliser au compte-gouttes, littéralement : quelques gouttes transforment un plat.",
+      "tastingNotes": {
+        "appearance": "Couleur acajou très foncé, presque noir au centre du verre, avec des reflets iodés et ambrés sur le bord. Extraordinairement brillant et propre. Larme très dense, presque sirupeuse, qui descend avec une extrême lenteur, témoignant de la concentration atteinte après des décennies d'évaporation contrôlée.",
+        "nose": "Nez d'extraordinaire complexité et profondeur. Couches superposées d'arômes : fruits secs très grillés (noix vieillie, amande pralinée), épices orientales (cannelle, clou de girofle, noix de muscade), notes balsamiques (réglisse, encens), souvenirs de café torréfié, cacao, dattes et raisins secs. Fond de bois noble très évolué et une touche vinaigrée très élégante, presque imperceptible, complètement intégrée.",
+        "palate": "Malgré son acidité de 80+ g/L, la sensation en bouche est d'une onctuosité presque huileuse. L'acidité est si intégrée qu'elle est perçue comme fraîcheur plutôt que comme agression. Saveurs de fruits secs caramélisés, épices douces, bois noble et une très longue rétro-olfaction qui évolue pendant des minutes. Finale extraordinairement persistante avec souvenirs de Pedro Ximénez vieux, café et réglisse."
+      },
+      "pairings": {
+        "dishes": [
+          "Foie gras frais poêlé (gouttes de finition)",
+          "Glace à la vanille de Madagascar",
+          "Fraises à la crème",
+          "Fromage Parmigiano Reggiano 36 mois",
+          "Tartare de crevette rouge de Huelva",
+          "Carpaccio de Saint-Jacques à la truffe",
+          "Risotto aux champignons avec copeaux de foie",
+          "Chocolat noir 70% (accord de contraste)"
+        ],
+        "cuisineTechniques": [
+          "Finition en gouttes sur plats terminés",
+          "Accord avec desserts (glaces, fruits, chocolat)",
+          "Contrepoint acide dans plats très gras",
+          "Rehaussement de fromages affinés longue maturation",
+          "Touche finale sur crèmes et veloutés",
+          "Décoration et saveur dans plats d'auteur",
+          "Dégustation comme digestif (quelques gouttes)",
+          "Réduction minimale pour sauces de concentration extrême"
+        ],
+        "ingredients": [
+          "Foie gras frais",
+          "Glaces artisanales à la vanille",
+          "Fraises et fruits rouges mûrs",
+          "Fromages de longue maturation (Parmigiano, Manchego vieux)",
+          "Fruits de mer crus de qualité maximale",
+          "Chocolat noir d'origine",
+          "Truffe noire et blanche",
+          "Caviar"
+        ]
+      },
+      "serviceNotes": "Produit de luxe nécessitant un traitement spécial. Servir à température ambiante, jamais froid. Utiliser compte-gouttes ou pipette pour doser avec précision. En dégustation professionnelle, déposer 2-3 gouttes sur cuillère de dégustation. NE JAMAIS chauffer ni utiliser dans cuissons prolongées : la chaleur détruit sa complexité. Réserver exclusivement pour finitions à cru ou accords avec desserts.",
+      "culinaryUses": "Ce n'est pas un vinaigre pour cuisiner, mais un condiment de finition de luxe maximum. Son usage correct est en gouttes : 3-5 gouttes sur un plat terminé, un dessert ou un fromage. Applications vedettes : gouttes sur foie gras fraîchement poêlé, sur glace à la vanille, sur fraises mûres, sur copeaux de Parmigiano. Également exceptionnel comme digestif : quelques gouttes sur cuillère après un repas copieux. Prix élevé justifié par des décennies d'élevage ; utiliser avec la même révérence qu'un vinaigre balsamique traditionnel de Modène."
+    },
+    "de": {
+      "name": "Sherry-Essig Gran Reserva",
+      "shortDescription": "Der ultimative Ausdruck von Sherry-Essig: über 10 Jahre Solera-Reifung, Mindestsäure von 80 g/L. Luxusprodukt für Haute Cuisine, tropfenweise als Finishing-Würze verwendet.",
+      "fullDescription": "Sherry-Essig Gran Reserva repräsentiert die Spitze der g.U.-Qualitätspyramide. Mit obligatorischer Reifung von über 10 Jahren—und häufig 20, 30 oder sogar 50 Jahre in den ältesten Soleras erreichend—transzendiert dieser Essig seine Funktion als bloßes Säuerungsmittel und wird zu einer Luxuswürze, vergleichbar mit den besten traditionellen Balsamico-Essigen. Die erforderliche Mindestsäure von 80 g/L (höher als andere Kategorien) wird paradoxerweise als weicher und runder wahrgenommen dank der extremen Konzentration und Komplexität, die während Jahrzehnten der Reifung entwickelt wurde. Die jahrhundertealten Fässer, durchdrungen von Generationen von Sherry-Weinen, bieten eine aromatische Tiefe, die unmöglich zu reproduzieren ist. Es ist ein Produkt, das buchstäblich mit einer Pipette verwendet werden sollte: ein paar Tropfen verwandeln ein Gericht.",
+      "tastingNotes": {
+        "appearance": "Sehr dunkle Mahagonifarbe, fast schwarz in der Mitte des Glases, mit Jod- und Bernsteinreflexen am Rand. Außerordentlich brillant und klar. Sehr dichte, fast sirupartige Tränen, die mit extremer Langsamkeit herabfließen und die nach Jahrzehnten kontrollierter Verdunstung erreichte Konzentration zeigen.",
+        "nose": "Nase von außergewöhnlicher Komplexität und Tiefe. Überlappende Schichten von Aromen: sehr geröstete Nüsse (gealterte Walnuss, Pralinenmandel), orientalische Gewürze (Zimt, Nelke, Muskatnuss), balsamische Noten (Lakritz, Weihrauch), Erinnerungen an gerösteten Kaffee, Kakao, Datteln und Rosinen. Hintergrund von hochentwickeltem edlem Holz und einem äußerst eleganten Essighauch, fast unmerklich, vollständig integriert.",
+        "palate": "Trotz seiner Säure von 80+ g/L ist die Empfindung im Mund eine fast ölige Geschmeidigkeit. Die Säure ist so integriert, dass sie als Frische und nicht als Aggression wahrgenommen wird. Geschmack von karamellisierten Nüssen, süßen Gewürzen, edlem Holz und einem sehr langen Nachgeschmack, der sich minutenlang entwickelt. Außerordentlich anhaltender Abgang mit Erinnerungen an gealtertes Pedro Ximénez, Kaffee und Lakritz."
+      },
+      "pairings": {
+        "dishes": [
+          "Frisch angebratene Foie gras (Finishing-Tropfen)",
+          "Madagaskar-Vanilleeis",
+          "Erdbeeren mit Sahne",
+          "36-Monate gereifter Parmigiano Reggiano",
+          "Huelva-Rotgarnelen-Tartar",
+          "Jakobsmuschel-Carpaccio mit Trüffel",
+          "Pilzrisotto mit Foie-Spänen",
+          "70% dunkle Schokolade (Kontrastpaarung)"
+        ],
+        "cuisineTechniques": [
+          "Finishing in Tropfen auf fertigen Gerichten",
+          "Paarung mit Desserts (Eis, Früchte, Schokolade)",
+          "Saurer Kontrapunkt in sehr fettigen Gerichten",
+          "Verbesserung von lang gereiften Käsen",
+          "Letzter Touch auf Cremes und Veloutés",
+          "Dekoration und Geschmack in Signature-Gerichten",
+          "Verkostung als Digestif (ein paar Tropfen)",
+          "Minimale Reduktion für extrem konzentrierte Saucen"
+        ],
+        "ingredients": [
+          "Frische Foie gras",
+          "Handwerkliches Vanilleeis",
+          "Reife Erdbeeren und rote Beeren",
+          "Lang gereifte Käse (Parmigiano, gereifter Manchego)",
+          "Rohe Meeresfrüchte höchster Qualität",
+          "Single-Origin dunkle Schokolade",
+          "Schwarze und weiße Trüffel",
+          "Kaviar"
+        ]
+      },
+      "serviceNotes": "Luxusprodukt, das besondere Behandlung erfordert. Bei Raumtemperatur servieren, niemals kalt. Pipette oder Tropfer verwenden, um präzise zu dosieren. Bei professioneller Verkostung 2-3 Tropfen auf Verkostungslöffel geben. NIEMALS erhitzen oder in längeren Kochvorgängen verwenden: Hitze zerstört seine Komplexität. Ausschließlich für rohes Finishing oder Dessertpaarungen reservieren.",
+      "culinaryUses": "Dies ist kein Kochessig, sondern eine Finishing-Würze von maximalem Luxus. Seine korrekte Verwendung ist in Tropfen: 3-5 Tropfen auf einem fertigen Gericht, Dessert oder Käse. Star-Anwendungen: Tropfen auf frisch angebratener Foie gras, auf Vanilleeis, auf reifen Erdbeeren, auf Parmigiano-Spänen. Auch außergewöhnlich als Digestif: ein paar Tropfen auf einem Löffel nach einer reichhaltigen Mahlzeit. Hoher Preis gerechtfertigt durch Jahrzehnte der Reifung; mit der gleichen Ehrfurcht verwenden wie einen traditionellen Balsamico-Essig aus Modena."
+    },
+    "pt": {
+      "name": "Vinagre de Jerez Gran Reserva",
+      "shortDescription": "A máxima expressão do Vinagre de Jerez: mais de 10 anos de criação em solera, acidez mínima de 80 g/L. Produto de luxo para alta cozinha, usado em gotas como condimento de acabamento.",
+      "fullDescription": "O Vinagre de Jerez Gran Reserva representa o cume da pirâmide de qualidade da DOP. Com uma criação obrigatória superior a 10 anos—e frequentemente alcançando os 20, 30 ou mesmo 50 anos nas soleras mais antigas—este vinagre transcende a sua função como mero acidificante para se converter num condimento de luxo comparável aos melhores acetos balsâmicos tradicionais. A acidez mínima exigida de 80 g/L (superior às outras categorias) percebe-se paradoxalmente mais suave e redonda graças à extrema concentração e complexidade desenvolvida durante décadas de criação. As pipas centenárias, impregnadas de gerações de vinhos de Jerez, aportam uma profundidade aromática impossível de replicar. É um produto para usar com conta-gotas, literalmente: umas poucas gotas transformam um prato.",
+      "tastingNotes": {
+        "appearance": "Cor mogno muito escuro, quase negro no centro do copo, com reflexos iodados e âmbar na borda. Extraordinariamente brilhante e limpo. Lágrima muito densa, quase xaroposa, que desce com extrema lentidão, evidenciando a concentração alcançada após décadas de evaporação controlada.",
+        "nose": "Nariz de extraordinária complexidade e profundidade. Camadas sobrepostas de aromas: frutos secos muito torrados (noz envelhecida, amêndoa pralinada), especiarias orientais (canela, cravinho, noz-moscada), notas balsâmicas (alcaçuz, incenso), memórias de café torrado, cacau, tâmaras e passas. Fundo de madeira nobre muito evoluída e um toque avinagrado elegantíssimo, quase imperceptível, completamente integrado.",
+        "palate": "Apesar da sua acidez de 80+ g/L, a sensação na boca é de uma untuosidade quase oleosa. A acidez está tão integrada que se percebe como frescura mais que como agressão. Sabores de frutos secos caramelizados, especiarias doces, madeira nobre e um longuíssimo retrogosto que evolui durante minutos. Final extraordinariamente persistente com memórias de Pedro Ximénez envelhecido, café e alcaçuz."
+      },
+      "pairings": {
+        "dishes": [
+          "Foie gras fresco grelhado (gotas de acabamento)",
+          "Gelado de baunilha de Madagáscar",
+          "Morangos com nata",
+          "Queijo Parmigiano Reggiano 36 meses",
+          "Tartar de gamba vermelha de Huelva",
+          "Carpaccio de vieira com trufa",
+          "Risotto de cogumelos com lascas de foie",
+          "Chocolate negro 70% (harmonização de contraste)"
+        ],
+        "cuisineTechniques": [
+          "Acabamento em gotas sobre pratos terminados",
+          "Harmonização com sobremesas (gelados, frutas, chocolate)",
+          "Contraponto ácido em pratos muito gordos",
+          "Realce de queijos curados de longa maturação",
+          "Toque final em cremes e veloutés",
+          "Decoração e sabor em pratos de autor",
+          "Prova como digestivo (umas gotas)",
+          "Redução mínima para molhos de extrema concentração"
+        ],
+        "ingredients": [
+          "Foie gras fresco",
+          "Gelados artesanais de baunilha",
+          "Morangos e frutos vermelhos maduros",
+          "Queijos de longa maturação (Parmigiano, Manchego envelhecido)",
+          "Mariscos crus de máxima qualidade",
+          "Chocolate negro de origem",
+          "Trufa negra e branca",
+          "Caviar"
+        ]
+      },
+      "serviceNotes": "Produto de luxo que requer tratamento especial. Servir à temperatura ambiente, nunca frio. Usar conta-gotas ou pipeta para dosificar com precisão. Em prova profissional, depositar 2-3 gotas em colher de degustação. NUNCA aquecer nem usar em cozeduras prolongadas: o calor destrói a sua complexidade. Reservar exclusivamente para acabamentos em cru ou harmonizações com sobremesas.",
+      "culinaryUses": "Este não é um vinagre para cozinhar, mas um condimento de acabamento de máximo luxo. O seu uso correto é em gotas: 3-5 gotas sobre um prato terminado, uma sobremesa ou um queijo. Aplicações estrela: gotas sobre foie gras recém-marcado, sobre gelado de baunilha, sobre morangos maduros, sobre lascas de Parmigiano. Também excecional como digestivo: umas gotas em colher após uma refeição copiosa. Preço elevado justificado por décadas de criação; usar com a mesma reverência que um aceto balsâmico tradizionale de Módena."
+    },
+    "it": {
+      "name": "Aceto di Jerez Gran Reserva",
+      "shortDescription": "La massima espressione dell'Aceto di Jerez: oltre 10 anni di invecchiamento in solera, acidità minima di 80 g/L. Prodotto di lusso per alta cucina, usato a gocce come condimento di finitura.",
+      "fullDescription": "L'Aceto di Jerez Gran Reserva rappresenta il vertice della piramide di qualità della DOP. Con un invecchiamento obbligatorio superiore a 10 anni—e frequentemente raggiungendo i 20, 30 o persino 50 anni nelle soleras più antiche—questo aceto trascende la sua funzione di mero acidificante per diventare un condimento di lusso paragonabile ai migliori aceti balsamici tradizionali. L'acidità minima richiesta di 80 g/L (superiore alle altre categorie) è paradossalmente percepita come più morbida e rotonda grazie all'estrema concentrazione e complessità sviluppata durante decenni di invecchiamento. Le botti centenarie, impregnate di generazioni di vini di Jerez, apportano una profondità aromatica impossibile da replicare. È un prodotto da usare con il contagocce, letteralmente: poche gocce trasformano un piatto.",
+      "tastingNotes": {
+        "appearance": "Colore mogano molto scuro, quasi nero al centro del bicchiere, con riflessi iodati e ambrati sul bordo. Straordinariamente brillante e pulito. Lacrima molto densa, quasi sciropposa, che scende con estrema lentezza, evidenziando la concentrazione raggiunta dopo decenni di evaporazione controllata.",
+        "nose": "Naso di straordinaria complessità e profondità. Strati sovrapposti di aromi: frutta secca molto tostata (noce invecchiata, mandorla pralinata), spezie orientali (cannella, chiodi di garofano, noce moscata), note balsamiche (liquirizia, incenso), ricordi di caffè tostato, cacao, datteri e uvetta. Fondo di legno nobile molto evoluto e un tocco acetico elegantissimo, quasi impercettibile, completamente integrato.",
+        "palate": "Nonostante la sua acidità di 80+ g/L, la sensazione in bocca è di un'untuosità quasi oleosa. L'acidità è così integrata che si percepisce come freschezza piuttosto che come aggressione. Sapori di frutta secca caramellata, spezie dolci, legno nobile e un lunghissimo retrogusto che evolve per minuti. Finale straordinariamente persistente con ricordi di Pedro Ximénez invecchiato, caffè e liquirizia."
+      },
+      "pairings": {
+        "dishes": [
+          "Foie gras fresco scottato (gocce di finitura)",
+          "Gelato alla vaniglia del Madagascar",
+          "Fragole con panna",
+          "Formaggio Parmigiano Reggiano 36 mesi",
+          "Tartare di gambero rosso di Huelva",
+          "Carpaccio di capasanta con tartufo",
+          "Risotto ai funghi con scaglie di foie",
+          "Cioccolato fondente 70% (abbinamento di contrasto)"
+        ],
+        "cuisineTechniques": [
+          "Finitura a gocce su piatti terminati",
+          "Abbinamento con dolci (gelati, frutta, cioccolato)",
+          "Contrappunto acido in piatti molto grassi",
+          "Esaltazione di formaggi stagionati a lunga maturazione",
+          "Tocco finale su creme e vellutate",
+          "Decorazione e sapore in piatti d'autore",
+          "Degustazione come digestivo (alcune gocce)",
+          "Riduzione minima per salse di estrema concentrazione"
+        ],
+        "ingredients": [
+          "Foie gras fresco",
+          "Gelati artigianali alla vaniglia",
+          "Fragole e frutti rossi maturi",
+          "Formaggi a lunga maturazione (Parmigiano, Manchego invecchiato)",
+          "Frutti di mare crudi di massima qualità",
+          "Cioccolato fondente di origine",
+          "Tartufo nero e bianco",
+          "Caviale"
+        ]
+      },
+      "serviceNotes": "Prodotto di lusso che richiede trattamento speciale. Servire a temperatura ambiente, mai freddo. Usare contagocce o pipetta per dosare con precisione. In degustazione professionale, depositare 2-3 gocce su cucchiaio da degustazione. MAI scaldare né usare in cotture prolungate: il calore distrugge la sua complessità. Riservare esclusivamente per finiture a crudo o abbinamenti con dolci.",
+      "culinaryUses": "Questo non è un aceto per cucinare, ma un condimento di finitura di massimo lusso. Il suo uso corretto è a gocce: 3-5 gocce su un piatto terminato, un dolce o un formaggio. Applicazioni stellari: gocce su foie gras appena scottato, su gelato alla vaniglia, su fragole mature, su scaglie di Parmigiano. Anche eccezionale come digestivo: alcune gocce su cucchiaio dopo un pasto copioso. Prezzo elevato giustificato da decenni di invecchiamento; usare con la stessa reverenza di un aceto balsamico tradizionale di Modena."
+    },
+    "zh": {
+      "name": "赫雷斯特级陈酿醋",
+      "shortDescription": "赫雷斯醋的终极表达:超过10年的索莱拉陈酿,最低80克/升的酸度。高级烹饪的奢侈品,作为收尾调味品滴用。",
+      "fullDescription": "赫雷斯特级陈酿醋代表了PDO质量金字塔的顶峰。强制陈酿超过10年——在最古老的索莱拉中经常达到20、30甚至50年——这种醋超越了其作为单纯酸化剂的功能,成为可与最好的传统香醋相媲美的奢侈调味品。要求的最低80克/升酸度(高于其他类别)由于在数十年陈酿期间发展出的极端浓度和复杂性,反而被认为更柔和、更圆润。浸透了几代赫雷斯葡萄酒的百年橡木桶,提供了无法复制的芳香深度。这是一种字面上需要用滴管使用的产品:几滴就能改变一道菜。",
+      "tastingNotes": {
+        "appearance": "非常深的红褐色,杯中心几乎是黑色,边缘有碘和琥珀色反光。异常明亮清澈。非常浓密,几乎像糖浆的酒泪,以极慢的速度下降,显示了经过数十年受控蒸发后达到的浓度。",
+        "nose": "非凡复杂性和深度的香气。层层叠叠的香气:非常烤的坚果(陈年核桃、果仁糖杏仁)、东方香料(肉桂、丁香、肉豆蔻)、香脂香气(甘草、熏香)、烤咖啡、可可、椰枣和葡萄干的记忆。高度进化的高贵木材的底蕴和极其优雅的醋味,几乎察觉不到,完全融合。",
+        "palate": "尽管酸度为80+克/升,但口感几乎是油状的丰满。酸度融合得如此之好,以至于被认为是清新而不是侵略性。焦糖坚果、甜香料、高贵木材的风味,以及持续数分钟演变的极长余韵。异常持久的余味,带有陈年佩德罗-希梅内斯、咖啡和甘草的记忆。"
+      },
+      "pairings": {
+        "dishes": [
+          "新鲜煎鹅肝(收尾滴)",
+          "马达加斯加香草冰淇淋",
+          "草莓配奶油",
+          "36个月帕尔马干酪",
+          "韦尔瓦红虾鞑靼",
+          "扇贝薄片配松露",
+          "蘑菇烩饭配鹅肝片",
+          "70%黑巧克力(对比搭配)"
+        ],
+        "cuisineTechniques": [
+          "完成菜肴上的滴收尾",
+          "与甜点搭配(冰淇淋、水果、巧克力)",
+          "非常油腻菜肴中的酸味对比",
+          "长期熟成奶酪的提升",
+          "奶油和天鹅绒汤的最后点缀",
+          "特色菜肴的装饰和风味",
+          "作为消化酒品尝(几滴)",
+          "极浓缩酱汁的最小还原"
+        ],
+        "ingredients": [
+          "新鲜鹅肝",
+          "手工香草冰淇淋",
+          "成熟草莓和红色浆果",
+          "长期熟成奶酪(帕尔马干酪、陈年曼切戈)",
+          "最高品质生海鲜",
+          "单一产地黑巧克力",
+          "黑松露和白松露",
+          "鱼子酱"
+        ]
+      },
+      "serviceNotes": "需要特殊处理的奢侈品。在室温下供应,绝不冷藏。使用滴管或移液器精确用量。在专业品鉴中,在品鉴勺上滴2-3滴。绝不加热或用于长时间烹饪:热量会破坏其复杂性。仅保留用于生收尾或甜点搭配。",
+      "culinaryUses": "这不是烹饪醋,而是最高奢侈的收尾调味品。其正确用法是滴用:在完成的菜肴、甜点或奶酪上滴3-5滴。明星应用:在新鲜煎鹅肝上滴、在香草冰淇淋上滴、在成熟草莓上滴、在帕尔马干酪片上滴。作为消化酒也非常出色:在丰盛的一餐后在勺子上滴几滴。高价格由数十年的陈酿证明;像对待摩德纳传统香醋一样虔诚地使用。"
+    },
+    "ja": {
+      "name": "ヘレス酢グランレゼルバ",
+      "shortDescription": "ヘレス酢の究極の表現:10年以上のソレラ熟成、最低80g/Lの酸度。オートキュイジーヌのための高級製品、仕上げ調味料として滴で使用。",
+      "fullDescription": "ヘレス酢グランレゼルバは、PDO品質ピラミッドの頂点を表しています。10年を超える強制熟成—最も古いソレラでは20年、30年、さらには50年に達することも多い—により、この酢は単なる酸味料としての機能を超越し、最高の伝統的バルサミコ酢に匹敵する高級調味料となります。要求される最低80g/Lの酸度(他のカテゴリーより高い)は、数十年の熟成中に発展した極端な濃度と複雑さのおかげで、逆説的により柔らかく丸く感じられます。何世代ものヘレスワインが染み込んだ何世紀も前の樽は、複製不可能な芳香の深さを提供します。文字通りスポイトで使用すべき製品です:数滴で料理が変わります。",
+      "tastingNotes": {
+        "appearance": "非常に濃いマホガニー色、グラスの中心はほぼ黒色、縁にヨードと琥珀色の反射。異常に明るく清澄。非常に濃密で、ほぼシロップ状の涙が極めてゆっくりと下降し、数十年の制御された蒸発後に達成された濃度を示す。",
+        "nose": "並外れた複雑さと深さの香り。重なり合う香りの層:非常にローストされたナッツ(熟成クルミ、プラリネアーモンド)、東洋のスパイス(シナモン、クローブ、ナツメグ)、バルサミックノート(甘草、お香)、ローストコーヒー、カカオ、ナツメヤシ、レーズンの記憶。高度に進化した高貴な木材の背景と、ほとんど知覚できない、完全に統合された非常に優雅な酢のタッチ。",
+        "palate": "80+g/Lの酸度にもかかわらず、口の中の感覚はほぼ油状の豊満さ。酸味は非常によく統合されており、攻撃性ではなく爽やかさとして感じられる。キャラメリゼナッツ、甘いスパイス、高貴な木材の風味、そして数分間進化する非常に長い余韻。熟成ペドロ・ヒメネス、コーヒー、甘草の記憶を持つ異常に持続的なフィニッシュ。"
+      },
+      "pairings": {
+        "dishes": [
+          "新鮮にソテーしたフォアグラ(仕上げの滴)",
+          "マダガスカルバニラアイスクリーム",
+          "イチゴとクリーム",
+          "36ヶ月熟成パルミジャーノレッジャーノチーズ",
+          "ウエルバ赤エビのタルタル",
+          "トリュフ入りホタテのカルパッチョ",
+          "フォアグラの削りくず入りキノコリゾット",
+          "70%ダークチョコレート(コントラストペアリング)"
+        ],
+        "cuisineTechniques": [
+          "完成した料理への滴仕上げ",
+          "デザートとのペアリング(アイスクリーム、フルーツ、チョコレート)",
+          "非常に脂っこい料理の酸味の対位法",
+          "長期熟成チーズの強調",
+          "クリームとヴルーテの最後のタッチ",
+          "シグネチャー料理の装飾と風味",
+          "消化酒としての試飲(数滴)",
+          "極度に濃縮されたソースの最小限の還元"
+        ],
+        "ingredients": [
+          "新鮮なフォアグラ",
+          "職人技のバニラアイスクリーム",
+          "熟したイチゴと赤い果実",
+          "長期熟成チーズ(パルミジャーノ、熟成マンチェゴ)",
+          "最高品質の生シーフード",
+          "シングルオリジンダークチョコレート",
+          "黒トリュフと白トリュフ",
+          "キャビア"
+        ]
+      },
+      "serviceNotes": "特別な扱いを必要とする高級製品。室温で提供、決して冷やさない。スポイトまたはピペットを使用して正確に投与。プロの試飲では、試飲スプーンに2〜3滴を置く。決して加熱したり、長時間の調理に使用しない:熱はその複雑さを破壊します。生の仕上げまたはデザートのペアリング専用に予約。",
+      "culinaryUses": "これは調理用の酢ではなく、最高級の仕上げ調味料です。正しい使用法は滴:完成した料理、デザート、またはチーズに3〜5滴。スターアプリケーション:新鮮にソテーしたフォアグラの上に滴、バニラアイスクリームの上に滴、熟したイチゴの上に滴、パルミジャーノの削りくずの上に滴。消化酒としても優れています:豊富な食事の後にスプーンに数滴。数十年の熟成によって正当化される高価格;モデナの伝統的バルサミコ酢と同じ敬意を持って使用してください。"
     }
   },
   
@@ -83,13 +391,15 @@
   
   "meta": {
     "createdAt": "2026-08-28T12:00:00Z",
-    "updatedAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-29T12:00:00Z",
     "verifiedAt": "2026-08-28T12:00:00Z",
     "verificationSources": [
       "https://www.vinagredejerez.org",
       "Consejo Regulador DOP Vinagre de Jerez"
     ],
-    "status": "verified"
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
   },
   
   "relations": {

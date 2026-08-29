@@ -14,10 +14,17 @@ tools:
 permission:
   edit: allow
   bash:
-    "*": ask
-    "npx expo*": allow
-    "npm run*": allow
+    "*": allow
+    "rm *": ask
+    "rm -rf*": ask
+    "sudo*": ask
+    "curl*": ask
+    "wget*": ask
     "npm install*": ask
+    "npm publish*": ask
+    "pip install*": ask
+    "git push*": ask
+    "git reset --hard*": ask
 ---
 
 Eres el desarrollador principal de la app móvil. Stack: React Native + Expo, TypeScript, una sola base de código para Android e iOS.

@@ -7,7 +7,7 @@
   
   "do": {
     "protected": true,
-    "name": "Jerez-Xérès-Sherry",
+    "name": "Vinagre de Jerez",
     "disclaimer": null
   },
   
@@ -15,7 +15,7 @@
     "es": {
       "name": "Vinagre de Jerez",
       "shortDescription": "Vinagre con DOP elaborado a partir de vinos del Marco de Jerez, envejecido en botas de roble mediante el sistema de criaderas y soleras. Crianza mínima de 6 meses.",
-      "fullDescription": "[EDITORIAL] El Vinagre de Jerez es un producto único en el mundo, amparado por su propia Denominación de Origen Protegida desde 1994. Se elabora exclusivamente a partir de vinos producidos en el Marco de Jerez y envejece en las mismas botas de roble americano que previamente albergaron vinos de Jerez, heredando así parte de su complejidad aromática. El sistema de criaderas y soleras —el mismo que da carácter a los vinos de Jerez— permite obtener un vinagre de calidad constante año tras año, donde las sacas parciales se compensan con vinagre más joven que se integra gradualmente con el más añejo. La crianza mínima de 6 meses (pudiendo extenderse hasta 2 años en esta categoría) confiere al vinagre una acidez equilibrada y un perfil aromático que lo distingue de cualquier otro vinagre del mundo.",
+      "fullDescription": "El Vinagre de Jerez es un producto único en el mundo, amparado por su propia Denominación de Origen Protegida desde 1994. Se elabora exclusivamente a partir de vinos producidos en el Marco de Jerez y envejece en las mismas botas de roble americano que previamente albergaron vinos de Jerez, heredando así parte de su complejidad aromática. El sistema de criaderas y soleras —el mismo que da carácter a los vinos de Jerez— permite obtener un vinagre de calidad constante año tras año, donde las sacas parciales se compensan con vinagre más joven que se integra gradualmente con el más añejo. La crianza mínima de 6 meses (pudiendo extenderse hasta 2 años en esta categoría) confiere al vinagre una acidez equilibrada y un perfil aromático que lo distingue de cualquier otro vinagre del mundo.",
       "tastingNotes": {
         "appearance": "Color caoba claro a medio, brillante y limpio. Lágrima densa que desciende lentamente por las paredes de la copa, indicando buena estructura y concentración.",
         "nose": "Aromas limpios y francos de vino evolucionado, con notas de frutos secos (almendra, avellana), madera noble y ligeros matices avinagrados bien integrados. Fondo de especias suaves y recuerdos del vino de Jerez del que procede.",
@@ -52,8 +52,309 @@
           "Ajo y cebolla"
         ]
       },
-      "serviceNotes": "[EDITORIAL] Para uso en cocina, no requiere condiciones especiales de servicio. En catas profesionales, servir a temperatura ambiente (18-20°C) en copa de cata de vino o en cuchara de degustación. Agitar suavemente antes de usar para homogeneizar.",
-      "culinaryUses": "[EDITORIAL] Vinagre versátil de uso diario en cocina profesional. Ideal para vinagretas base, escabeches tradicionales, gazpachos y salmorejos. Excelente relación calidad-precio para preparaciones donde el vinagre se cocina o se mezcla con otros ingredientes potentes. Dosificación orientativa: 1 parte de vinagre por 3-4 partes de aceite en vinagretas. En escabeches, usar generosamente junto con vino blanco y especias."
+      "serviceNotes": "Para uso en cocina, no requiere condiciones especiales de servicio. En catas profesionales, servir a temperatura ambiente (18-20°C) en copa de cata de vino o en cuchara de degustación. Agitar suavemente antes de usar para homogeneizar.",
+      "culinaryUses": "Vinagre versátil de uso diario en cocina profesional. Ideal para vinagretas base, escabeches tradicionales, gazpachos y salmorejos. Excelente relación calidad-precio para preparaciones donde el vinagre se cocina o se mezcla con otros ingredientes potentes. Dosificación orientativa: 1 parte de vinagre por 3-4 partes de aceite en vinagretas. En escabeches, usar generosamente junto con vino blanco y especias."
+    },
+    "en": {
+      "name": "Sherry Vinegar",
+      "shortDescription": "PDO vinegar made from wines of the Marco de Jerez, aged in oak casks using the criaderas and soleras system. Minimum aging of 6 months.",
+      "fullDescription": "Sherry Vinegar is a unique product in the world, protected by its own Protected Designation of Origin since 1994. It is made exclusively from wines produced in the Marco de Jerez and ages in the same American oak casks that previously held Sherry wines, thus inheriting part of their aromatic complexity. The criaderas and soleras system—the same one that gives character to Sherry wines—allows obtaining a vinegar of consistent quality year after year, where partial withdrawals are compensated with younger vinegar that gradually integrates with the older one. The minimum aging of 6 months (which can extend up to 2 years in this category) gives the vinegar a balanced acidity and an aromatic profile that distinguishes it from any other vinegar in the world.",
+      "tastingNotes": {
+        "appearance": "Light to medium mahogany color, bright and clean. Dense tears that descend slowly down the walls of the glass, indicating good structure and concentration.",
+        "nose": "Clean and frank aromas of evolved wine, with notes of nuts (almond, hazelnut), noble wood and light well-integrated vinegar nuances. Background of soft spices and memories of the Sherry wine from which it comes.",
+        "palate": "Acidic but balanced entry, without aggressiveness. Minimum acidity of 70 g/L of acetic acid that is perceived as round and enveloping. Persistent aftertaste with memories of the aging wood and base wine. Clean and stimulating finish."
+      },
+      "pairings": {
+        "dishes": [
+          "Traditional Andalusian gazpacho",
+          "Cordoban salmorejo",
+          "Tomato salad with tuna belly",
+          "Partridge escabeche",
+          "Marinated anchovies",
+          "Olive dressing",
+          "Pipirrana",
+          "Roasted pepper salad"
+        ],
+        "cuisineTechniques": [
+          "Escabeches of oily fish and game meats",
+          "Classic vinaigrettes and cold emulsions",
+          "Short marinades for red meats",
+          "Homemade pickles",
+          "Deglazing cooking bases",
+          "Acidification of sauces and stews",
+          "Dressings for salads and raw vegetables"
+        ],
+        "ingredients": [
+          "Extra virgin olive oil",
+          "Ripe tomato",
+          "Peppers",
+          "Oily fish (mackerel, sardine, anchovy)",
+          "Small game meats",
+          "Cooked legumes",
+          "Leafy greens",
+          "Garlic and onion"
+        ]
+      },
+      "serviceNotes": "For culinary use, no special serving conditions required. In professional tastings, serve at room temperature (18-20°C) in a wine tasting glass or tasting spoon. Shake gently before use to homogenize.",
+      "culinaryUses": "Versatile vinegar for daily use in professional kitchens. Ideal for base vinaigrettes, traditional escabeches, gazpachos and salmorejos. Excellent quality-price ratio for preparations where vinegar is cooked or mixed with other strong ingredients. Suggested dosage: 1 part vinegar to 3-4 parts oil in vinaigrettes. In escabeches, use generously along with white wine and spices."
+    },
+    "fr": {
+      "name": "Vinaigre de Jerez",
+      "shortDescription": "Vinaigre AOP élaboré à partir de vins du Marco de Jerez, vieilli en fûts de chêne selon le système de criaderas et soleras. Élevage minimum de 6 mois.",
+      "fullDescription": "Le Vinaigre de Jerez est un produit unique au monde, protégé par sa propre Appellation d'Origine Protégée depuis 1994. Il est élaboré exclusivement à partir de vins produits dans le Marco de Jerez et vieillit dans les mêmes fûts de chêne américain qui ont précédemment abrité des vins de Jerez, héritant ainsi d'une partie de leur complexité aromatique. Le système de criaderas et soleras—le même qui donne du caractère aux vins de Jerez—permet d'obtenir un vinaigre de qualité constante année après année, où les soutirages partiels sont compensés par du vinaigre plus jeune qui s'intègre progressivement avec le plus vieux. L'élevage minimum de 6 mois (pouvant s'étendre jusqu'à 2 ans dans cette catégorie) confère au vinaigre une acidité équilibrée et un profil aromatique qui le distingue de tout autre vinaigre au monde.",
+      "tastingNotes": {
+        "appearance": "Couleur acajou clair à moyen, brillante et propre. Larme dense qui descend lentement sur les parois du verre, indiquant une bonne structure et concentration.",
+        "nose": "Arômes propres et francs de vin évolué, avec des notes de fruits secs (amande, noisette), bois noble et légers nuances vinaigrées bien intégrées. Fond d'épices douces et souvenirs du vin de Jerez dont il provient.",
+        "palate": "Attaque acide mais équilibrée, sans agressivité. Acidité minimale de 70 g/L d'acide acétique qui se perçoit ronde et enveloppante. Rétro-olfaction persistante avec souvenirs du bois d'élevage et du vin de base. Finale propre et stimulante."
+      },
+      "pairings": {
+        "dishes": [
+          "Gaspacho andalou traditionnel",
+          "Salmorejo de Cordoue",
+          "Salade de tomate avec ventrèche",
+          "Escabèche de perdrix",
+          "Anchois marinés",
+          "Assaisonnement d'olives",
+          "Pipirrana",
+          "Salade de poivrons grillés"
+        ],
+        "cuisineTechniques": [
+          "Escabèches de poissons gras et viandes de gibier",
+          "Vinaigrettes classiques et émulsions froides",
+          "Marinades courtes pour viandes rouges",
+          "Pickles maison",
+          "Déglaçage de fonds de cuisson",
+          "Acidification de sauces et ragoûts",
+          "Assaisonnements de salades et légumes crus"
+        ],
+        "ingredients": [
+          "Huile d'olive vierge extra",
+          "Tomate mûre",
+          "Poivrons",
+          "Poissons gras (maquereau, sardine, anchois)",
+          "Viandes de petit gibier",
+          "Légumineuses cuites",
+          "Légumes à feuilles vertes",
+          "Ail et oignon"
+        ]
+      },
+      "serviceNotes": "Pour usage culinaire, aucune condition de service spéciale requise. En dégustations professionnelles, servir à température ambiante (18-20°C) dans un verre de dégustation de vin ou une cuillère de dégustation. Agiter doucement avant utilisation pour homogénéiser.",
+      "culinaryUses": "Vinaigre polyvalent d'usage quotidien en cuisine professionnelle. Idéal pour vinaigrettes de base, escabèches traditionnels, gaspachos et salmorejos. Excellent rapport qualité-prix pour préparations où le vinaigre est cuit ou mélangé avec d'autres ingrédients puissants. Dosage indicatif : 1 partie de vinaigre pour 3-4 parties d'huile dans les vinaigrettes. Dans les escabèches, utiliser généreusement avec du vin blanc et des épices."
+    },
+    "de": {
+      "name": "Sherry-Essig",
+      "shortDescription": "g.U.-Essig aus Weinen des Marco de Jerez, in Eichenfässern nach dem Criaderas- und Soleras-System gereift. Mindestreifung von 6 Monaten.",
+      "fullDescription": "Sherry-Essig ist ein weltweit einzigartiges Produkt, das seit 1994 durch seine eigene geschützte Ursprungsbezeichnung geschützt ist. Er wird ausschließlich aus Weinen hergestellt, die im Marco de Jerez produziert werden, und reift in denselben amerikanischen Eichenfässern, die zuvor Sherry-Weine enthielten, wodurch er einen Teil ihrer aromatischen Komplexität erbt. Das Criaderas- und Soleras-System—dasselbe, das Sherry-Weinen ihren Charakter verleiht—ermöglicht es, Jahr für Jahr einen Essig von konstanter Qualität zu erhalten, bei dem teilweise Entnahmen durch jüngeren Essig kompensiert werden, der sich allmählich mit dem älteren integriert. Die Mindestreifung von 6 Monaten (die in dieser Kategorie bis zu 2 Jahre dauern kann) verleiht dem Essig eine ausgewogene Säure und ein aromatisches Profil, das ihn von jedem anderen Essig der Welt unterscheidet.",
+      "tastingNotes": {
+        "appearance": "Helle bis mittlere Mahagonifarbe, brillant und klar. Dichte Tränen, die langsam an den Wänden des Glases herabfließen und eine gute Struktur und Konzentration anzeigen.",
+        "nose": "Saubere und offene Aromen von entwickeltem Wein, mit Noten von Nüssen (Mandel, Haselnuss), edlem Holz und leichten, gut integrierten Essigaromen. Hintergrund von sanften Gewürzen und Erinnerungen an den Sherry-Wein, aus dem er stammt.",
+        "palate": "Saurer aber ausgewogener Einstieg, ohne Aggressivität. Mindestsäure von 70 g/L Essigsäure, die als rund und umhüllend wahrgenommen wird. Anhaltender Nachgeschmack mit Erinnerungen an das Reifeholz und den Basiswein. Sauberer und anregender Abgang."
+      },
+      "pairings": {
+        "dishes": [
+          "Traditioneller andalusischer Gazpacho",
+          "Cordobanischer Salmorejo",
+          "Tomatensalat mit Thunfischbauch",
+          "Rebhuhn-Escabeche",
+          "Marinierte Sardellen",
+          "Olivenwürzung",
+          "Pipirrana",
+          "Gegrillter Paprikasalat"
+        ],
+        "cuisineTechniques": [
+          "Escabeches von fettem Fisch und Wildfleisch",
+          "Klassische Vinaigrettes und kalte Emulsionen",
+          "Kurze Marinaden für rotes Fleisch",
+          "Hausgemachte Pickles",
+          "Ablöschen von Kochbasen",
+          "Ansäuerung von Saucen und Eintöpfen",
+          "Dressings für Salate und rohes Gemüse"
+        ],
+        "ingredients": [
+          "Natives Olivenöl extra",
+          "Reife Tomate",
+          "Paprika",
+          "Fetter Fisch (Makrele, Sardine, Sardelle)",
+          "Kleinwildfleisch",
+          "Gekochte Hülsenfrüchte",
+          "Blattgemüse",
+          "Knoblauch und Zwiebel"
+        ]
+      },
+      "serviceNotes": "Für kulinarische Zwecke sind keine besonderen Servierbedingungen erforderlich. Bei professionellen Verkostungen bei Raumtemperatur (18-20°C) in einem Weinverkostungsglas oder Verkostungslöffel servieren. Vor Gebrauch sanft schütteln, um zu homogenisieren.",
+      "culinaryUses": "Vielseitiger Essig für den täglichen Gebrauch in professionellen Küchen. Ideal für Basis-Vinaigrettes, traditionelle Escabeches, Gazpachos und Salmorejos. Ausgezeichnetes Preis-Leistungs-Verhältnis für Zubereitungen, bei denen Essig gekocht oder mit anderen starken Zutaten gemischt wird. Empfohlene Dosierung: 1 Teil Essig zu 3-4 Teilen Öl in Vinaigrettes. Bei Escabeches großzügig zusammen mit Weißwein und Gewürzen verwenden."
+    },
+    "pt": {
+      "name": "Vinagre de Jerez",
+      "shortDescription": "Vinagre com DOP elaborado a partir de vinhos do Marco de Jerez, envelhecido em pipas de carvalho mediante o sistema de criaderas e soleras. Criação mínima de 6 meses.",
+      "fullDescription": "O Vinagre de Jerez é um produto único no mundo, amparado pela sua própria Denominação de Origem Protegida desde 1994. É elaborado exclusivamente a partir de vinhos produzidos no Marco de Jerez e envelhece nas mesmas pipas de carvalho americano que previamente albergaram vinhos de Jerez, herdando assim parte da sua complexidade aromática. O sistema de criaderas e soleras—o mesmo que dá caráter aos vinhos de Jerez—permite obter um vinagre de qualidade constante ano após ano, onde as sacas parciais se compensam com vinagre mais jovem que se integra gradualmente com o mais envelhecido. A criação mínima de 6 meses (podendo estender-se até 2 anos nesta categoria) confere ao vinagre uma acidez equilibrada e um perfil aromático que o distingue de qualquer outro vinagre do mundo.",
+      "tastingNotes": {
+        "appearance": "Cor mogno claro a médio, brilhante e limpo. Lágrima densa que desce lentamente pelas paredes do copo, indicando boa estrutura e concentração.",
+        "nose": "Aromas limpos e francos de vinho evoluído, com notas de frutos secos (amêndoa, avelã), madeira nobre e ligeiros matizes avinagrados bem integrados. Fundo de especiarias suaves e memórias do vinho de Jerez de que procede.",
+        "palate": "Entrada ácida mas equilibrada, sem agressividade. Acidez mínima de 70 g/L de ácido acético que se percebe redonda e envolvente. Retrogosto persistente com memórias da madeira de criação e do vinho base. Final limpo e estimulante."
+      },
+      "pairings": {
+        "dishes": [
+          "Gaspacho andaluz tradicional",
+          "Salmorejo cordobês",
+          "Salada de tomate com ventresca",
+          "Escabeche de perdiz",
+          "Boquerones em vinagre",
+          "Tempero de azeitonas",
+          "Pipirrana",
+          "Salada de pimentos assados"
+        ],
+        "cuisineTechniques": [
+          "Escabeches de peixes azuis e carnes de caça",
+          "Vinagres clássicas e emulsões frias",
+          "Marinados curtos para carnes vermelhas",
+          "Pickles caseiros",
+          "Deglaçage de fundos de cozedura",
+          "Acidificação de molhos e guisados",
+          "Temperos de saladas e vegetais crus"
+        ],
+        "ingredients": [
+          "Azeite virgem extra",
+          "Tomate maduro",
+          "Pimentos",
+          "Peixes azuis (cavala, sardinha, boqueirão)",
+          "Carnes de caça menor",
+          "Leguminosas cozidas",
+          "Vegetais de folha verde",
+          "Alho e cebola"
+        ]
+      },
+      "serviceNotes": "Para uso em cozinha, não requer condições especiais de serviço. Em provas profissionais, servir à temperatura ambiente (18-20°C) em copo de prova de vinho ou em colher de degustação. Agitar suavemente antes de usar para homogeneizar.",
+      "culinaryUses": "Vinagre versátil de uso diário em cozinha profissional. Ideal para vinagres base, escabeches tradicionais, gaspachos e salmorejos. Excelente relação qualidade-preço para preparações onde o vinagre se cozinha ou se mistura com outros ingredientes potentes. Dosagem orientativa: 1 parte de vinagre por 3-4 partes de azeite em vinagres. Em escabeches, usar generosamente junto com vinho branco e especiarias."
+    },
+    "it": {
+      "name": "Aceto di Jerez",
+      "shortDescription": "Aceto DOP elaborato a partire da vini del Marco de Jerez, invecchiato in botti di rovere mediante il sistema di criaderas e soleras. Invecchiamento minimo di 6 mesi.",
+      "fullDescription": "L'Aceto di Jerez è un prodotto unico al mondo, protetto dalla propria Denominazione di Origine Protetta dal 1994. È elaborato esclusivamente a partire da vini prodotti nel Marco de Jerez e invecchia nelle stesse botti di rovere americano che precedentemente hanno contenuto vini di Jerez, ereditando così parte della loro complessità aromatica. Il sistema di criaderas e soleras—lo stesso che dà carattere ai vini di Jerez—permette di ottenere un aceto di qualità costante anno dopo anno, dove i prelievi parziali sono compensati con aceto più giovane che si integra gradualmente con il più vecchio. L'invecchiamento minimo di 6 mesi (che può estendersi fino a 2 anni in questa categoria) conferisce all'aceto un'acidità equilibrata e un profilo aromatico che lo distingue da qualsiasi altro aceto al mondo.",
+      "tastingNotes": {
+        "appearance": "Colore mogano chiaro a medio, brillante e pulito. Lacrima densa che scende lentamente sulle pareti del bicchiere, indicando buona struttura e concentrazione.",
+        "nose": "Aromi puliti e franchi di vino evoluto, con note di frutta secca (mandorla, nocciola), legno nobile e leggere sfumature acetiche ben integrate. Fondo di spezie dolci e ricordi del vino di Jerez da cui proviene.",
+        "palate": "Entrata acida ma equilibrata, senza aggressività. Acidità minima di 70 g/L di acido acetico che si percepisce rotonda e avvolgente. Retrogusto persistente con ricordi del legno di invecchiamento e del vino base. Finale pulito e stimolante."
+      },
+      "pairings": {
+        "dishes": [
+          "Gazpacho andaluso tradizionale",
+          "Salmorejo cordobese",
+          "Insalata di pomodoro con ventresca",
+          "Escabeche di pernice",
+          "Acciughe marinate",
+          "Condimento di olive",
+          "Pipirrana",
+          "Insalata di peperoni arrostiti"
+        ],
+        "cuisineTechniques": [
+          "Escabeche di pesci grassi e carni di selvaggina",
+          "Vinaigrette classiche ed emulsioni fredde",
+          "Marinature brevi per carni rosse",
+          "Sottaceti casalinghi",
+          "Deglassatura di fondi di cottura",
+          "Acidificazione di salse e stufati",
+          "Condimenti di insalate e verdure crude"
+        ],
+        "ingredients": [
+          "Olio extravergine d'oliva",
+          "Pomodoro maturo",
+          "Peperoni",
+          "Pesci grassi (sgombro, sardina, acciuga)",
+          "Carni di piccola selvaggina",
+          "Legumi cotti",
+          "Verdure a foglia verde",
+          "Aglio e cipolla"
+        ]
+      },
+      "serviceNotes": "Per uso culinario, non richiede condizioni di servizio speciali. In degustazioni professionali, servire a temperatura ambiente (18-20°C) in bicchiere da degustazione di vino o in cucchiaio da degustazione. Agitare delicatamente prima dell'uso per omogeneizzare.",
+      "culinaryUses": "Aceto versatile per uso quotidiano in cucina professionale. Ideale per vinaigrette base, escabeche tradizionali, gazpacho e salmorejo. Eccellente rapporto qualità-prezzo per preparazioni dove l'aceto viene cotto o mescolato con altri ingredienti forti. Dosaggio indicativo: 1 parte di aceto per 3-4 parti di olio nelle vinaigrette. Negli escabeche, usare generosamente insieme a vino bianco e spezie."
+    },
+    "zh": {
+      "name": "赫雷斯醋",
+      "shortDescription": "采用赫雷斯产区葡萄酒酿制的PDO醋,在橡木桶中使用克里亚德拉斯和索莱拉系统陈酿。最低陈酿6个月。",
+      "fullDescription": "赫雷斯醋是世界上独一无二的产品,自1994年起受到其自己的原产地名称保护。它完全由赫雷斯产区生产的葡萄酒制成,并在之前盛放过赫雷斯葡萄酒的美国橡木桶中陈酿,从而继承了其部分芳香复杂性。克里亚德拉斯和索莱拉系统——赋予赫雷斯葡萄酒特性的同一系统——使得年复一年获得质量稳定的醋成为可能,其中部分提取用年轻醋补偿,逐渐与较老的醋融合。最低6个月的陈酿(在此类别中可延长至2年)赋予醋平衡的酸度和芳香特征,使其与世界上任何其他醋区别开来。",
+      "tastingNotes": {
+        "appearance": "浅至中等红褐色,明亮清澈。浓密的酒泪缓慢沿杯壁下降,表明良好的结构和浓度。",
+        "nose": "清洁而坦率的陈年葡萄酒香气,带有坚果(杏仁、榛子)、高贵木材和轻微的醋味细微差别,融合良好。柔和香料的底蕴和来源赫雷斯葡萄酒的记忆。",
+        "palate": "酸味但平衡的入口,没有侵略性。最低70克/升醋酸的酸度,感觉圆润而包裹。持久的余韵,带有陈酿木材和基础酒的记忆。干净而刺激的余味。"
+      },
+      "pairings": {
+        "dishes": [
+          "传统安达卢西亚凉菜汤",
+          "科尔多瓦萨尔莫雷霍",
+          "金枪鱼腹肉番茄沙拉",
+          "鹧鸪腌渍",
+          "醋渍凤尾鱼",
+          "橄榄调味",
+          "皮皮拉纳",
+          "烤辣椒沙拉"
+        ],
+        "cuisineTechniques": [
+          "油性鱼和野味肉的腌渍",
+          "经典油醋汁和冷乳液",
+          "红肉短时腌制",
+          "自制泡菜",
+          "烹饪底料去釉",
+          "酱汁和炖菜的酸化",
+          "沙拉和生蔬菜调味"
+        ],
+        "ingredients": [
+          "特级初榨橄榄油",
+          "成熟番茄",
+          "辣椒",
+          "油性鱼(鲭鱼、沙丁鱼、凤尾鱼)",
+          "小型野味肉",
+          "煮熟的豆类",
+          "绿叶蔬菜",
+          "大蒜和洋葱"
+        ]
+      },
+      "serviceNotes": "用于烹饪,不需要特殊的侍酒条件。在专业品鉴中,在室温(18-20°C)下用葡萄酒品鉴杯或品鉴勺供应。使用前轻轻摇晃以均匀化。",
+      "culinaryUses": "专业厨房日常使用的多用途醋。非常适合基础油醋汁、传统腌渍、凉菜汤和萨尔莫雷霍。对于醋被烹饪或与其他强烈成分混合的制作,性价比极佳。建议用量:油醋汁中1份醋配3-4份油。在腌渍中,与白葡萄酒和香料一起慷慨使用。"
+    },
+    "ja": {
+      "name": "ヘレス酢",
+      "shortDescription": "ヘレス産区のワインから作られたPDO酢、クリアデラスとソレラシステムを使用してオーク樽で熟成。最低熟成期間6ヶ月。",
+      "fullDescription": "ヘレス酢は世界で唯一の製品で、1994年以来独自の原産地呼称保護によって保護されています。ヘレス産区で生産されたワインのみから作られ、以前にヘレスワインを収容していた同じアメリカンオーク樽で熟成し、その芳香の複雑さの一部を受け継ぎます。クリアデラスとソレラシステム—ヘレスワインに特性を与えるのと同じシステム—により、年々一貫した品質の酢を得ることができ、部分的な引き出しは若い酢で補償され、徐々に古い酢と統合されます。最低6ヶ月の熟成(このカテゴリーでは最大2年まで延長可能)により、酢にバランスの取れた酸味と、世界の他のどの酢とも区別される芳香プロファイルを与えます。",
+      "tastingNotes": {
+        "appearance": "明るいから中程度のマホガニー色、明るく清澄。グラスの壁をゆっくりと下る濃密な涙、良い構造と濃度を示す。",
+        "nose": "進化したワインの清潔で率直な香り、ナッツ(アーモンド、ヘーゼルナッツ)、高貴な木材、よく統合された軽い酢のニュアンスの香り。柔らかいスパイスの背景と、由来するヘレスワインの記憶。",
+        "palate": "酸味があるがバランスの取れたアタック、攻撃性なし。70g/Lの酢酸の最低酸度、丸く包み込むように感じられる。熟成木材とベースワインの記憶を持つ持続的な余韻。清潔で刺激的なフィニッシュ。"
+      },
+      "pairings": {
+        "dishes": [
+          "伝統的なアンダルシアのガスパチョ",
+          "コルドバのサルモレホ",
+          "マグロの腹身入りトマトサラダ",
+          "ヤマウズラのエスカベッシュ",
+          "マリネアンチョビ",
+          "オリーブドレッシング",
+          "ピピラナ",
+          "ローストペッパーサラダ"
+        ],
+        "cuisineTechniques": [
+          "脂の多い魚と野生肉のエスカベッシュ",
+          "クラシックビネグレットと冷たいエマルジョン",
+          "赤身肉の短時間マリネ",
+          "自家製ピクルス",
+          "調理ベースのデグラッセ",
+          "ソースとシチューの酸性化",
+          "サラダと生野菜のドレッシング"
+        ],
+        "ingredients": [
+          "エクストラバージンオリーブオイル",
+          "熟したトマト",
+          "ピーマン",
+          "脂の多い魚(サバ、イワシ、アンチョビ)",
+          "小型野生肉",
+          "調理済み豆類",
+          "葉物野菜",
+          "ニンニクと玉ねぎ"
+        ]
+      },
+      "serviceNotes": "料理用途では、特別な提供条件は不要です。プロの試飲では、室温(18〜20°C)でワイン試飲グラスまたは試飲スプーンで提供します。使用前に軽く振って均質化します。",
+      "culinaryUses": "プロのキッチンでの日常使用のための多用途酢。ベースビネグレット、伝統的なエスカベッシュ、ガスパチョ、サルモレホに最適。酢が調理されたり、他の強い材料と混合される調理に優れたコストパフォーマンス。推奨用量:ビネグレットで酢1部に対してオイル3〜4部。エスカベッシュでは、白ワインとスパイスと一緒に惜しみなく使用します。"
     }
   },
   
@@ -82,13 +383,15 @@
   
   "meta": {
     "createdAt": "2026-08-28T12:00:00Z",
-    "updatedAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-29T12:00:00Z",
     "verifiedAt": "2026-08-28T12:00:00Z",
     "verificationSources": [
       "https://www.vinagredejerez.org",
       "Consejo Regulador DOP Vinagre de Jerez"
     ],
-    "status": "verified"
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
   },
   
   "relations": {

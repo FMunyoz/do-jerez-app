@@ -226,6 +226,135 @@
         ]
       },
       "serviceNotes": "冷やして提供:12-14°C。甘口ワイングラスまたはカタビノス。開栓後も非常に安定:数ヶ月保存可能。クリームは、そのアクセスしやすいプロファイルにより、ヘレスの世界への優れた入門ワインです。クラシックカクテルの材料としてもよく機能します。プロフェッショナルなサービスでは、甘口ポートまたはマデイラの代替として提供することを検討してください。"
+    },
+    "pt": {
+      "name": "Cream",
+      "shortDescription": "Vinho generoso de licor doce, elaborado a partir de Oloroso com adição de vinho doce (geralmente Pedro Ximénez). Untuoso, complexo e acessível.",
+      "fullDescription": "O Cream é o vinho generoso de licor mais popular do Marco de Jerez, especialmente em mercados internacionais como o Reino Unido, onde nasceu o seu nome no século XIX. É elaborado a partir de um Oloroso de qualidade ao qual se adiciona vinho doce natural, geralmente Pedro Ximénez, embora também se possa usar Moscatel ou mosto concentrado retificado. Esta mistura ('cabeceo') combina a estrutura, complexidade e notas de frutos secos do Oloroso com a doçura, untuosidade e notas de passificação do vinho doce. O resultado é um vinho equilibrado, acessível e versátil, que conserva a profundidade do Oloroso mas com um perfil mais amável e guloso. A proporção de doce varia segundo o estilo de cada bodega, mas o Cream situa-se sempre na categoria de vinho doce (mais de 115 g/L de açúcar residual).",
+      "tastingNotes": {
+        "appearance": "Cor mogno escuro a ébano, com reflexos acobreados e alaranjados. Brilhante e profundo. Lágrima densa e glicérica, evidenciando o seu conteúdo de açúcar e corpo.",
+        "nose": "Nariz complexo que combina as notas do Oloroso (noz, frutos secos torrados, couro, especiarias) com as do vinho doce (passas, figos, tâmaras, café, chocolate). Fundo de caramelo, baunilha, melaço e especiarias doces. Harmonioso e envolvente.",
+        "palate": "Entrada doce e untuosa, com a doçura bem integrada com a estrutura do Oloroso. Corpo pleno e aveludado. Sabor de frutos secos, passas, caramelo e especiarias, com um fundo de noz e madeira nobre herdado do Oloroso. Final longo e persistente, com equilíbrio entre doçura e amargor nobre."
+      },
+      "pairings": {
+        "dishes": [
+          "Tarte de nozes e caramelo",
+          "Brownie de chocolate com nozes",
+          "Queijo azul com marmelada",
+          "Foie gras com redução de Pedro Ximénez",
+          "Tarte de maçã com canela",
+          "Gelado de nougat ou praliné",
+          "Pudim de tâmaras (sticky toffee pudding)",
+          "Crumble de frutas com especiarias",
+          "Queijo Stilton com nozes",
+          "Frutos secos caramelizados"
+        ],
+        "cuisineTechniques": [
+          "Sobremesas com frutos secos e caramelo",
+          "Molhos doces para carnes (pato, porco)",
+          "Glacês com especiarias",
+          "Reduções para sobremesas",
+          "[EDITORIAL] Base para cocktails clássicos",
+          "Harmonizações com queijos azuis"
+        ],
+        "ingredients": [
+          "Frutos secos (nozes, amêndoas, avelãs)",
+          "Chocolate de leite e negro",
+          "Caramelo e toffee",
+          "Queijos azuis",
+          "Maçã e pera",
+          "Especiarias doces (canela, noz-moscada)",
+          "Tâmaras e figos",
+          "Marmelada"
+        ]
+      },
+      "serviceNotes": "Servir fresco: 12-14°C. Copo de vinho doce ou catavinos. Muito estável após a abertura: pode conservar-se meses. O Cream é um excelente vinho de iniciação ao mundo do Jerez pelo seu perfil acessível. Também funciona bem como ingrediente em coquetelaria clássica. Para serviço profissional, considerar oferecer como alternativa ao Porto ou Madeira doce."
+    },
+    "it": {
+      "name": "Cream",
+      "shortDescription": "Vino generoso de licor dolce, elaborato a partire da Oloroso con aggiunta di vino dolce (generalmente Pedro Ximénez). Untuoso, complesso e accessibile.",
+      "fullDescription": "Il Cream è il vino generoso de licor più popolare del Marco de Jerez, specialmente nei mercati internazionali come il Regno Unito, dove nacque il suo nome nel XIX secolo. Si elabora partendo da un Oloroso di qualità al quale si aggiunge vino dolce naturale, generalmente Pedro Ximénez, benché si possa usare anche Moscatel o mosto concentrato rettificato. Questa miscela ('cabeceo') combina la struttura, complessità e note di frutta secca dell'Oloroso con la dolcezza, untuosità e note di appassimento del vino dolce. Il risultato è un vino equilibrato, accessibile e versatile, che conserva la profondità dell'Oloroso ma con un profilo più amabile e goloso. La proporzione di dolce varia secondo lo stile di ogni bodega, ma il Cream si situa sempre nella categoria di vino dolce (più di 115 g/L di zucchero residuo).",
+      "tastingNotes": {
+        "appearance": "Colore mogano scuro a ebano, con riflessi ramati e arancioni. Brillante e profondo. Lacrima densa e glicerica, evidenziando il suo contenuto di zucchero e corpo.",
+        "nose": "Naso complesso che combina le note dell'Oloroso (noce, frutta secca tostata, cuoio, spezie) con quelle del vino dolce (uvetta, fichi, datteri, caffè, cioccolato). Fondo di caramello, vaniglia, melassa e spezie dolci. Armonioso e avvolgente.",
+        "palate": "Entrata dolce e untuosa, con la dolcezza ben integrata con la struttura dell'Oloroso. Corpo pieno e vellutato. Sapore di frutta secca, uvetta, caramello e spezie, con un fondo di noce e legno nobile ereditato dall'Oloroso. Finale lungo e persistente, con equilibrio tra dolcezza e amaro nobile."
+      },
+      "pairings": {
+        "dishes": [
+          "Crostata di noci e caramello",
+          "Brownie al cioccolato con noci",
+          "Formaggio erborinato con cotognata",
+          "Foie gras con riduzione di Pedro Ximénez",
+          "Crostata di mele con cannella",
+          "Gelato al torrone o pralinato",
+          "Pudding ai datteri (sticky toffee pudding)",
+          "Crumble di frutta con spezie",
+          "Formaggio Stilton con noci",
+          "Frutta secca caramellata"
+        ],
+        "cuisineTechniques": [
+          "Dolci con frutta secca e caramello",
+          "Salse dolci per carni (anatra, maiale)",
+          "Glasse con spezie",
+          "Riduzioni per dolci",
+          "[EDITORIAL] Base per cocktail classici",
+          "Abbinamenti con formaggi erborinati"
+        ],
+        "ingredients": [
+          "Frutta secca (noci, mandorle, nocciole)",
+          "Cioccolato al latte e fondente",
+          "Caramello e toffee",
+          "Formaggi erborinati",
+          "Mela e pera",
+          "Spezie dolci (cannella, noce moscata)",
+          "Datteri e fichi",
+          "Cotognata"
+        ]
+      },
+      "serviceNotes": "Servire fresco: 12-14°C. Bicchiere da vino dolce o catavinos. Molto stabile dopo l'apertura: può conservarsi mesi. Il Cream è un eccellente vino d'iniziazione al mondo del Jerez per il suo profilo accessibile. Funziona anche bene come ingrediente in cocktail classici. Per servizio professionale, considerare di offrire come alternativa al Porto o Madeira dolce."
+    },
+    "zh": {
+      "name": "奶油雪莉 (Cream)",
+      "shortDescription": "由Oloroso加入甜酒(通常为Pedro Ximénez)酿制的甜型加强葡萄酒。醇厚、复杂且易于接受。",
+      "fullDescription": "奶油雪莉是赫雷斯产区最受欢迎的甜型加强葡萄酒,尤其在英国等国际市场深受欢迎,其名称诞生于19世纪。它以优质Oloroso为基础,加入天然甜酒,通常是Pedro Ximénez,也可使用Moscatel或浓缩整流葡萄汁。这种混合('cabeceo')将Oloroso的结构、复杂性和坚果香气与甜酒的甜度、醇厚度和葡萄干香气相结合。其结果是一款平衡、易于接受且用途广泛的葡萄酒,保留了Oloroso的深度,但具有更亲切和诱人的风格。甜度比例因各酒庄风格而异,但奶油雪莉始终属于甜酒类别(残糖超过115克/升)。",
+      "tastingNotes": {
+        "appearance": "深红木色至乌木色,带有铜色和橙色反射。明亮而深邃。浓密而富含甘油的酒泪,显示其糖分含量和酒体。",
+        "nose": "复杂的香气,结合了Oloroso的香调(核桃、烤坚果、皮革、香料)和甜酒的香调(葡萄干、无花果、椰枣、咖啡、巧克力)。焦糖、香草、糖浆和甜香料的底蕴。和谐而包裹性强。",
+        "palate": "甜美而醇厚的入口,甜度与Oloroso的结构完美融合。饱满而天鹅绒般的酒体。坚果、葡萄干、焦糖和香料的风味,带有从Oloroso继承的核桃和高贵木材的底蕴。悠长而持久的余味,甜度与高贵的苦味之间达到平衡。"
+      },
+      "pairings": {
+        "dishes": [
+          "核桃焦糖挞",
+          "核桃巧克力布朗尼",
+          "蓝纹奶酪配榅桲酱",
+          "鹅肝配Pedro Ximénez还原酱",
+          "肉桂苹果挞",
+          "牛轧糖或果仁糖冰淇淋",
+          "椰枣布丁(太妃糖布丁)",
+          "香料水果酥",
+          "斯蒂尔顿奶酪配核桃",
+          "焦糖坚果"
+        ],
+        "cuisineTechniques": [
+          "坚果和焦糖甜点",
+          "肉类甜酱(鸭肉、猪肉)",
+          "香料糖霜",
+          "甜点还原酱",
+          "[EDITORIAL] 经典鸡尾酒基酒",
+          "蓝纹奶酪搭配"
+        ],
+        "ingredients": [
+          "坚果(核桃、杏仁、榛子)",
+          "牛奶巧克力和黑巧克力",
+          "焦糖和太妃糖",
+          "蓝纹奶酪",
+          "苹果和梨",
+          "甜香料(肉桂、肉豆蔻)",
+          "椰枣和无花果",
+          "榅桲酱"
+        ]
+      },
+      "serviceNotes": "冷藏侍酒:12-14°C。甜酒杯或catavinos品酒杯。开瓶后非常稳定:可保存数月。奶油雪莉因其易于接受的风格,是进入赫雷斯世界的绝佳入门酒。它也可作为经典鸡尾酒的配料。对于专业侍酒服务,可考虑作为甜型波特或马德拉的替代品。"
     }
   },
   

@@ -23,7 +23,7 @@
       },
       "pairings": {
         "dishes": [
-          "[EDITORIAL] Vinos de meditación: maridaje consigo mismos",
+          "Vinos de meditación: maridaje consigo mismos",
           "Quesos azules de larga curación (Cabrales añejo, Roquefort)",
           "Foie gras de máxima calidad",
           "Chocolate negro de origen (70%+)",
@@ -33,7 +33,7 @@
           "Postres de alta pastelería con frutos secos y especias"
         ],
         "cuisineTechniques": [
-          "[EDITORIAL] Uso excepcional en alta cocina: gotas de acabado",
+          "Uso excepcional en alta cocina: gotas de acabado",
           "Reducciones mínimas para salsas de autor",
           "Maridajes de contemplación gastronómica",
           "Cierres de menú degustación"
@@ -49,6 +49,272 @@
         ]
       },
       "serviceNotes": "Servir a temperatura ambiente o ligeramente fresco: 16-18°C para los secos (Amontillado, Oloroso, Palo Cortado VOS), 14-16°C para el Pedro Ximénez VOS. Copa amplia tipo Borgoña o copa de coñac para apreciar la complejidad aromática. Servir cantidades pequeñas (30-50 ml): son vinos de contemplación, no de consumo abundante. Dejar airear en copa varios minutos antes de catar. Extremadamente estables: pueden conservarse años tras la apertura. Precio elevado justificado por décadas de crianza."
+    },
+    "en": {
+      "name": "VOS (Vinum Optimum Signatum)",
+      "shortDescription": "Quality designation for Sherry wines with over 20 years of certified average age. Applies to Amontillado, Oloroso, Palo Cortado and Pedro Ximénez.",
+      "fullDescription": "VOS (Vinum Optimum Signatum, or 'Very Old Sherry' in its English version) is a quality designation certified by the Regulatory Council that guarantees an average age exceeding 20 years in the criaderas and soleras system. This certification can only be applied to four wine types: Amontillado, Oloroso, Palo Cortado and Pedro Ximénez. Age verification is performed through carbon-14 analysis and other scientific methods, in addition to documentary traceability of the soleras. VOS wines represent the upper tier of quality in the Marco de Jerez, surpassed only by VORS (30+ years). They are wines of extraordinary complexity, concentration and depth, where decades of oxidative aging have developed layers of aromas and flavors impossible to replicate. Each type (Amontillado VOS, Oloroso VOS, Palo Cortado VOS, Pedro Ximénez VOS) maintains its distinctive character but elevated to its maximum expression.",
+      "tastingNotes": {
+        "appearance": "Varies according to base type: from intense dark amber (Amontillado VOS) to jet black (Pedro Ximénez VOS). All show extraordinary concentration, with dense and slow tears. Deep shine with rims that may show greenish tones (noble oxidation) or iodine.",
+        "nose": "Extraordinary aromatic complexity, impossible to describe exhaustively. Overlapping layers of aromas that constantly evolve in the glass. Common notes: very toasted nuts, old leather, pipe tobacco, ancient spices, noble varnish, incense, beeswax. Each type adds its distinctive notes: Amontillado VOS maintains its pungent elegance; Oloroso VOS its walnut power; Palo Cortado VOS its duality; PX VOS its raisining concentration.",
+        "palate": "Entry of extraordinary concentration and complexity. Textures ranging from silkiness (Amontillado VOS) to extreme unctuousness (PX VOS). Deep, long flavors, with multiple layers unfolding on the palate. Endless finish, several minutes of persistence, with aftertaste that evolves and reveals new nuances. Masterful balance between all elements."
+      },
+      "pairings": {
+        "dishes": [
+          "Meditation wines: pairing with themselves",
+          "Long-aged blue cheeses (aged Cabrales, Roquefort)",
+          "Highest quality foie gras",
+          "Single-origin dark chocolate (70%+)",
+          "Habanos and premium cigars (traditional pairing)",
+          "Exceptional quality nuts",
+          "Gran reserva acorn-fed Iberian ham (only with dry VOS)",
+          "High pastry desserts with nuts and spices"
+        ],
+        "cuisineTechniques": [
+          "Exceptional use in haute cuisine: finishing drops",
+          "Minimal reductions for signature sauces",
+          "Gastronomic contemplation pairings",
+          "Tasting menu closures"
+        ],
+        "ingredients": [
+          "Highest quality and maturation ingredients",
+          "Aged blue cheeses",
+          "Foie gras",
+          "Single-origin dark chocolate",
+          "Premium nuts",
+          "Noble spices",
+          "Black truffle (with dry VOS)"
+        ]
+      },
+      "serviceNotes": "Serve at room temperature or slightly cool: 16-18°C for dry wines (Amontillado, Oloroso, Palo Cortado VOS), 14-16°C for Pedro Ximénez VOS. Wide glass like Burgundy or cognac glass to appreciate aromatic complexity. Serve small quantities (30-50 ml): these are contemplation wines, not for abundant consumption. Let aerate in glass several minutes before tasting. Extremely stable: can be kept for years after opening. High price justified by decades of aging."
+    },
+    "fr": {
+      "name": "VOS (Vinum Optimum Signatum)",
+      "shortDescription": "Mention de qualité pour vins de Jerez avec plus de 20 ans d'âge moyen certifié. S'applique à Amontillado, Oloroso, Palo Cortado et Pedro Ximénez.",
+      "fullDescription": "VOS (Vinum Optimum Signatum, ou 'Very Old Sherry' dans sa version anglophone) est une mention de qualité certifiée par le Conseil Régulateur qui garantit un âge moyen supérieur à 20 ans dans le système de criaderas et soleras. Cette certification ne peut s'appliquer qu'à quatre types de vin : Amontillado, Oloroso, Palo Cortado et Pedro Ximénez. La vérification de l'âge se fait par analyse au carbone-14 et autres méthodes scientifiques, en plus de la traçabilité documentaire des soleras. Les vins VOS représentent l'échelon supérieur de qualité dans le Marco de Jerez, dépassés seulement par les VORS (30+ ans). Ce sont des vins d'extraordinaire complexité, concentration et profondeur, où des décennies d'élevage oxydatif ont développé des couches d'arômes et saveurs impossibles à reproduire. Chaque type (Amontillado VOS, Oloroso VOS, Palo Cortado VOS, Pedro Ximénez VOS) maintient son caractère distinctif mais élevé à son expression maximale.",
+      "tastingNotes": {
+        "appearance": "Varie selon le type de base : de l'ambre foncé intense (Amontillado VOS) au noir de jais (Pedro Ximénez VOS). Tous montrent une concentration extraordinaire, avec des larmes denses et lentes. Brillance profonde avec des bords qui peuvent montrer des tons verdâtres (oxydation noble) ou iodés.",
+        "nose": "Complexité aromatique extraordinaire, impossible à décrire exhaustivement. Couches superposées d'arômes qui évoluent constamment dans le verre. Notes communes : fruits secs très grillés, cuir vieux, tabac à pipe, épices anciennes, vernis noble, encens, cire d'abeille. Chaque type ajoute ses notes distinctives : l'Amontillado VOS maintient son élégance piquante ; l'Oloroso VOS sa puissance de noix ; le Palo Cortado VOS sa dualité ; le PX VOS sa concentration de passerillage.",
+        "palate": "Attaque d'extraordinaire concentration et complexité. Textures allant de la soyosité (Amontillado VOS) à l'onctuosité extrême (PX VOS). Saveurs profondes, longues, avec de multiples couches qui se déploient sur le palais. Finale interminable, de plusieurs minutes de persistance, avec rétro-olfaction qui évolue et révèle de nouvelles nuances. Équilibre magistral entre tous les éléments."
+      },
+      "pairings": {
+        "dishes": [
+          "Vins de méditation : accord avec eux-mêmes",
+          "Fromages bleus de longue maturation (Cabrales vieux, Roquefort)",
+          "Foie gras de qualité maximale",
+          "Chocolat noir d'origine (70%+)",
+          "Habanos et cigares premium (accord traditionnel)",
+          "Fruits secs de qualité exceptionnelle",
+          "Jambon ibérique de bellota gran reserva (seulement avec VOS secs)",
+          "Desserts de haute pâtisserie avec fruits secs et épices"
+        ],
+        "cuisineTechniques": [
+          "Usage exceptionnel en haute cuisine : gouttes de finition",
+          "Réductions minimales pour sauces d'auteur",
+          "Accords de contemplation gastronomique",
+          "Clôtures de menu dégustation"
+        ],
+        "ingredients": [
+          "Ingrédients de qualité maximale et maturation",
+          "Fromages bleus vieillis",
+          "Foie gras",
+          "Chocolat noir d'origine",
+          "Fruits secs premium",
+          "Épices nobles",
+          "Truffe noire (avec VOS secs)"
+        ]
+      },
+      "serviceNotes": "Servir à température ambiante ou légèrement frais : 16-18°C pour les secs (Amontillado, Oloroso, Palo Cortado VOS), 14-16°C pour le Pedro Ximénez VOS. Verre large type Bourgogne ou verre à cognac pour apprécier la complexité aromatique. Servir de petites quantités (30-50 ml) : ce sont des vins de contemplation, pas de consommation abondante. Laisser aérer dans le verre plusieurs minutes avant de déguster. Extrêmement stables : peuvent se conserver des années après ouverture. Prix élevé justifié par des décennies d'élevage."
+    },
+    "de": {
+      "name": "VOS (Vinum Optimum Signatum)",
+      "shortDescription": "Qualitätsbezeichnung für Sherry-Weine mit über 20 Jahren zertifiziertem Durchschnittsalter. Gilt für Amontillado, Oloroso, Palo Cortado und Pedro Ximénez.",
+      "fullDescription": "VOS (Vinum Optimum Signatum, oder 'Very Old Sherry' in seiner englischen Version) ist eine vom Regulierungsrat zertifizierte Qualitätsbezeichnung, die ein Durchschnittsalter von über 20 Jahren im Criaderas- und Soleras-System garantiert. Diese Zertifizierung kann nur auf vier Weintypen angewendet werden: Amontillado, Oloroso, Palo Cortado und Pedro Ximénez. Die Altersüberprüfung erfolgt durch Kohlenstoff-14-Analyse und andere wissenschaftliche Methoden, zusätzlich zur dokumentarischen Rückverfolgbarkeit der Soleras. VOS-Weine repräsentieren die obere Qualitätsstufe im Marco de Jerez, nur übertroffen von VORS (30+ Jahre). Sie sind Weine von außergewöhnlicher Komplexität, Konzentration und Tiefe, bei denen Jahrzehnte oxidativer Reifung Schichten von Aromen und Geschmäckern entwickelt haben, die unmöglich zu reproduzieren sind. Jeder Typ (Amontillado VOS, Oloroso VOS, Palo Cortado VOS, Pedro Ximénez VOS) behält seinen charakteristischen Charakter bei, aber auf seinen maximalen Ausdruck erhöht.",
+      "tastingNotes": {
+        "appearance": "Variiert je nach Basistyp: von intensivem dunklem Bernstein (Amontillado VOS) bis pechschwarz (Pedro Ximénez VOS). Alle zeigen außergewöhnliche Konzentration mit dichten und langsamen Tränen. Tiefer Glanz mit Rändern, die grünliche Töne (edle Oxidation) oder Jod zeigen können.",
+        "nose": "Außergewöhnliche aromatische Komplexität, unmöglich erschöpfend zu beschreiben. Überlappende Schichten von Aromen, die sich ständig im Glas entwickeln. Gemeinsame Noten: sehr geröstete Nüsse, altes Leder, Pfeifentabak, alte Gewürze, edler Lack, Weihrauch, Bienenwachs. Jeder Typ fügt seine charakteristischen Noten hinzu: Amontillado VOS behält seine stechende Eleganz; Oloroso VOS seine Walnusskraft; Palo Cortado VOS seine Dualität; PX VOS seine Rosinenkonzentration.",
+        "palate": "Einstieg von außergewöhnlicher Konzentration und Komplexität. Texturen von Seidigkeit (Amontillado VOS) bis extreme Geschmeidigkeit (PX VOS). Tiefe, lange Geschmäcker mit mehreren Schichten, die sich am Gaumen entfalten. Endloser Abgang, mehrere Minuten Persistenz, mit Nachgeschmack, der sich entwickelt und neue Nuancen offenbart. Meisterhafte Balance zwischen allen Elementen."
+      },
+      "pairings": {
+        "dishes": [
+          "Meditationsweine: Paarung mit sich selbst",
+          "Lang gereifte Blauschimmelkäse (gereifter Cabrales, Roquefort)",
+          "Foie gras höchster Qualität",
+          "Single-Origin dunkle Schokolade (70%+)",
+          "Habanos und Premium-Zigarren (traditionelle Paarung)",
+          "Nüsse außergewöhnlicher Qualität",
+          "Gran Reserva Eichelmast-Iberico-Schinken (nur mit trockenen VOS)",
+          "Hochwertige Konditorei-Desserts mit Nüssen und Gewürzen"
+        ],
+        "cuisineTechniques": [
+          "Außergewöhnliche Verwendung in Haute Cuisine: Finishing-Tropfen",
+          "Minimale Reduktionen für Signature-Saucen",
+          "Gastronomische Kontemplations-Paarungen",
+          "Verkostungsmenü-Abschlüsse"
+        ],
+        "ingredients": [
+          "Zutaten höchster Qualität und Reifung",
+          "Gereifte Blauschimmelkäse",
+          "Foie gras",
+          "Single-Origin dunkle Schokolade",
+          "Premium-Nüsse",
+          "Edle Gewürze",
+          "Schwarze Trüffel (mit trockenen VOS)"
+        ]
+      },
+      "serviceNotes": "Bei Raumtemperatur oder leicht kühl servieren: 16-18°C für trockene Weine (Amontillado, Oloroso, Palo Cortado VOS), 14-16°C für Pedro Ximénez VOS. Breites Glas wie Burgunder oder Cognacglas, um aromatische Komplexität zu schätzen. Kleine Mengen servieren (30-50 ml): Dies sind Kontemplationsweine, nicht für reichlichen Konsum. Mehrere Minuten im Glas belüften lassen vor der Verkostung. Extrem stabil: können Jahre nach dem Öffnen aufbewahrt werden. Hoher Preis gerechtfertigt durch Jahrzehnte der Reifung."
+    },
+    "pt": {
+      "name": "VOS (Vinum Optimum Signatum)",
+      "shortDescription": "Menção de qualidade para vinhos de Jerez com mais de 20 anos de idade média certificada. Aplica-se a Amontillado, Oloroso, Palo Cortado e Pedro Ximénez.",
+      "fullDescription": "VOS (Vinum Optimum Signatum, ou 'Very Old Sherry' na sua versão anglófona) é uma menção de qualidade certificada pelo Conselho Regulador que garante uma idade média superior a 20 anos no sistema de criaderas e soleras. Esta certificação só pode aplicar-se a quatro tipos de vinho: Amontillado, Oloroso, Palo Cortado e Pedro Ximénez. A verificação da idade realiza-se mediante análise de carbono-14 e outros métodos científicos, além da rastreabilidade documental das soleras. Os vinhos VOS representam o escalão superior de qualidade no Marco de Jerez, apenas superados pelos VORS (30+ anos). São vinhos de extraordinária complexidade, concentração e profundidade, onde décadas de criação oxidativa desenvolveram camadas de aromas e sabores impossíveis de replicar. Cada tipo (Amontillado VOS, Oloroso VOS, Palo Cortado VOS, Pedro Ximénez VOS) mantém o seu caráter distintivo mas elevado à sua máxima expressão.",
+      "tastingNotes": {
+        "appearance": "Varia segundo o tipo base: desde âmbar escuro intenso (Amontillado VOS) até negro azeviche (Pedro Ximénez VOS). Todos mostram extraordinária concentração, com lágrimas densas e lentas. Brilho profundo com rebordos que podem mostrar tons esverdeados (oxidação nobre) ou iodados.",
+        "nose": "Complexidade aromática extraordinária, impossível de descrever exaustivamente. Camadas sobrepostas de aromas que evoluem constantemente no copo. Notas comuns: frutos secos muito torrados, couro velho, tabaco de cachimbo, especiarias antigas, verniz nobre, incenso, cera de abelha. Cada tipo adiciona as suas notas distintivas: o Amontillado VOS mantém a sua elegância pungente; o Oloroso VOS a sua potência de noz; o Palo Cortado VOS a sua dualidade; o PX VOS a sua concentração de passificação.",
+        "palate": "Entrada de extraordinária concentração e complexidade. Texturas que vão desde a sedosidade (Amontillado VOS) até à untuosidade extrema (PX VOS). Sabores profundos, longos, com múltiplas camadas que se desdobram no paladar. Final interminável, de vários minutos de persistência, com retrogosto que evolui e revela novos matizes. Equilíbrio magistral entre todos os elementos."
+      },
+      "pairings": {
+        "dishes": [
+          "Vinhos de meditação: harmonização consigo mesmos",
+          "Queijos azuis de longa cura (Cabrales envelhecido, Roquefort)",
+          "Foie gras de máxima qualidade",
+          "Chocolate negro de origem (70%+)",
+          "Habanos e charutos premium (harmonização tradicional)",
+          "Frutos secos de qualidade excecional",
+          "Presunto ibérico de bolota gran reserva (só com VOS secos)",
+          "Sobremesas de alta pastelaria com frutos secos e especiarias"
+        ],
+        "cuisineTechniques": [
+          "Uso excecional em alta cozinha: gotas de acabamento",
+          "Reduções mínimas para molhos de autor",
+          "Harmonizações de contemplação gastronómica",
+          "Fechos de menu degustação"
+        ],
+        "ingredients": [
+          "Ingredientes de máxima qualidade e maturação",
+          "Queijos azuis envelhecidos",
+          "Foie gras",
+          "Chocolate negro de origem",
+          "Frutos secos premium",
+          "Especiarias nobres",
+          "Trufa negra (com VOS secos)"
+        ]
+      },
+      "serviceNotes": "Servir à temperatura ambiente ou ligeiramente fresco: 16-18°C para os secos (Amontillado, Oloroso, Palo Cortado VOS), 14-16°C para o Pedro Ximénez VOS. Copo amplo tipo Borgonha ou copo de conhaque para apreciar a complexidade aromática. Servir quantidades pequenas (30-50 ml): são vinhos de contemplação, não de consumo abundante. Deixar arejar no copo vários minutos antes de provar. Extremamente estáveis: podem conservar-se anos após a abertura. Preço elevado justificado por décadas de criação."
+    },
+    "it": {
+      "name": "VOS (Vinum Optimum Signatum)",
+      "shortDescription": "Menzione di qualità per vini di Jerez con oltre 20 anni di età media certificata. Si applica ad Amontillado, Oloroso, Palo Cortado e Pedro Ximénez.",
+      "fullDescription": "VOS (Vinum Optimum Signatum, o 'Very Old Sherry' nella sua versione anglofona) è una menzione di qualità certificata dal Consiglio Regolatore che garantisce un'età media superiore a 20 anni nel sistema di criaderas e soleras. Questa certificazione può applicarsi solo a quattro tipi di vino: Amontillado, Oloroso, Palo Cortado e Pedro Ximénez. La verifica dell'età si realizza mediante analisi del carbonio-14 e altri metodi scientifici, oltre alla tracciabilità documentale delle soleras. I vini VOS rappresentano il gradino superiore di qualità nel Marco de Jerez, superati solo dai VORS (30+ anni). Sono vini di straordinaria complessità, concentrazione e profondità, dove decenni di invecchiamento ossidativo hanno sviluppato strati di aromi e sapori impossibili da replicare. Ogni tipo (Amontillado VOS, Oloroso VOS, Palo Cortado VOS, Pedro Ximénez VOS) mantiene il suo carattere distintivo ma elevato alla sua massima espressione.",
+      "tastingNotes": {
+        "appearance": "Varia secondo il tipo base: da ambra scuro intenso (Amontillado VOS) a nero corvino (Pedro Ximénez VOS). Tutti mostrano straordinaria concentrazione, con lacrime dense e lente. Brillantezza profonda con bordi che possono mostrare toni verdognoli (ossidazione nobile) o iodati.",
+        "nose": "Complessità aromatica straordinaria, impossibile da descrivere esaustivamente. Strati sovrapposti di aromi che evoluono costantemente nel bicchiere. Note comuni: frutta secca molto tostata, cuoio vecchio, tabacco da pipa, spezie antiche, vernice nobile, incenso, cera d'api. Ogni tipo aggiunge le sue note distintive: l'Amontillado VOS mantiene la sua eleganza pungente; l'Oloroso VOS la sua potenza di noce; il Palo Cortado VOS la sua dualità; il PX VOS la sua concentrazione di appassimento.",
+        "palate": "Entrata di straordinaria concentrazione e complessità. Texture che vanno dalla setosità (Amontillado VOS) all'untuosità estrema (PX VOS). Sapori profondi, lunghi, con molteplici strati che si dispiegano sul palato. Finale interminabile, di diversi minuti di persistenza, con retrogusto che evolve e rivela nuove sfumature. Equilibrio magistrale tra tutti gli elementi."
+      },
+      "pairings": {
+        "dishes": [
+          "Vini di meditazione: abbinamento con se stessi",
+          "Formaggi erborinati di lunga stagionatura (Cabrales invecchiato, Roquefort)",
+          "Foie gras di massima qualità",
+          "Cioccolato fondente di origine (70%+)",
+          "Habanos e sigari premium (abbinamento tradizionale)",
+          "Frutta secca di qualità eccezionale",
+          "Prosciutto iberico di bellota gran reserva (solo con VOS secchi)",
+          "Dolci di alta pasticceria con frutta secca e spezie"
+        ],
+        "cuisineTechniques": [
+          "Uso eccezionale in alta cucina: gocce di finitura",
+          "Riduzioni minime per salse d'autore",
+          "Abbinamenti di contemplazione gastronomica",
+          "Chiusure di menu degustazione"
+        ],
+        "ingredients": [
+          "Ingredienti di massima qualità e maturazione",
+          "Formaggi erborinati invecchiati",
+          "Foie gras",
+          "Cioccolato fondente di origine",
+          "Frutta secca premium",
+          "Spezie nobili",
+          "Tartufo nero (con VOS secchi)"
+        ]
+      },
+      "serviceNotes": "Servire a temperatura ambiente o leggermente fresco: 16-18°C per i secchi (Amontillado, Oloroso, Palo Cortado VOS), 14-16°C per il Pedro Ximénez VOS. Bicchiere ampio tipo Borgogna o bicchiere da cognac per apprezzare la complessità aromatica. Servire quantità piccole (30-50 ml): sono vini di contemplazione, non di consumo abbondante. Lasciare aerare nel bicchiere diversi minuti prima di degustare. Estremamente stabili: possono conservarsi anni dopo l'apertura. Prezzo elevato giustificato da decenni di invecchiamento."
+    },
+    "zh": {
+      "name": "VOS (Vinum Optimum Signatum)",
+      "shortDescription": "认证平均陈年超过20年的赫雷斯葡萄酒的质量标识。适用于Amontillado、Oloroso、Palo Cortado和Pedro Ximénez。",
+      "fullDescription": "VOS(Vinum Optimum Signatum,或英文版本的'Very Old Sherry')是由监管委员会认证的质量标识,保证在克里亚德拉斯和索莱拉系统中的平均陈年超过20年。此认证只能应用于四种葡萄酒类型:Amontillado、Oloroso、Palo Cortado和Pedro Ximénez。年龄验证通过碳14分析和其他科学方法进行,此外还有索莱拉的文件可追溯性。VOS葡萄酒代表了赫雷斯产区的上层质量等级,仅次于VORS(30+年)。它们是具有非凡复杂性、浓度和深度的葡萄酒,数十年的氧化陈酿发展出了无法复制的香气和风味层次。每种类型(Amontillado VOS、Oloroso VOS、Palo Cortado VOS、Pedro Ximénez VOS)都保持其独特特征,但提升到其最大表达。",
+      "tastingNotes": {
+        "appearance": "根据基础类型而变化:从强烈的深琥珀色(Amontillado VOS)到漆黑色(Pedro Ximénez VOS)。所有都显示出非凡的浓度,酒泪浓密而缓慢。深邃的光泽,边缘可能显示绿色调(高贵氧化)或碘色。",
+        "nose": "非凡的芳香复杂性,无法详尽描述。不断在杯中演变的重叠香气层。常见香气:非常烤的坚果、旧皮革、烟斗烟草、古老香料、高贵清漆、熏香、蜂蜡。每种类型都添加其独特香气:Amontillado VOS保持其刺激性优雅;Oloroso VOS保持其核桃力量;Palo Cortado VOS保持其双重性;PX VOS保持其葡萄干浓度。",
+        "palate": "非凡浓度和复杂性的入口。质地从丝滑(Amontillado VOS)到极端丰满(PX VOS)。深沉、悠长的风味,在口腔中展开多层次。无尽的余味,持续数分钟,余韵不断演变并揭示新的细微差别。所有元素之间的精湛平衡。"
+      },
+      "pairings": {
+        "dishes": [
+          "冥想葡萄酒:与自身搭配",
+          "长期熟成的蓝纹奶酪(陈年卡布拉莱斯、洛克福)",
+          "最高品质鹅肝",
+          "单一产地黑巧克力(70%+)",
+          "哈瓦那雪茄和高级雪茄(传统搭配)",
+          "卓越品质坚果",
+          "特级陈酿橡果喂养伊比利亚火腿(仅与干型VOS)",
+          "高级糕点甜点配坚果和香料"
+        ],
+        "cuisineTechniques": [
+          "高级烹饪中的特殊用途:收尾滴",
+          "特色酱汁的最小还原",
+          "美食冥想搭配",
+          "品鉴菜单收尾"
+        ],
+        "ingredients": [
+          "最高品质和熟成的食材",
+          "陈年蓝纹奶酪",
+          "鹅肝",
+          "单一产地黑巧克力",
+          "高级坚果",
+          "高贵香料",
+          "黑松露(与干型VOS)"
+        ]
+      },
+      "serviceNotes": "在室温或稍凉时供应:干型葡萄酒(Amontillado、Oloroso、Palo Cortado VOS)16-18°C,Pedro Ximénez VOS 14-16°C。使用宽口杯如勃艮第杯或白兰地杯以欣赏芳香复杂性。供应少量(30-50毫升):这些是冥想葡萄酒,不是大量消费的。品尝前在杯中通气数分钟。极其稳定:开瓶后可保存数年。高价格由数十年陈酿证明。"
+    },
+    "ja": {
+      "name": "VOS (Vinum Optimum Signatum)",
+      "shortDescription": "認証された平均熟成年数20年以上のヘレスワインの品質表示。アモンティリャード、オロロソ、パロコルタド、ペドロ・ヒメネスに適用。",
+      "fullDescription": "VOS(Vinum Optimum Signatum、または英語版の'Very Old Sherry')は、クリアデラスとソレラシステムで平均20年以上の熟成を保証する、規制評議会によって認証された品質表示です。この認証は、アモンティリャード、オロロソ、パロコルタド、ペドロ・ヒメネスの4種類のワインにのみ適用できます。年齢の検証は、炭素14分析およびその他の科学的方法に加えて、ソレラの文書による追跡可能性によって行われます。VOSワインは、ヘレス産区の上位品質層を表し、VORS(30年以上)によってのみ上回られます。これらは、数十年の酸化熟成が複製不可能な香りと風味の層を発展させた、並外れた複雑さ、濃度、深さを持つワインです。各タイプ(アモンティリャードVOS、オロロソVOS、パロコルタドVOS、ペドロ・ヒメネスVOS)は、その独特の特性を維持しながら、最大の表現に高められています。",
+      "tastingNotes": {
+        "appearance": "ベースタイプによって異なる:強烈な濃い琥珀色(アモンティリャードVOS)から漆黒(ペドロ・ヒメネスVOS)まで。すべてが並外れた濃度を示し、濃密でゆっくりとした涙。緑がかった色調(高貴な酸化)またはヨード色を示す可能性のある縁を持つ深い輝き。",
+        "nose": "並外れた芳香の複雑さ、徹底的に説明することは不可能。グラスの中で絶えず進化する重なり合った香りの層。共通の香り:非常にローストされたナッツ、古い革、パイプタバコ、古代のスパイス、高貴なニス、お香、蜜蝋。各タイプはその独特の香りを追加:アモンティリャードVOSはその刺激的な優雅さを維持;オロロソVOSはそのクルミの力を維持;パロコルタドVOSはその二重性を維持;PX VOSはその陰干し濃度を維持。",
+        "palate": "並外れた濃度と複雑さのアタック。アモンティリャードVOSの絹のような質感から、PX VOSの極端な豊満さまでの質感。深く、長い風味、口蓋に展開する複数の層。終わりのないフィニッシュ、数分間の持続性、進化し新しいニュアンスを明らかにする余韻。すべての要素間の見事なバランス。"
+      },
+      "pairings": {
+        "dishes": [
+          "瞑想ワイン:自身とのペアリング",
+          "長期熟成ブルーチーズ(熟成カブラレス、ロックフォール)",
+          "最高品質のフォアグラ",
+          "シングルオリジンダークチョコレート(70%以上)",
+          "ハバノスとプレミアム葉巻(伝統的なペアリング)",
+          "卓越した品質のナッツ",
+          "グランレゼルバドングリ飼育イベリコハム(辛口VOSのみ)",
+          "ナッツとスパイスを使った高級菓子デザート"
+        ],
+        "cuisineTechniques": [
+          "オートキュイジーヌでの例外的な使用:仕上げの滴",
+          "シグネチャーソースの最小限の還元",
+          "美食的瞑想ペアリング",
+          "試飲メニューのクロージング"
+        ],
+        "ingredients": [
+          "最高品質と熟成の食材",
+          "熟成ブルーチーズ",
+          "フォアグラ",
+          "シングルオリジンダークチョコレート",
+          "プレミアムナッツ",
+          "高貴なスパイス",
+          "黒トリュフ(辛口VOSと)"
+        ]
+      },
+      "serviceNotes": "室温またはわずかに冷やして提供:辛口ワイン(アモンティリャード、オロロソ、パロコルタドVOS)は16〜18°C、ペドロ・ヒメネスVOSは14〜16°C。芳香の複雑さを味わうために、ブルゴーニュタイプまたはコニャックグラスのような広いグラス。少量を提供(30〜50ml):これらは瞑想ワインであり、豊富な消費のためではありません。試飲前にグラスで数分間通気させます。非常に安定:開栓後何年も保存可能。数十年の熟成によって正当化される高価格。"
     }
   },
   
@@ -83,13 +349,15 @@
   
   "meta": {
     "createdAt": "2026-08-28T12:00:00Z",
-    "updatedAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-29T12:00:00Z",
     "verifiedAt": "2026-08-28T12:00:00Z",
     "verificationSources": [
       "https://www.sherry.wine/es/sherry/special-categories",
       "Consejo Regulador DO Jerez-Xérès-Sherry"
     ],
-    "status": "verified"
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
   },
   
   "relations": {

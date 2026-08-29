@@ -3,9 +3,9 @@
   "_meta": {
     "version": "1.1.0",
     "createdAt": "2026-08-28",
-    "updatedAt": "2026-08-28",
+    "updatedAt": "2026-08-29",
     "createdBy": "agente-conocimiento-do-jerez",
-    "updatedBy": "orquestador (corrección con datos verificados de diezmerito.com/en/historia)",
+    "updatedBy": "agente-localizacion-i18n (traducción completa 8 idiomas)",
     "basedOn": "producers-mapping.json v0.2.0"
   },
 
@@ -32,6 +32,55 @@
       "history": "Fundada en 1876 por los hermanos Díez y Pérez de Muñoz, la bodega tiene casi 150 años de historia en el Marco de Jerez. En 1979 se fusionó con Bodegas Marqués del Mérito, dando origen al grupo Díez-Mérito actual. Incorpora las antiguas bodegas Bertola (fundadas en 1919), sumando así diferentes legados históricos bajo un mismo proyecto. Sus instalaciones en la Calle Clavel de Jerez albergan algunas de las soleras más antiguas y prestigiosas de la región.",
       
       "philosophy": "Vinos cumbre de calidad, complejos e interesantes, únicos pero abiertos, frescos pero con experiencia. Bodegueros en la flor de la vida. Esta filosofía se traduce en una búsqueda constante de la excelencia, respetando la tradición mientras se mantiene una visión contemporánea del vino de Jerez."
+    },
+    "en": {
+      "description": "Historic winery from Jerez de la Frontera founded in 1876, renowned for the exceptional quality of its Olorosos and brandy line. Preserves one of the most emblematic winery complexes in Jerez, with vaulted architecture of splendid arches that testifies to centuries of winemaking tradition.",
+      
+      "history": "Founded in 1876 by the Díez and Pérez de Muñoz brothers, the winery has nearly 150 years of history in the Marco de Jerez. In 1979 it merged with Bodegas Marqués del Mérito, giving rise to the current Díez-Mérito group. It incorporates the old Bertola wineries (founded in 1919), thus bringing together different historical legacies under one project. Its facilities on Calle Clavel in Jerez house some of the oldest and most prestigious soleras in the region.",
+      
+      "philosophy": "Summit wines of quality, complex and interesting, unique yet open, fresh yet experienced. Winemakers in the prime of life. This philosophy translates into a constant pursuit of excellence, respecting tradition while maintaining a contemporary vision of Sherry wine."
+    },
+    "fr": {
+      "description": "Cave historique de Jerez de la Frontera fondée en 1876, reconnue pour la qualité exceptionnelle de ses Olorosos et sa ligne de brandies. Conserve l'un des ensembles de caves les plus emblématiques de Jerez, avec une architecture voûtée aux splendides arcs qui témoigne de siècles de tradition viticole.",
+      
+      "history": "Fondée en 1876 par les frères Díez et Pérez de Muñoz, la cave compte près de 150 ans d'histoire dans le Marco de Jerez. En 1979, elle a fusionné avec Bodegas Marqués del Mérito, donnant naissance au groupe Díez-Mérito actuel. Elle incorpore les anciennes caves Bertola (fondées en 1919), réunissant ainsi différents héritages historiques sous un même projet. Ses installations dans la Calle Clavel à Jerez abritent certaines des soleras les plus anciennes et prestigieuses de la région.",
+      
+      "philosophy": "Vins au sommet de la qualité, complexes et intéressants, uniques mais ouverts, frais mais expérimentés. Vignerons dans la fleur de l'âge. Cette philosophie se traduit par une recherche constante de l'excellence, respectant la tradition tout en maintenant une vision contemporaine du vin de Jerez."
+    },
+    "de": {
+      "description": "Historisches Weingut aus Jerez de la Frontera, gegründet 1876, bekannt für die außergewöhnliche Qualität seiner Olorosos und seiner Brandy-Linie. Bewahrt einen der emblematischsten Weingutskomplexe in Jerez mit gewölbter Architektur prächtiger Bögen, die Jahrhunderte der Weinbautradition bezeugen.",
+      
+      "history": "1876 von den Brüdern Díez und Pérez de Muñoz gegründet, hat das Weingut fast 150 Jahre Geschichte im Marco de Jerez. 1979 fusionierte es mit Bodegas Marqués del Mérito und gab so der heutigen Díez-Mérito-Gruppe ihren Ursprung. Es integriert die alten Bertola-Weingüter (gegründet 1919) und vereint so verschiedene historische Vermächtnisse unter einem Projekt. Seine Einrichtungen in der Calle Clavel in Jerez beherbergen einige der ältesten und prestigeträchtigsten soleras der Region.",
+      
+      "philosophy": "Gipfelweine von Qualität, komplex und interessant, einzigartig aber offen, frisch aber erfahren. Winzer in der Blüte des Lebens. Diese Philosophie übersetzt sich in ein ständiges Streben nach Exzellenz, wobei die Tradition respektiert wird, während eine zeitgenössische Vision des Sherry-Weins beibehalten wird."
+    },
+    "it": {
+      "description": "Cantina storica di Jerez de la Frontera fondata nel 1876, riconosciuta per la qualità eccezionale dei suoi Olorosos e la sua linea di brandy. Conserva uno dei complessi di cantine più emblematici di Jerez, con un'architettura a volta di splendidi archi che testimonia secoli di tradizione vinicola.",
+      
+      "history": "Fondata nel 1876 dai fratelli Díez e Pérez de Muñoz, la cantina ha quasi 150 anni di storia nel Marco de Jerez. Nel 1979 si è fusa con Bodegas Marqués del Mérito, dando origine all'attuale gruppo Díez-Mérito. Incorpora le antiche cantine Bertola (fondate nel 1919), riunendo così diversi lasciti storici sotto un unico progetto. Le sue strutture in Calle Clavel a Jerez ospitano alcune delle soleras più antiche e prestigiose della regione.",
+      
+      "philosophy": "Vini al vertice della qualità, complessi e interessanti, unici ma aperti, freschi ma con esperienza. Cantinieri nel fiore della vita. Questa filosofia si traduce in una ricerca costante dell'eccellenza, rispettando la tradizione mantenendo al contempo una visione contemporanea del vino di Jerez."
+    },
+    "pt": {
+      "description": "Adega histórica de Jerez de la Frontera fundada em 1876, reconhecida pela qualidade excepcional dos seus Olorosos e pela sua linha de brandies. Conserva um dos complexos de adegas mais emblemáticos de Jerez, com uma arquitetura abobadada de esplêndidos arcos que testemunha séculos de tradição vinícola.",
+      
+      "history": "Fundada em 1876 pelos irmãos Díez e Pérez de Muñoz, a adega tem quase 150 anos de história no Marco de Jerez. Em 1979 fundiu-se com Bodegas Marqués del Mérito, dando origem ao atual grupo Díez-Mérito. Incorpora as antigas adegas Bertola (fundadas em 1919), reunindo assim diferentes legados históricos sob um mesmo projeto. As suas instalações na Calle Clavel em Jerez albergam algumas das soleras mais antigas e prestigiadas da região.",
+      
+      "philosophy": "Vinhos de topo de qualidade, complexos e interessantes, únicos mas abertos, frescos mas com experiência. Enólogos na flor da vida. Esta filosofia traduz-se numa busca constante da excelência, respeitando a tradição enquanto se mantém uma visão contemporânea do vinho de Jerez."
+    },
+    "ja": {
+      "description": "1876年に創設されたヘレス・デ・ラ・フロンテーラの歴史的なボデガで、オロロソとブランデーラインの卓越した品質で知られている。何世紀にもわたるワイン造りの伝統を証明する壮麗なアーチのヴォールト建築を持つ、ヘレスで最も象徴的なボデガ複合施設の一つを保存している。",
+      
+      "history": "1876年にディエス兄弟とペレス・デ・ムニョス兄弟によって設立され、マルコ・デ・ヘレスで約150年の歴史を持つ。1979年にボデガス・マルケス・デル・メリトと合併し、現在のディエス・メリトグループが誕生した。1919年に設立された古いベルトラのボデガを統合し、一つのプロジェクトの下に異なる歴史的遺産を結集している。ヘレスのカジェ・クラベルにある施設には、この地域で最も古く権威のあるソレラのいくつかが収容されている。",
+      
+      "philosophy": "品質の頂点にあるワイン、複雑で興味深く、ユニークでありながらオープン、フレッシュでありながら経験豊富。人生の盛りにあるボデゲロ（醸造家）。この哲学は、伝統を尊重しながらシェリーワインの現代的なビジョンを維持し、卓越性を絶えず追求することに表れている。"
+    },
+    "zh": {
+      "description": "1876年创立的赫雷斯-德拉弗龙特拉历史悠久的酒庄，以其奥洛罗索和白兰地系列的卓越品质而闻名。保留着赫雷斯最具标志性的酒庄建筑群之一，拥有壮丽拱门的拱顶建筑，见证了几个世纪的酿酒传统。",
+      
+      "history": "1876年由迪埃斯兄弟和佩雷斯-德穆尼奥斯兄弟创立，该酒庄在马尔科-德赫雷斯拥有近150年的历史。1979年与博德加斯-马尔克斯-德尔梅里托合并，形成了现在的迪埃斯-梅里托集团。整合了1919年创立的古老贝尔托拉酒庄，从而将不同的历史遗产汇集在一个项目下。其位于赫雷斯克拉维尔街的设施收藏着该地区一些最古老、最负盛名的索莱拉。",
+      
+      "philosophy": "品质巅峰的葡萄酒，复杂而有趣，独特而开放，清新而富有经验。处于人生黄金时期的酿酒师。这一理念转化为对卓越的不断追求，在尊重传统的同时保持对赫雷斯葡萄酒的当代视野。"
     }
   },
 
@@ -119,13 +168,13 @@
     "toneGuidelines": "Profesional, técnico, orientado a servicio y maridaje",
     "i18nStatus": {
       "es": "completo",
-      "en": "pendiente",
-      "fr": "pendiente",
-      "de": "pendiente",
-      "pt": "pendiente",
-      "it": "pendiente",
-      "zh": "pendiente",
-      "ja": "pendiente"
+      "en": "completo",
+      "fr": "completo",
+      "de": "completo",
+      "pt": "completo",
+      "it": "completo",
+      "zh": "completo",
+      "ja": "completo"
     }
   },
 
@@ -143,6 +192,104 @@
       ],
       "forSommeliers": "Bodega de referencia para vinos de alta gama y larga crianza. Las líneas VORS (Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera) son piezas de colección para cartas de vinos premium. La gama completa permite construir una selección coherente desde vinos de entrada hasta joyas enológicas centenarias. Ideal para maridajes de alta cocina y momentos de celebración.",
       "forChefs": "La diversidad de estilos y la profundidad de las líneas VORS abren posibilidades excepcionales en cocina de autor. Los Olorosos añejos aportan complejidad a salsas y reducciones para carnes de caza y guisos. El PX Vieja Solera es extraordinario para postres y como ingrediente en helados y cremas. El vinagre de Jerez de la casa complementa la oferta para aplicaciones culinarias."
+    },
+    "en": {
+      "distinctive": [
+        "Founded in 1876 by the Díez and Pérez de Muñoz brothers, nearly 150 years of history",
+        "Merger in 1979 with Bodegas Marqués del Mérito (origin of the current group)",
+        "Centenary soleras with some of the oldest wines in the Marco de Jerez",
+        "Emblematic winery architecture: vaulted structure with splendid arches",
+        "VORS lines of exceptional quality: Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera",
+        "Complete range covering all Sherry wine styles, including Manzanilla",
+        "Diversified production: DO wines, brandy, DOP vinegar, and vermouth",
+        "Heritage of the Bertola wineries (founded 1919)"
+      ],
+      "forSommeliers": "Reference winery for high-end and long-aged wines. The VORS lines (Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera) are collector's pieces for premium wine lists. The complete range allows building a coherent selection from entry wines to centenary oenological jewels. Ideal for haute cuisine pairings and celebration moments.",
+      "forChefs": "The diversity of styles and depth of the VORS lines open exceptional possibilities in signature cuisine. Aged Olorosos bring complexity to sauces and reductions for game meats and stews. The PX Vieja Solera is extraordinary for desserts and as an ingredient in ice creams and custards. The house Sherry vinegar complements the offering for culinary applications."
+    },
+    "fr": {
+      "distinctive": [
+        "Fondée en 1876 par les frères Díez et Pérez de Muñoz, près de 150 ans d'histoire",
+        "Fusion en 1979 avec Bodegas Marqués del Mérito (origine du groupe actuel)",
+        "Soleras centenaires avec certains des vins les plus anciens du Marco de Jerez",
+        "Architecture de cave emblématique : structure voûtée aux splendides arcs",
+        "Lignes VORS de qualité exceptionnelle : Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera",
+        "Gamme complète couvrant tous les styles de vins de Jerez, y compris la Manzanilla",
+        "Production diversifiée : vins DO, brandy, vinaigre DOP et vermouth",
+        "Héritage des caves Bertola (fondées en 1919)"
+      ],
+      "forSommeliers": "Cave de référence pour les vins haut de gamme et de longue garde. Les lignes VORS (Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera) sont des pièces de collection pour les cartes de vins premium. La gamme complète permet de construire une sélection cohérente depuis les vins d'entrée jusqu'aux joyaux œnologiques centenaires. Idéal pour les accords de haute cuisine et les moments de célébration.",
+      "forChefs": "La diversité des styles et la profondeur des lignes VORS ouvrent des possibilités exceptionnelles en cuisine d'auteur. Les Olorosos vieillis apportent de la complexité aux sauces et réductions pour viandes de gibier et ragoûts. Le PX Vieja Solera est extraordinaire pour les desserts et comme ingrédient dans les glaces et crèmes. Le vinaigre de Jerez de la maison complète l'offre pour les applications culinaires."
+    },
+    "de": {
+      "distinctive": [
+        "1876 von den Brüdern Díez und Pérez de Muñoz gegründet, fast 150 Jahre Geschichte",
+        "Fusion 1979 mit Bodegas Marqués del Mérito (Ursprung der heutigen Gruppe)",
+        "Hundertjährige soleras mit einigen der ältesten Weine im Marco de Jerez",
+        "Emblematische Weingutsarchitektur: gewölbte Struktur mit prächtigen Bögen",
+        "VORS-Linien von außergewöhnlicher Qualität: Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera",
+        "Vollständiges Sortiment, das alle Sherry-Weinstile abdeckt, einschließlich Manzanilla",
+        "Diversifizierte Produktion: DO-Weine, Brandy, DOP-Essig und Wermut",
+        "Erbe der Bertola-Weingüter (gegründet 1919)"
+      ],
+      "forSommeliers": "Referenzweingut für hochwertige und lang gereifte Weine. Die VORS-Linien (Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera) sind Sammlerstücke für Premium-Weinkarten. Das vollständige Sortiment ermöglicht den Aufbau einer kohärenten Auswahl von Einstiegsweinen bis zu hundertjährigen önologischen Juwelen. Ideal für Haute-Cuisine-Paarungen und Feiermomente.",
+      "forChefs": "Die Vielfalt der Stile und die Tiefe der VORS-Linien eröffnen außergewöhnliche Möglichkeiten in der Autorenküche. Gereifte Olorosos bringen Komplexität in Saucen und Reduktionen für Wildfleisch und Eintöpfe. Der PX Vieja Solera ist außergewöhnlich für Desserts und als Zutat in Eiscreme und Cremes. Der hauseigene Sherry-Essig ergänzt das Angebot für kulinarische Anwendungen."
+    },
+    "it": {
+      "distinctive": [
+        "Fondata nel 1876 dai fratelli Díez e Pérez de Muñoz, quasi 150 anni di storia",
+        "Fusione nel 1979 con Bodegas Marqués del Mérito (origine del gruppo attuale)",
+        "Soleras centenarie con alcuni dei vini più antichi del Marco de Jerez",
+        "Architettura di cantina emblematica: struttura a volta con splendidi archi",
+        "Linee VORS di qualità eccezionale: Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera",
+        "Gamma completa che copre tutti gli stili di vini di Jerez, inclusa la Manzanilla",
+        "Produzione diversificata: vini DO, brandy, aceto DOP e vermouth",
+        "Eredità delle cantine Bertola (fondate nel 1919)"
+      ],
+      "forSommeliers": "Cantina di riferimento per vini di alta gamma e lunga maturazione. Le linee VORS (Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera) sono pezzi da collezione per carte dei vini premium. La gamma completa permette di costruire una selezione coerente dai vini d'ingresso fino ai gioielli enologici centenari. Ideale per abbinamenti di alta cucina e momenti di celebrazione.",
+      "forChefs": "La diversità degli stili e la profondità delle linee VORS aprono possibilità eccezionali nella cucina d'autore. Gli Olorosos invecchiati apportano complessità a salse e riduzioni per carni di selvaggina e stufati. Il PX Vieja Solera è straordinario per dessert e come ingrediente in gelati e creme. L'aceto di Jerez della casa completa l'offerta per applicazioni culinarie."
+    },
+    "pt": {
+      "distinctive": [
+        "Fundada em 1876 pelos irmãos Díez e Pérez de Muñoz, quase 150 anos de história",
+        "Fusão em 1979 com Bodegas Marqués del Mérito (origem do grupo atual)",
+        "Soleras centenárias com alguns dos vinhos mais antigos do Marco de Jerez",
+        "Arquitetura de adega emblemática: estrutura abobadada com esplêndidos arcos",
+        "Linhas VORS de qualidade excepcional: Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera",
+        "Gama completa que abrange todos os estilos de vinhos de Jerez, incluindo Manzanilla",
+        "Produção diversificada: vinhos DO, brandy, vinagre DOP e vermute",
+        "Herança das adegas Bertola (fundadas em 1919)"
+      ],
+      "forSommeliers": "Adega de referência para vinhos de alta gama e longa criação. As linhas VORS (Amontillado Fino Imperial, Oloroso Victoria Regina, PX Vieja Solera) são peças de coleção para cartas de vinhos premium. A gama completa permite construir uma seleção coerente desde vinhos de entrada até joias enológicas centenárias. Ideal para harmonizações de alta cozinha e momentos de celebração.",
+      "forChefs": "A diversidade de estilos e a profundidade das linhas VORS abrem possibilidades excecionais na cozinha de autor. Os Olorosos envelhecidos trazem complexidade a molhos e reduções para carnes de caça e guisados. O PX Vieja Solera é extraordinário para sobremesas e como ingrediente em gelados e cremes. O vinagre de Jerez da casa complementa a oferta para aplicações culinárias."
+    },
+    "ja": {
+      "distinctive": [
+        "1876年にディエス兄弟とペレス・デ・ムニョス兄弟によって設立、約150年の歴史",
+        "1979年にボデガス・マルケス・デル・メリトと合併（現在のグループの起源）",
+        "マルコ・デ・ヘレスで最も古いワインのいくつかを含む百年のソレラ",
+        "象徴的なボデガ建築：壮麗なアーチを持つヴォールト構造",
+        "卓越した品質のVORSライン：アモンティリャード・フィノ・インペリアル、オロロソ・ビクトリア・レジーナ、PXビエハ・ソレラ",
+        "マンサニージャを含む、シェリーワインの全スタイルを網羅する完全な範囲",
+        "多様化された生産：DO認定ワイン、ブランデー、DOP認定ビネガー、ベルモット",
+        "ベルトラのボデガの遺産（1919年設立）"
+      ],
+      "forSommeliers": "高級で長期熟成ワインの参照ボデガ。VORSライン（アモンティリャード・フィノ・インペリアル、オロロソ・ビクトリア・レジーナ、PXビエハ・ソレラ）は、プレミアムワインリストのコレクターズアイテム。完全な範囲により、エントリーワインから百年のワイン学的宝石まで、一貫した選択を構築できる。高級料理のペアリングや祝賀の瞬間に理想的。",
+      "forChefs": "スタイルの多様性とVORSラインの深さは、シグネチャー料理において卓越した可能性を開く。熟成オロロソは、ジビエ肉やシチューのソースと還元に複雑さをもたらす。PXビエハ・ソレラは、デザートやアイスクリームとクリームの材料として並外れている。ハウスのシェリービネガーは、料理への応用のための提供を補完する。"
+    },
+    "zh": {
+      "distinctive": [
+        "1876年由迪埃斯兄弟和佩雷斯-德穆尼奥斯兄弟创立，近150年历史",
+        "1979年与博德加斯-马尔克斯-德尔梅里托合并（现集团的起源）",
+        "拥有马尔科-德赫雷斯一些最古老葡萄酒的百年索莱拉",
+        "标志性的酒庄建筑：拥有壮丽拱门的拱顶结构",
+        "卓越品质的VORS系列：阿蒙蒂亚多-菲诺帝国、奥洛罗索-维多利亚女王、PX老索莱拉",
+        "涵盖所有赫雷斯葡萄酒风格的完整系列，包括曼萨尼亚",
+        "多元化生产：DO认证葡萄酒、白兰地、DOP认证醋和苦艾酒",
+        "贝尔托拉酒庄的遗产（1919年创立）"
+      ],
+      "forSommeliers": "高端和长期陈酿葡萄酒的参考酒庄。VORS系列（阿蒙蒂亚多-菲诺帝国、奥洛罗索-维多利亚女王、PX老索莱拉）是高级酒单的收藏品。完整的系列允许从入门葡萄酒到百年酿酒珍品构建连贯的选择。非常适合高级美食搭配和庆祝时刻。",
+      "forChefs": "风格的多样性和VORS系列的深度为招牌菜肴开辟了卓越的可能性。陈年奥洛罗索为野味肉类和炖菜的酱汁和还原带来复杂性。PX老索莱拉对于甜点以及作为冰淇淋和奶油的成分非常出色。酒庄的赫雷斯醋补充了烹饪应用的供应。"
     }
   }
 }

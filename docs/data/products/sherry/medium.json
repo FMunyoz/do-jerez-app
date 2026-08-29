@@ -39,7 +39,7 @@
           "Salsas de mostaza y miel",
           "Preparaciones con especias dulces",
           "Postres de frutos secos no muy dulces",
-          "[EDITORIAL] Coctelería con perfil equilibrado",
+          "Coctelería con perfil equilibrado",
           "Maridajes de transición (entre salado y dulce)"
         ],
         "ingredients": [
@@ -54,6 +54,307 @@
         ]
       },
       "serviceNotes": "Servir fresco: 10-12°C. Copa de vino blanco o catavinos. Estable tras la apertura: puede conservarse semanas. El Medium es versátil: funciona como aperitivo, con entrantes ricos, o con postres ligeros. Excelente opción para clientes que buscan un punto medio entre seco y dulce. En carta, posicionarlo como alternativa al Amontillado para paladares que prefieren algo de dulzor."
+    },
+    "en": {
+      "name": "Medium",
+      "shortDescription": "Semi-sweet generoso de licor wine, made from Amontillado with the addition of sweet wine. Balanced between dry complexity and soft sweetness.",
+      "fullDescription": "Medium is a generoso de licor wine that occupies the intermediate space between dry and sweet wines from the Marco de Jerez. It is made starting from an Amontillado to which natural sweet wine (Pedro Ximénez, Moscatel) or rectified concentrated must is added, in a smaller proportion than in Cream. The result is a semi-sweet wine (between 5 and 115 g/L residual sugar) that retains the elegance and complexity of Amontillado—its hazelnut notes, balanced acidity, pungent character—but with a touch of sweetness that makes it more accessible and versatile. Medium is especially appreciated in Anglo-Saxon and Nordic markets, where it is consumed both as an aperitif and with not excessively sweet desserts. Its balanced profile makes it an excellent transition wine for those starting in the world of Sherry.",
+      "tastingNotes": {
+        "appearance": "Golden amber to light mahogany color, bright and luminous. Coppery and orange tones. Medium density tears, more fluid than Cream but more glyceric than dry Amontillado.",
+        "nose": "Nose that combines the elegance of Amontillado (hazelnut, toasted almond, ethereal notes) with sweet touches of raisining (raisins, figs, honey). Background of soft caramel, vanilla, spices and a point of candied orange. Complex but accessible.",
+        "palate": "Semi-sweet entry, with sweetness well integrated and never dominant. Medium body, with good structure inherited from Amontillado. Flavor of nuts, soft caramel and spices, with present acidity that provides freshness and balance. Medium-long finish, with hazelnut aftertaste and a persistent sweet touch."
+      },
+      "pairings": {
+        "dishes": [
+          "Duck liver pâté",
+          "Mi-cuit foie gras with brioche bread",
+          "Aged Comté or Gruyère cheese",
+          "Roasted chicken with honey and spices",
+          "Glazed pork with mustard and honey",
+          "Almond tart",
+          "Spice cake",
+          "Roasted fruits with spices",
+          "Semi-cured Manchego cheese with quince paste",
+          "Endive salad with walnuts and blue cheese"
+        ],
+        "cuisineTechniques": [
+          "Roasts with sweet and sour glazes",
+          "Mustard and honey sauces",
+          "Preparations with sweet spices",
+          "Not very sweet nut desserts",
+          "Cocktails with balanced profile",
+          "Transition pairings (between savory and sweet)"
+        ],
+        "ingredients": [
+          "Foie gras and pâtés",
+          "Semi-cured and cured cheeses",
+          "Poultry with sweet preparations",
+          "Pork with glazes",
+          "Nuts",
+          "Honey and mustard",
+          "Sweet spices",
+          "Stone fruits"
+        ]
+      },
+      "serviceNotes": "Serve cool: 10-12°C. White wine glass or catavinos. Stable after opening: can be kept for weeks. Medium is versatile: works as an aperitif, with rich starters, or with light desserts. Excellent option for clients seeking a middle ground between dry and sweet. On the menu, position it as an alternative to Amontillado for palates that prefer some sweetness."
+    },
+    "fr": {
+      "name": "Medium",
+      "shortDescription": "Vin generoso de licor demi-doux, élaboré à partir d'Amontillado avec addition de vin doux. Équilibré entre la complexité sèche et la douceur douce.",
+      "fullDescription": "Le Medium est un vin generoso de licor qui occupe l'espace intermédiaire entre les vins secs et doux du Marco de Jerez. Il est élaboré à partir d'un Amontillado auquel on ajoute du vin doux naturel (Pedro Ximénez, Moscatel) ou du moût concentré rectifié, en proportion moindre que dans le Cream. Le résultat est un vin demi-doux (entre 5 et 115 g/L de sucre résiduel) qui conserve l'élégance et la complexité de l'Amontillado—ses notes de noisette, son acidité équilibrée, son caractère piquant—mais avec une touche de douceur qui le rend plus accessible et polyvalent. Le Medium est particulièrement apprécié dans les marchés anglo-saxons et nordiques, où il est consommé aussi bien comme apéritif qu'avec des desserts pas excessivement sucrés. Son profil équilibré en fait un excellent vin de transition pour ceux qui s'initient au monde du Jerez.",
+      "tastingNotes": {
+        "appearance": "Couleur ambre doré à acajou clair, brillante et lumineuse. Tons cuivrés et orangés. Larme de densité moyenne, plus fluide que le Cream mais plus glycérique que l'Amontillado sec.",
+        "nose": "Nez qui combine l'élégance de l'Amontillado (noisette, amande grillée, notes éthérées) avec des touches douces de passerillage (raisins secs, figues, miel). Fond de caramel doux, vanille, épices et une pointe d'orange confite. Complexe mais accessible.",
+        "palate": "Attaque demi-douce, avec la douceur bien intégrée et jamais dominante. Corps moyen, avec une bonne structure héritée de l'Amontillado. Saveur de fruits secs, caramel doux et épices, avec une acidité présente qui apporte fraîcheur et équilibre. Finale moyenne-longue, avec rétro-olfaction de noisette et une touche douce persistante."
+      },
+      "pairings": {
+        "dishes": [
+          "Pâté de foie de canard",
+          "Foie gras mi-cuit avec pain brioche",
+          "Fromage Comté ou Gruyère affiné",
+          "Poulet rôti au miel et épices",
+          "Porc glacé à la moutarde et au miel",
+          "Tarte aux amandes",
+          "Gâteau aux épices",
+          "Fruits rôtis aux épices",
+          "Fromage Manchego semi-affiné avec pâte de coing",
+          "Salade d'endives aux noix et fromage bleu"
+        ],
+        "cuisineTechniques": [
+          "Rôtis avec glaçages aigres-doux",
+          "Sauces à la moutarde et au miel",
+          "Préparations aux épices douces",
+          "Desserts aux fruits secs pas très sucrés",
+          "Cocktails au profil équilibré",
+          "Accords de transition (entre salé et sucré)"
+        ],
+        "ingredients": [
+          "Foie gras et pâtés",
+          "Fromages semi-affinés et affinés",
+          "Volailles avec préparations douces",
+          "Porc avec glaçages",
+          "Fruits secs",
+          "Miel et moutarde",
+          "Épices douces",
+          "Fruits à noyau"
+        ]
+      },
+      "serviceNotes": "Servir frais : 10-12°C. Verre à vin blanc ou catavinos. Stable après ouverture : peut se conserver des semaines. Le Medium est polyvalent : fonctionne comme apéritif, avec des entrées riches, ou avec des desserts légers. Excellente option pour les clients qui cherchent un point intermédiaire entre sec et doux. Sur la carte, le positionner comme alternative à l'Amontillado pour les palais qui préfèrent un peu de douceur."
+    },
+    "de": {
+      "name": "Medium",
+      "shortDescription": "Halbsüßer Generoso de Licor-Wein, hergestellt aus Amontillado mit Zusatz von süßem Wein. Ausgewogen zwischen trockener Komplexität und sanfter Süße.",
+      "fullDescription": "Medium ist ein Generoso de Licor-Wein, der den Zwischenraum zwischen trockenen und süßen Weinen aus dem Marco de Jerez einnimmt. Er wird aus einem Amontillado hergestellt, dem natürlicher süßer Wein (Pedro Ximénez, Moscatel) oder rektifizierter konzentrierter Most hinzugefügt wird, in einem geringeren Anteil als beim Cream. Das Ergebnis ist ein halbsüßer Wein (zwischen 5 und 115 g/L Restzucker), der die Eleganz und Komplexität des Amontillado bewahrt—seine Haselnussnoten, ausgewogene Säure, stechenden Charakter—aber mit einem Hauch von Süße, der ihn zugänglicher und vielseitiger macht. Medium wird besonders in angelsächsischen und nordischen Märkten geschätzt, wo er sowohl als Aperitif als auch mit nicht übermäßig süßen Desserts konsumiert wird. Sein ausgewogenes Profil macht ihn zu einem ausgezeichneten Übergangswein für diejenigen, die in die Welt des Jerez einsteigen.",
+      "tastingNotes": {
+        "appearance": "Goldene Bernstein- bis helle Mahagonifarbe, brillant und leuchtend. Kupfer- und Orangetöne. Tränen mittlerer Dichte, flüssiger als Cream, aber glycerischer als trockener Amontillado.",
+        "nose": "Nase, die die Eleganz des Amontillado (Haselnuss, geröstete Mandel, ätherische Noten) mit süßen Anklängen von Rosinenbildung (Rosinen, Feigen, Honig) kombiniert. Hintergrund von sanftem Karamell, Vanille, Gewürzen und einem Punkt kandierter Orange. Komplex aber zugänglich.",
+        "palate": "Halbsüßer Einstieg, mit Süße gut integriert und nie dominant. Mittlerer Körper, mit guter Struktur, geerbt vom Amontillado. Geschmack von Nüssen, sanftem Karamell und Gewürzen, mit präsenter Säure, die Frische und Balance verleiht. Mittellanger Abgang, mit Haselnuss-Nachgeschmack und einem anhaltenden süßen Touch."
+      },
+      "pairings": {
+        "dishes": [
+          "Entenleber-Pastete",
+          "Mi-cuit Foie gras mit Brioche-Brot",
+          "Gereifter Comté- oder Gruyère-Käse",
+          "Gebratenes Hähnchen mit Honig und Gewürzen",
+          "Glasiertes Schweinefleisch mit Senf und Honig",
+          "Mandeltorte",
+          "Gewürzkuchen",
+          "Gebratene Früchte mit Gewürzen",
+          "Halbgereifter Manchego-Käse mit Quittengelee",
+          "Endiviensalat mit Walnüssen und Blauschimmelkäse"
+        ],
+        "cuisineTechniques": [
+          "Braten mit süß-sauren Glasuren",
+          "Senf- und Honigsaucen",
+          "Zubereitungen mit süßen Gewürzen",
+          "Nicht sehr süße Nuss-Desserts",
+          "Cocktails mit ausgewogenem Profil",
+          "Übergangs-Paarungen (zwischen herzhaft und süß)"
+        ],
+        "ingredients": [
+          "Foie gras und Pasteten",
+          "Halbgereifte und gereifte Käse",
+          "Geflügel mit süßen Zubereitungen",
+          "Schweinefleisch mit Glasuren",
+          "Nüsse",
+          "Honig und Senf",
+          "Süße Gewürze",
+          "Steinfrüchte"
+        ]
+      },
+      "serviceNotes": "Kühl servieren: 10-12°C. Weißweinglas oder Catavinos. Stabil nach dem Öffnen: kann wochenlang aufbewahrt werden. Medium ist vielseitig: funktioniert als Aperitif, mit reichhaltigen Vorspeisen oder mit leichten Desserts. Ausgezeichnete Option für Kunden, die einen Mittelweg zwischen trocken und süß suchen. Auf der Karte als Alternative zu Amontillado für Gaumen positionieren, die etwas Süße bevorzugen."
+    },
+    "pt": {
+      "name": "Medium",
+      "shortDescription": "Vinho generoso de licor semidoce, elaborado a partir de Amontillado com adição de vinho doce. Equilibrado entre a complexidade seca e a doçura suave.",
+      "fullDescription": "O Medium é um vinho generoso de licor que ocupa o espaço intermédio entre os vinhos secos e os doces do Marco de Jerez. É elaborado a partir de um Amontillado ao qual se adiciona vinho doce natural (Pedro Ximénez, Moscatel) ou mosto concentrado retificado, em proporção menor que no Cream. O resultado é um vinho semidoce (entre 5 e 115 g/L de açúcar residual) que conserva a elegância e complexidade do Amontillado—as suas notas de avelã, a sua acidez equilibrada, o seu caráter pungente—mas com um toque de doçura que o torna mais acessível e versátil. O Medium é especialmente apreciado em mercados anglo-saxónicos e nórdicos, onde se consome tanto como aperitivo como com sobremesas não excessivamente doces. O seu perfil equilibrado converte-o num excelente vinho de transição para quem se inicia no mundo do Jerez.",
+      "tastingNotes": {
+        "appearance": "Cor âmbar dourado a mogno claro, brilhante e luminoso. Tons acobreados e alaranjados. Lágrima de densidade média, mais fluida que o Cream mas mais glicérica que o Amontillado seco.",
+        "nose": "Nariz que combina a elegância do Amontillado (avelã, amêndoa torrada, notas etéreas) com toques doces de passificação (passas, figos, mel). Fundo de caramelo suave, baunilha, especiarias e um ponto de laranja cristalizada. Complexo mas acessível.",
+        "palate": "Entrada semidoce, com a doçura bem integrada e nunca dominante. Corpo médio, com boa estrutura herdada do Amontillado. Sabor de frutos secos, caramelo suave e especiarias, com acidez presente que aporta frescura e equilíbrio. Final médio-longo, com retrogosto de avelã e um toque doce persistente."
+      },
+      "pairings": {
+        "dishes": [
+          "Paté de fígado de pato",
+          "Foie gras mi-cuit com pão brioche",
+          "Queijo Comté ou Gruyère envelhecido",
+          "Frango assado com mel e especiarias",
+          "Porco glaceado com mostarda e mel",
+          "Tarte de amêndoa",
+          "Bolo de especiarias",
+          "Frutas assadas com especiarias",
+          "Queijo Manchego semicurado com marmelada",
+          "Salada de endívias com nozes e queijo azul"
+        ],
+        "cuisineTechniques": [
+          "Assados com glacês agridoces",
+          "Molhos de mostarda e mel",
+          "Preparações com especiarias doces",
+          "Sobremesas de frutos secos não muito doces",
+          "Coquetelaria com perfil equilibrado",
+          "Harmonizações de transição (entre salgado e doce)"
+        ],
+        "ingredients": [
+          "Foie gras e patés",
+          "Queijos semicurados e curados",
+          "Aves de capoeira com preparações doces",
+          "Porco com glacês",
+          "Frutos secos",
+          "Mel e mostarda",
+          "Especiarias doces",
+          "Frutas de caroço"
+        ]
+      },
+      "serviceNotes": "Servir fresco: 10-12°C. Copo de vinho branco ou catavinos. Estável após a abertura: pode conservar-se semanas. O Medium é versátil: funciona como aperitivo, com entradas ricas, ou com sobremesas leves. Excelente opção para clientes que procuram um ponto médio entre seco e doce. Na carta, posicioná-lo como alternativa ao Amontillado para paladares que preferem alguma doçura."
+    },
+    "it": {
+      "name": "Medium",
+      "shortDescription": "Vino generoso de licor semidolce, elaborato a partire da Amontillado con aggiunta di vino dolce. Equilibrato tra la complessità secca e la dolcezza morbida.",
+      "fullDescription": "Il Medium è un vino generoso de licor che occupa lo spazio intermedio tra i vini secchi e dolci del Marco de Jerez. Si elabora partendo da un Amontillado al quale si aggiunge vino dolce naturale (Pedro Ximénez, Moscatel) o mosto concentrato rettificato, in proporzione minore che nel Cream. Il risultato è un vino semidolce (tra 5 e 115 g/L di zucchero residuo) che conserva l'eleganza e complessità dell'Amontillado—le sue note di nocciola, la sua acidità equilibrata, il suo carattere pungente—ma con un tocco di dolcezza che lo rende più accessibile e versatile. Il Medium è particolarmente apprezzato nei mercati anglosassoni e nordici, dove si consuma sia come aperitivo che con dolci non eccessivamente dolci. Il suo profilo equilibrato lo rende un eccellente vino di transizione per chi si avvicina al mondo del Jerez.",
+      "tastingNotes": {
+        "appearance": "Colore ambra dorato a mogano chiaro, brillante e luminoso. Toni ramati e arancioni. Lacrima di densità media, più fluida del Cream ma più glicerica dell'Amontillado secco.",
+        "nose": "Naso che combina l'eleganza dell'Amontillado (nocciola, mandorla tostata, note eteree) con tocchi dolci di appassimento (uvetta, fichi, miele). Fondo di caramello morbido, vaniglia, spezie e una punta di arancia candita. Complesso ma accessibile.",
+        "palate": "Entrata semidolce, con la dolcezza ben integrata e mai dominante. Corpo medio, con buona struttura ereditata dall'Amontillado. Sapore di frutta secca, caramello morbido e spezie, con acidità presente che apporta freschezza ed equilibrio. Finale medio-lungo, con retrogusto di nocciola e un tocco dolce persistente."
+      },
+      "pairings": {
+        "dishes": [
+          "Paté di fegato d'anatra",
+          "Foie gras mi-cuit con pane brioche",
+          "Formaggio Comté o Gruyère stagionato",
+          "Pollo arrosto con miele e spezie",
+          "Maiale glassato con senape e miele",
+          "Crostata di mandorle",
+          "Torta alle spezie",
+          "Frutta arrosto con spezie",
+          "Formaggio Manchego semi-stagionato con cotognata",
+          "Insalata di indivia con noci e formaggio erborinato"
+        ],
+        "cuisineTechniques": [
+          "Arrosti con glasse agrodolci",
+          "Salse di senape e miele",
+          "Preparazioni con spezie dolci",
+          "Dolci di frutta secca non molto dolci",
+          "Cocktail con profilo equilibrato",
+          "Abbinamenti di transizione (tra salato e dolce)"
+        ],
+        "ingredients": [
+          "Foie gras e paté",
+          "Formaggi semi-stagionati e stagionati",
+          "Pollame con preparazioni dolci",
+          "Maiale con glasse",
+          "Frutta secca",
+          "Miele e senape",
+          "Spezie dolci",
+          "Frutta con nocciolo"
+        ]
+      },
+      "serviceNotes": "Servire fresco: 10-12°C. Bicchiere da vino bianco o catavinos. Stabile dopo l'apertura: può conservarsi settimane. Il Medium è versatile: funziona come aperitivo, con antipasti ricchi, o con dolci leggeri. Eccellente opzione per clienti che cercano un punto intermedio tra secco e dolce. Nel menu, posizionarlo come alternativa all'Amontillado per palati che preferiscono un po' di dolcezza."
+    },
+    "zh": {
+      "name": "中度雪莉 (Medium)",
+      "shortDescription": "由Amontillado加入甜酒酿制的半甜型加强葡萄酒。在干型复杂性和柔和甜度之间取得平衡。",
+      "fullDescription": "中度雪莉是一款占据赫雷斯产区干型和甜型葡萄酒之间中间空间的加强葡萄酒。它以Amontillado为基础,加入天然甜酒(Pedro Ximénez、Moscatel)或浓缩整流葡萄汁,比例低于奶油雪莉。结果是一款半甜葡萄酒(残糖5至115克/升),保留了Amontillado的优雅和复杂性——其榛子香气、平衡的酸度、刺激性特征——但带有一丝甜味,使其更易于接受且用途更广。中度雪莉在盎格鲁-撒克逊和北欧市场特别受欢迎,既可作为开胃酒,也可搭配不太甜的甜点。其平衡的风格使其成为初入赫雷斯世界者的绝佳过渡酒。",
+      "tastingNotes": {
+        "appearance": "金琥珀色至浅红褐色,明亮而有光泽。铜色和橙色调。中等密度的酒泪,比奶油雪莉更流畅,但比干型Amontillado更富含甘油。",
+        "nose": "结合了Amontillado的优雅(榛子、烤杏仁、空灵香气)和葡萄干化的甜味(葡萄干、无花果、蜂蜜)。柔和焦糖、香草、香料和蜜饯橙子的底蕴。复杂但易于接受。",
+        "palate": "半甜入口,甜度良好融合,从不占主导地位。中等酒体,具有从Amontillado继承的良好结构。坚果、柔和焦糖和香料的风味,酸度明显,提供清新和平衡。中长余味,带有榛子余韵和持久的甜味。"
+      },
+      "pairings": {
+        "dishes": [
+          "鸭肝酱",
+          "半熟鹅肝配布里欧面包",
+          "陈年孔泰或格鲁耶尔奶酪",
+          "蜂蜜香料烤鸡",
+          "芥末蜂蜜釉猪肉",
+          "杏仁挞",
+          "香料蛋糕",
+          "香料烤水果",
+          "半熟曼切戈奶酪配榅桲酱",
+          "菊苣沙拉配核桃和蓝纹奶酪"
+        ],
+        "cuisineTechniques": [
+          "甜酸釉料烤肉",
+          "芥末蜂蜜酱汁",
+          "甜香料制作",
+          "不太甜的坚果甜点",
+          "平衡风格的鸡尾酒",
+          "过渡搭配(咸味和甜味之间)"
+        ],
+        "ingredients": [
+          "鹅肝和肉酱",
+          "半熟和熟成奶酪",
+          "甜味制作的家禽",
+          "釉料猪肉",
+          "坚果",
+          "蜂蜜和芥末",
+          "甜香料",
+          "核果"
+        ]
+      },
+      "serviceNotes": "冷藏侍酒:10-12°C。白葡萄酒杯或catavinos品酒杯。开瓶后稳定:可保存数周。中度雪莉用途广泛:可作为开胃酒、搭配丰富的开胃菜或清淡的甜点。对于寻求干型和甜型之间中间地带的客户来说是绝佳选择。在菜单上,将其定位为喜欢一些甜味的口味的Amontillado替代品。"
+    },
+    "ja": {
+      "name": "ミディアム (Medium)",
+      "shortDescription": "アモンティリャードに甘口ワインを加えて造られた半甘口の酒精強化ワイン。辛口の複雑さと柔らかな甘さのバランス。",
+      "fullDescription": "ミディアムは、ヘレス産区の辛口ワインと甘口ワインの中間に位置する酒精強化ワインです。アモンティリャードをベースに、天然甘口ワイン(ペドロ・ヒメネス、モスカテル)または濃縮還元モストを、クリームよりも少ない割合で加えて造られます。その結果、アモンティリャードの優雅さと複雑さ—ヘーゼルナッツの香り、バランスの取れた酸味、刺激的な特性—を保ちながら、より親しみやすく多用途にする甘さのタッチを持つ半甘口ワイン(残糖5〜115g/L)が生まれます。ミディアムは、アングロサクソンおよび北欧市場で特に評価されており、アペリティフとしても、過度に甘くないデザートとしても消費されています。そのバランスの取れたプロファイルは、ヘレスの世界に入る人々にとって優れた移行ワインとなります。",
+      "tastingNotes": {
+        "appearance": "金色の琥珀から明るいマホガニー色、明るく輝きがある。銅色とオレンジ色の色調。中程度の密度の涙、クリームよりも流動的だが、辛口アモンティリャードよりもグリセリン質。",
+        "nose": "アモンティリャードの優雅さ(ヘーゼルナッツ、ローストアーモンド、エーテル的な香り)と陰干しの甘いタッチ(レーズン、イチジク、ハチミツ)を組み合わせた香り。柔らかいキャラメル、バニラ、スパイス、砂糖漬けオレンジのポイントの背景。複雑だが親しみやすい。",
+        "palate": "半甘口のアタック、甘さはよく統合されており、決して支配的ではない。中程度のボディ、アモンティリャードから受け継いだ良い構造。ナッツ、柔らかいキャラメル、スパイスの風味、爽やかさとバランスを提供する酸味。中程度から長いフィニッシュ、ヘーゼルナッツの余韻と持続的な甘いタッチ。"
+      },
+      "pairings": {
+        "dishes": [
+          "鴨レバーパテ",
+          "ブリオッシュパン添えミキュイフォアグラ",
+          "熟成コンテまたはグリュイエールチーズ",
+          "ハチミツとスパイスのローストチキン",
+          "マスタードとハチミツのグレーズポーク",
+          "アーモンドタルト",
+          "スパイスケーキ",
+          "スパイス入りローストフルーツ",
+          "マルメロペースト添え半熟成マンチェゴチーズ",
+          "クルミとブルーチーズのエンダイブサラダ"
+        ],
+        "cuisineTechniques": [
+          "甘酸っぱいグレーズのロースト",
+          "マスタードとハチミツのソース",
+          "甘いスパイスの調理",
+          "あまり甘くないナッツデザート",
+          "バランスの取れたプロファイルのカクテル",
+          "移行ペアリング(塩味と甘味の間)"
+        ],
+        "ingredients": [
+          "フォアグラとパテ",
+          "半熟成および熟成チーズ",
+          "甘い調理の家禽",
+          "グレーズ豚肉",
+          "ナッツ",
+          "ハチミツとマスタード",
+          "甘いスパイス",
+          "核果"
+        ]
+      },
+      "serviceNotes": "冷やして提供:10〜12°C。白ワイングラスまたはカタビノス。開栓後安定:数週間保存可能。ミディアムは多用途:アペリティフ、豊かな前菜、または軽いデザートとして機能します。辛口と甘口の中間を求める顧客にとって優れた選択肢。メニューでは、少し甘さを好む口蓋のためのアモンティリャードの代替として位置付けます。"
     }
   },
   
@@ -89,13 +390,15 @@
   
   "meta": {
     "createdAt": "2026-08-28T12:00:00Z",
-    "updatedAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-29T12:00:00Z",
     "verifiedAt": "2026-08-28T12:00:00Z",
     "verificationSources": [
       "https://www.sherry.wine/es/sherry/types/medium",
       "Consejo Regulador DO Jerez-Xérès-Sherry"
     ],
-    "status": "verified"
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
   },
   
   "relations": {

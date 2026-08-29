@@ -7,7 +7,7 @@
   
   "do": {
     "protected": true,
-    "name": "Jerez-Xérès-Sherry",
+    "name": "Vinagre de Jerez",
     "disclaimer": null
   },
   
@@ -15,7 +15,7 @@
     "es": {
       "name": "Vinagre de Jerez Reserva",
       "shortDescription": "Vinagre con DOP de crianza prolongada (2-10 años) en botas de roble americano. Mayor complejidad aromática y acidez mínima de 70 g/L. Ideal para reducciones y acabados.",
-      "fullDescription": "[EDITORIAL] El Vinagre de Jerez Reserva representa el siguiente nivel de calidad dentro de la DOP. Con una crianza obligatoria de entre 2 y 10 años en el sistema de criaderas y soleras, este vinagre desarrolla una complejidad aromática notablemente superior al estándar. Las botas de roble americano —muchas de ellas centenarias y previamente utilizadas para criar Olorosos, Amontillados o Pedro Ximénez— aportan al vinagre capas adicionales de sabor: notas tostadas, especiadas y de frutos secos que se integran con la acidez propia del producto. El largo contacto con la madera y la lenta oxidación controlada redondean la acidez, haciéndola más sedosa y menos punzante. Es un vinagre de transición entre el uso cotidiano y la alta cocina.",
+      "fullDescription": "El Vinagre de Jerez Reserva representa el siguiente nivel de calidad dentro de la DOP. Con una crianza obligatoria de entre 2 y 10 años en el sistema de criaderas y soleras, este vinagre desarrolla una complejidad aromática notablemente superior al estándar. Las botas de roble americano —muchas de ellas centenarias y previamente utilizadas para criar Olorosos, Amontillados o Pedro Ximénez— aportan al vinagre capas adicionales de sabor: notas tostadas, especiadas y de frutos secos que se integran con la acidez propia del producto. El largo contacto con la madera y la lenta oxidación controlada redondean la acidez, haciéndola más sedosa y menos punzante. Es un vinagre de transición entre el uso cotidiano y la alta cocina.",
       "tastingNotes": {
         "appearance": "Color caoba medio a oscuro, con reflejos ambarinos. Brillante, limpio, con lágrima densa y glicérica que indica concentración y crianza prolongada.",
         "nose": "Nariz compleja y evolucionada. Aromas de frutos secos tostados (nuez, avellana), notas de madera noble (roble, cedro), especias dulces (canela, clavo), ligeros recuerdos balsámicos y un fondo avinagrado elegante y bien integrado. Pueden aparecer notas de caramelo y regaliz según el tipo de bota de crianza.",
@@ -53,8 +53,316 @@
           "Jamón ibérico de bellota"
         ]
       },
-      "serviceNotes": "[EDITORIAL] Vinagre de doble uso: excelente para cocinar (reducciones, glaseados) y para acabados en crudo. En cata profesional, servir a temperatura ambiente en copa pequeña. Para uso culinario, dosificar con precisión dado su mayor intensidad aromática.",
-      "culinaryUses": "[EDITORIAL] Vinagre de gama media-alta para cocina profesional. Su mayor complejidad lo hace ideal para reducciones donde el calor concentra y suaviza la acidez, creando salsas con profundidad. Excelente para vinagretas de ensaladas templadas o con ingredientes de calidad (foie, mariscos, quesos). Puede usarse en crudo como toque final sobre carpaccios o tartares. Dosificación: usar con moderación, su intensidad es mayor que el estándar. En reducciones, reducir a 1/3 del volumen original para obtener un glaseado equilibrado."
+      "serviceNotes": "Vinagre de doble uso: excelente para cocinar (reducciones, glaseados) y para acabados en crudo. En cata profesional, servir a temperatura ambiente en copa pequeña. Para uso culinario, dosificar con precisión dado su mayor intensidad aromática.",
+      "culinaryUses": "Vinagre de gama media-alta para cocina profesional. Su mayor complejidad lo hace ideal para reducciones donde el calor concentra y suaviza la acidez, creando salsas con profundidad. Excelente para vinagretas de ensaladas templadas o con ingredientes de calidad (foie, mariscos, quesos). Puede usarse en crudo como toque final sobre carpaccios o tartares. Dosificación: usar con moderación, su intensidad es mayor que el estándar. En reducciones, reducir a 1/3 del volumen original para obtener un glaseado equilibrado."
+    },
+    "en": {
+      "name": "Sherry Vinegar Reserva",
+      "shortDescription": "PDO vinegar with extended aging (2-10 years) in American oak casks. Greater aromatic complexity and minimum acidity of 70 g/L. Ideal for reductions and finishing touches.",
+      "fullDescription": "Sherry Vinegar Reserva represents the next level of quality within the PDO. With mandatory aging of between 2 and 10 years in the criaderas and soleras system, this vinegar develops an aromatic complexity notably superior to the standard. The American oak casks—many of them centuries old and previously used to age Olorosos, Amontillados or Pedro Ximénez—provide the vinegar with additional layers of flavor: toasted, spiced and nutty notes that integrate with the product's own acidity. The long contact with wood and slow controlled oxidation round out the acidity, making it silkier and less pungent. It is a transition vinegar between everyday use and haute cuisine.",
+      "tastingNotes": {
+        "appearance": "Medium to dark mahogany color, with amber reflections. Bright, clean, with dense and glyceric tears indicating concentration and extended aging.",
+        "nose": "Complex and evolved nose. Aromas of toasted nuts (walnut, hazelnut), notes of noble wood (oak, cedar), sweet spices (cinnamon, clove), light balsamic memories and an elegant and well-integrated vinegar background. Caramel and licorice notes may appear depending on the type of aging cask.",
+        "palate": "Present but very well integrated acidity, round and enveloping. Unctuous sensation in the mouth reminiscent of oxidatively aged wines. Long and persistent aftertaste with memories of wood, nuts and a spiced finish. The minimum acidity of 70 g/L is perceived as balanced thanks to aging."
+      },
+      "pairings": {
+        "dishes": [
+          "Mi-cuit foie gras with vinegar reduction",
+          "Warm goat cheese salad",
+          "Beef carpaccio with parmesan",
+          "Bluefin tuna tartar",
+          "Signature partridge escabeche",
+          "Lobster salad",
+          "Raf tomato with Cantabrian anchovies",
+          "Grilled tuna belly"
+        ],
+        "cuisineTechniques": [
+          "Reductions for meat and game sauces",
+          "Glazes for roasted meats",
+          "Signature vinaigrettes for warm salads",
+          "Haute cuisine escabeches",
+          "Marinades for fatty fish",
+          "Raw finishing touches on hot dishes",
+          "Warm emulsions",
+          "Deglazing pans with caramelized bases"
+        ],
+        "ingredients": [
+          "Foie gras",
+          "Cured and semi-cured cheeses",
+          "Bluefin tuna and other fatty fish",
+          "Quality red meats",
+          "Red berries (strawberries, raspberries)",
+          "Premium extra virgin olive oil",
+          "Black truffle",
+          "Acorn-fed Iberian ham"
+        ]
+      },
+      "serviceNotes": "Dual-use vinegar: excellent for cooking (reductions, glazes) and for raw finishing touches. In professional tasting, serve at room temperature in a small glass. For culinary use, dose precisely given its greater aromatic intensity.",
+      "culinaryUses": "Mid-to-high range vinegar for professional kitchens. Its greater complexity makes it ideal for reductions where heat concentrates and softens acidity, creating sauces with depth. Excellent for vinaigrettes for warm salads or with quality ingredients (foie, seafood, cheeses). Can be used raw as a final touch on carpaccios or tartars. Dosage: use moderately, its intensity is greater than standard. In reductions, reduce to 1/3 of original volume to obtain a balanced glaze."
+    },
+    "fr": {
+      "name": "Vinaigre de Jerez Reserva",
+      "shortDescription": "Vinaigre AOP à élevage prolongé (2-10 ans) en fûts de chêne américain. Plus grande complexité aromatique et acidité minimale de 70 g/L. Idéal pour réductions et finitions.",
+      "fullDescription": "Le Vinaigre de Jerez Reserva représente le niveau de qualité suivant au sein de l'AOP. Avec un élevage obligatoire de 2 à 10 ans dans le système de criaderas et soleras, ce vinaigre développe une complexité aromatique nettement supérieure au standard. Les fûts de chêne américain—dont beaucoup sont centenaires et ont été précédemment utilisés pour élever des Olorosos, Amontillados ou Pedro Ximénez—apportent au vinaigre des couches supplémentaires de saveur : notes grillées, épicées et de fruits secs qui s'intègrent avec l'acidité propre du produit. Le long contact avec le bois et la lente oxydation contrôlée arrondissent l'acidité, la rendant plus soyeuse et moins piquante. C'est un vinaigre de transition entre l'usage quotidien et la haute cuisine.",
+      "tastingNotes": {
+        "appearance": "Couleur acajou moyen à foncé, avec des reflets ambrés. Brillant, propre, avec une larme dense et glycérique indiquant concentration et élevage prolongé.",
+        "nose": "Nez complexe et évolué. Arômes de fruits secs grillés (noix, noisette), notes de bois noble (chêne, cèdre), épices douces (cannelle, clou de girofle), légers souvenirs balsamiques et un fond vinaigré élégant et bien intégré. Des notes de caramel et réglisse peuvent apparaître selon le type de fût d'élevage.",
+        "palate": "Acidité présente mais très bien intégrée, ronde et enveloppante. Sensation onctueuse en bouche qui rappelle les vins d'élevage oxydatif. Rétro-olfaction longue et persistante avec souvenirs du bois, fruits secs et une finale épicée. L'acidité minimale de 70 g/L se perçoit équilibrée grâce à l'élevage."
+      },
+      "pairings": {
+        "dishes": [
+          "Foie gras mi-cuit avec réduction de vinaigre",
+          "Salade de fromage de chèvre tiède",
+          "Carpaccio de bœuf avec parmesan",
+          "Tartare de thon rouge",
+          "Perdrix en escabèche d'auteur",
+          "Salade de homard",
+          "Tomate raf avec anchois de Cantabrie",
+          "Ventrèche de thon grillée"
+        ],
+        "cuisineTechniques": [
+          "Réductions pour sauces de viande et gibier",
+          "Glaçages de viandes rôties",
+          "Vinaigrettes d'auteur pour salades tièdes",
+          "Escabèches de haute cuisine",
+          "Marinades de poissons gras",
+          "Finitions à cru sur plats chauds",
+          "Émulsions tièdes",
+          "Déglaçage de poêles avec fonds caramélisés"
+        ],
+        "ingredients": [
+          "Foie gras",
+          "Fromages affinés et semi-affinés",
+          "Thon rouge et autres poissons gras",
+          "Viandes rouges de qualité",
+          "Fruits rouges (fraises, framboises)",
+          "Huile d'olive vierge extra premium",
+          "Truffe noire",
+          "Jambon ibérique de bellota"
+        ]
+      },
+      "serviceNotes": "Vinaigre à double usage : excellent pour cuisiner (réductions, glaçages) et pour finitions à cru. En dégustation professionnelle, servir à température ambiante dans un petit verre. Pour usage culinaire, doser avec précision vu sa plus grande intensité aromatique.",
+      "culinaryUses": "Vinaigre de gamme moyenne-haute pour cuisine professionnelle. Sa plus grande complexité le rend idéal pour réductions où la chaleur concentre et adoucit l'acidité, créant des sauces avec profondeur. Excellent pour vinaigrettes de salades tièdes ou avec ingrédients de qualité (foie, fruits de mer, fromages). Peut être utilisé à cru comme touche finale sur carpaccios ou tartares. Dosage : utiliser avec modération, son intensité est supérieure au standard. Dans les réductions, réduire à 1/3 du volume original pour obtenir un glaçage équilibré."
+    },
+    "de": {
+      "name": "Sherry-Essig Reserva",
+      "shortDescription": "g.U.-Essig mit verlängerter Reifung (2-10 Jahre) in amerikanischen Eichenfässern. Größere aromatische Komplexität und Mindestsäure von 70 g/L. Ideal für Reduktionen und Finishing-Touches.",
+      "fullDescription": "Sherry-Essig Reserva repräsentiert die nächste Qualitätsstufe innerhalb der g.U. Mit obligatorischer Reifung von 2 bis 10 Jahren im Criaderas- und Soleras-System entwickelt dieser Essig eine aromatische Komplexität, die deutlich über dem Standard liegt. Die amerikanischen Eichenfässer—viele davon jahrhundertealt und zuvor zur Reifung von Olorosos, Amontillados oder Pedro Ximénez verwendet—verleihen dem Essig zusätzliche Geschmacksschichten: geröstete, würzige und nussige Noten, die sich mit der eigenen Säure des Produkts integrieren. Der lange Kontakt mit Holz und die langsame kontrollierte Oxidation runden die Säure ab und machen sie seidiger und weniger stechend. Es ist ein Übergangsessig zwischen alltäglichem Gebrauch und Haute Cuisine.",
+      "tastingNotes": {
+        "appearance": "Mittlere bis dunkle Mahagonifarbe, mit bernsteinfarbenen Reflexen. Brillant, klar, mit dichten und glycerischen Tränen, die Konzentration und verlängerte Reifung anzeigen.",
+        "nose": "Komplexe und entwickelte Nase. Aromen von gerösteten Nüssen (Walnuss, Haselnuss), Noten von edlem Holz (Eiche, Zeder), süßen Gewürzen (Zimt, Nelke), leichten balsamischen Erinnerungen und einem eleganten und gut integrierten Essigaroma. Karamell- und Lakritznoten können je nach Art des Reifefasses auftreten.",
+        "palate": "Präsente aber sehr gut integrierte Säure, rund und umhüllend. Geschmeidige Empfindung im Mund, die an oxidativ gereifte Weine erinnert. Langer und anhaltender Nachgeschmack mit Erinnerungen an Holz, Nüsse und einem würzigen Abgang. Die Mindestsäure von 70 g/L wird dank der Reifung als ausgewogen wahrgenommen."
+      },
+      "pairings": {
+        "dishes": [
+          "Mi-cuit Foie gras mit Essigreduktion",
+          "Warmer Ziegenkäsesalat",
+          "Rindfleisch-Carpaccio mit Parmesan",
+          "Blauflossen-Thunfisch-Tartar",
+          "Signature Rebhuhn-Escabeche",
+          "Hummersalat",
+          "Raf-Tomate mit kantabrischen Sardellen",
+          "Gegrillter Thunfischbauch"
+        ],
+        "cuisineTechniques": [
+          "Reduktionen für Fleisch- und Wildsaucen",
+          "Glasuren für gebratenes Fleisch",
+          "Signature-Vinaigrettes für warme Salate",
+          "Haute-Cuisine-Escabeches",
+          "Marinaden für fetten Fisch",
+          "Rohe Finishing-Touches auf heißen Gerichten",
+          "Warme Emulsionen",
+          "Ablöschen von Pfannen mit karamellisierten Basen"
+        ],
+        "ingredients": [
+          "Foie gras",
+          "Gereifte und halbreife Käse",
+          "Blauflossen-Thunfisch und andere fette Fische",
+          "Qualitätsrotes Fleisch",
+          "Rote Beeren (Erdbeeren, Himbeeren)",
+          "Premium natives Olivenöl extra",
+          "Schwarze Trüffel",
+          "Eichelmast-Iberico-Schinken"
+        ]
+      },
+      "serviceNotes": "Doppelnutzungsessig: ausgezeichnet zum Kochen (Reduktionen, Glasuren) und für rohe Finishing-Touches. Bei professioneller Verkostung bei Raumtemperatur in einem kleinen Glas servieren. Für kulinarische Zwecke präzise dosieren, da seine aromatische Intensität größer ist.",
+      "culinaryUses": "Mittel- bis Hochklasse-Essig für professionelle Küchen. Seine größere Komplexität macht ihn ideal für Reduktionen, bei denen Hitze die Säure konzentriert und mildert und Saucen mit Tiefe schafft. Ausgezeichnet für Vinaigrettes für warme Salate oder mit Qualitätszutaten (Foie, Meeresfrüchte, Käse). Kann roh als letzter Touch auf Carpaccios oder Tartars verwendet werden. Dosierung: mäßig verwenden, seine Intensität ist größer als Standard. Bei Reduktionen auf 1/3 des ursprünglichen Volumens reduzieren, um eine ausgewogene Glasur zu erhalten."
+    },
+    "pt": {
+      "name": "Vinagre de Jerez Reserva",
+      "shortDescription": "Vinagre com DOP de criação prolongada (2-10 anos) em pipas de carvalho americano. Maior complexidade aromática e acidez mínima de 70 g/L. Ideal para reduções e acabamentos.",
+      "fullDescription": "O Vinagre de Jerez Reserva representa o seguinte nível de qualidade dentro da DOP. Com uma criação obrigatória de entre 2 e 10 anos no sistema de criaderas e soleras, este vinagre desenvolve uma complexidade aromática notavelmente superior ao padrão. As pipas de carvalho americano—muitas delas centenárias e previamente utilizadas para criar Olorosos, Amontillados ou Pedro Ximénez—aportam ao vinagre camadas adicionais de sabor: notas torradas, especiadas e de frutos secos que se integram com a acidez própria do produto. O longo contacto com a madeira e a lenta oxidação controlada arredondam a acidez, tornando-a mais sedosa e menos pungente. É um vinagre de transição entre o uso quotidiano e a alta cozinha.",
+      "tastingNotes": {
+        "appearance": "Cor mogno médio a escuro, com reflexos âmbar. Brilhante, limpo, com lágrima densa e glicérica que indica concentração e criação prolongada.",
+        "nose": "Nariz complexo e evoluído. Aromas de frutos secos torrados (noz, avelã), notas de madeira nobre (carvalho, cedro), especiarias doces (canela, cravinho), ligeiras memórias balsâmicas e um fundo avinagrado elegante e bem integrado. Podem aparecer notas de caramelo e alcaçuz segundo o tipo de pipa de criação.",
+        "palate": "Acidez presente mas muito bem integrada, redonda e envolvente. Sensação untuosa na boca que recorda os vinhos de criação oxidativa. Retrogosto longo e persistente com memórias da madeira, frutos secos e um final especiado. A acidez mínima de 70 g/L percebe-se equilibrada graças à criação."
+      },
+      "pairings": {
+        "dishes": [
+          "Foie gras mi-cuit com redução de vinagre",
+          "Salada de queijo de cabra morno",
+          "Carpaccio de vitela com parmesão",
+          "Tartar de atum rabilho",
+          "Perdiz em escabeche de autor",
+          "Salada de lavagante",
+          "Tomate raf com anchovas da Cantábria",
+          "Ventresca de atum grelhada"
+        ],
+        "cuisineTechniques": [
+          "Reduções para molhos de carne e caça",
+          "Glaceados de carnes assadas",
+          "Vinagres de autor para saladas mornas",
+          "Escabeches de alta cozinha",
+          "Marinados de peixes gordos",
+          "Acabamentos em cru sobre pratos quentes",
+          "Emulsões mornas",
+          "Deglaçage de frigideiras com fundos caramelizados"
+        ],
+        "ingredients": [
+          "Foie gras",
+          "Queijos curados e semicurados",
+          "Atum rabilho e outros peixes gordos",
+          "Carnes vermelhas de qualidade",
+          "Frutos vermelhos (morangos, framboesas)",
+          "Azeite virgem extra premium",
+          "Trufa negra",
+          "Presunto ibérico de bolota"
+        ]
+      },
+      "serviceNotes": "Vinagre de duplo uso: excelente para cozinhar (reduções, glaceados) e para acabamentos em cru. Em prova profissional, servir à temperatura ambiente em copo pequeno. Para uso culinário, dosificar com precisão dado a sua maior intensidade aromática.",
+      "culinaryUses": "Vinagre de gama média-alta para cozinha profissional. A sua maior complexidade torna-o ideal para reduções onde o calor concentra e suaviza a acidez, criando molhos com profundidade. Excelente para vinagres de saladas mornas ou com ingredientes de qualidade (foie, mariscos, queijos). Pode usar-se em cru como toque final sobre carpaccios ou tartares. Dosagem: usar com moderação, a sua intensidade é maior que o padrão. Em reduções, reduzir a 1/3 do volume original para obter um glaceado equilibrado."
+    },
+    "it": {
+      "name": "Aceto di Jerez Reserva",
+      "shortDescription": "Aceto DOP con invecchiamento prolungato (2-10 anni) in botti di rovere americano. Maggiore complessità aromatica e acidità minima di 70 g/L. Ideale per riduzioni e finiture.",
+      "fullDescription": "L'Aceto di Jerez Reserva rappresenta il livello successivo di qualità all'interno della DOP. Con un invecchiamento obbligatorio tra 2 e 10 anni nel sistema di criaderas e soleras, questo aceto sviluppa una complessità aromatica notevolmente superiore allo standard. Le botti di rovere americano—molte delle quali centenarie e precedentemente utilizzate per invecchiare Olorosos, Amontillados o Pedro Ximénez—apportano all'aceto strati aggiuntivi di sapore: note tostate, speziate e di frutta secca che si integrano con l'acidità propria del prodotto. Il lungo contatto con il legno e la lenta ossidazione controllata arrotondano l'acidità, rendendola più setosa e meno pungente. È un aceto di transizione tra l'uso quotidiano e l'alta cucina.",
+      "tastingNotes": {
+        "appearance": "Colore mogano medio a scuro, con riflessi ambrati. Brillante, pulito, con lacrima densa e glicerica che indica concentrazione e invecchiamento prolungato.",
+        "nose": "Naso complesso ed evoluto. Aromi di frutta secca tostata (noce, nocciola), note di legno nobile (rovere, cedro), spezie dolci (cannella, chiodi di garofano), leggeri ricordi balsamici e un fondo acetico elegante e ben integrato. Possono apparire note di caramello e liquirizia secondo il tipo di botte di invecchiamento.",
+        "palate": "Acidità presente ma molto ben integrata, rotonda e avvolgente. Sensazione untuosa in bocca che ricorda i vini di invecchiamento ossidativo. Retrogusto lungo e persistente con ricordi del legno, frutta secca e un finale speziato. L'acidità minima di 70 g/L si percepisce equilibrata grazie all'invecchiamento."
+      },
+      "pairings": {
+        "dishes": [
+          "Foie gras mi-cuit con riduzione di aceto",
+          "Insalata di formaggio di capra tiepido",
+          "Carpaccio di manzo con parmigiano",
+          "Tartare di tonno rosso",
+          "Pernice in escabeche d'autore",
+          "Insalata di astice",
+          "Pomodoro raf con acciughe della Cantabria",
+          "Ventresca di tonno alla griglia"
+        ],
+        "cuisineTechniques": [
+          "Riduzioni per salse di carne e selvaggina",
+          "Glassature di carni arrosto",
+          "Vinaigrette d'autore per insalate tiepide",
+          "Escabeche di alta cucina",
+          "Marinature di pesci grassi",
+          "Finiture a crudo su piatti caldi",
+          "Emulsioni tiepide",
+          "Deglassatura di padelle con fondi caramellati"
+        ],
+        "ingredients": [
+          "Foie gras",
+          "Formaggi stagionati e semi-stagionati",
+          "Tonno rosso e altri pesci grassi",
+          "Carni rosse di qualità",
+          "Frutti rossi (fragole, lamponi)",
+          "Olio extravergine d'oliva premium",
+          "Tartufo nero",
+          "Prosciutto iberico di bellota"
+        ]
+      },
+      "serviceNotes": "Aceto a doppio uso: eccellente per cucinare (riduzioni, glassature) e per finiture a crudo. In degustazione professionale, servire a temperatura ambiente in bicchiere piccolo. Per uso culinario, dosare con precisione data la sua maggiore intensità aromatica.",
+      "culinaryUses": "Aceto di gamma medio-alta per cucina professionale. La sua maggiore complessità lo rende ideale per riduzioni dove il calore concentra e ammorbidisce l'acidità, creando salse con profondità. Eccellente per vinaigrette di insalate tiepide o con ingredienti di qualità (foie, frutti di mare, formaggi). Può essere usato a crudo come tocco finale su carpacci o tartare. Dosaggio: usare con moderazione, la sua intensità è maggiore dello standard. Nelle riduzioni, ridurre a 1/3 del volume originale per ottenere una glassatura equilibrata."
+    },
+    "zh": {
+      "name": "赫雷斯陈酿醋",
+      "shortDescription": "在美国橡木桶中长期陈酿(2-10年)的PDO醋。更大的芳香复杂性和最低70克/升的酸度。非常适合浓缩和收尾。",
+      "fullDescription": "赫雷斯陈酿醋代表了PDO内的下一个质量水平。在克里亚德拉斯和索莱拉系统中强制陈酿2至10年,这种醋发展出明显优于标准的芳香复杂性。美国橡木桶——其中许多已有数百年历史,之前用于陈酿奥罗索、阿蒙提亚多或佩德罗-希梅内斯——为醋提供了额外的风味层次:烘烤、香料和坚果香气,与产品自身的酸度融合。与木材的长期接触和缓慢的受控氧化使酸度变得圆润,更加丝滑,不那么刺激。这是一种介于日常使用和高级烹饪之间的过渡醋。",
+      "tastingNotes": {
+        "appearance": "中至深红褐色,带有琥珀色反光。明亮、清澈,浓密而富含甘油的酒泪表明浓度和长期陈酿。",
+        "nose": "复杂而进化的香气。烤坚果(核桃、榛子)的香气,高贵木材(橡木、雪松)的香气,甜香料(肉桂、丁香),轻微的香脂记忆和优雅且融合良好的醋底蕴。根据陈酿桶的类型,可能会出现焦糖和甘草香气。",
+        "palate": "酸度明显但融合得很好,圆润而包裹。口中的丰满感让人想起氧化陈酿的葡萄酒。悠长而持久的余韵,带有木材、坚果和香料余味的记忆。由于陈酿,最低70克/升的酸度被认为是平衡的。"
+      },
+      "pairings": {
+        "dishes": [
+          "醋浓缩半熟鹅肝",
+          "温热山羊奶酪沙拉",
+          "帕尔马干酪牛肉薄片",
+          "蓝鳍金枪鱼鞑靼",
+          "特色鹧鸪腌渍",
+          "龙虾沙拉",
+          "拉夫番茄配坎塔布里亚凤尾鱼",
+          "烤金枪鱼腹肉"
+        ],
+        "cuisineTechniques": [
+          "肉类和野味酱汁的浓缩",
+          "烤肉釉料",
+          "温热沙拉的特色油醋汁",
+          "高级烹饪腌渍",
+          "油性鱼腌料",
+          "热菜上的生收尾",
+          "温热乳液",
+          "焦糖底料的锅底去釉"
+        ],
+        "ingredients": [
+          "鹅肝",
+          "熟成和半熟成奶酪",
+          "蓝鳍金枪鱼和其他油性鱼",
+          "优质红肉",
+          "红色浆果(草莓、覆盆子)",
+          "高级特级初榨橄榄油",
+          "黑松露",
+          "橡果喂养伊比利亚火腿"
+        ]
+      },
+      "serviceNotes": "双用途醋:非常适合烹饪(浓缩、釉料)和生收尾。在专业品鉴中,在小杯中室温供应。用于烹饪时,由于其芳香强度更大,需精确用量。",
+      "culinaryUses": "专业厨房的中高档醋。其更大的复杂性使其非常适合浓缩,热量浓缩并软化酸度,创造出有深度的酱汁。非常适合温热沙拉或优质成分(鹅肝、海鲜、奶酪)的油醋汁。可以生用作薄片或鞑靼的最后点缀。用量:适度使用,其强度大于标准。在浓缩中,减少到原始体积的1/3以获得平衡的釉料。"
+    },
+    "ja": {
+      "name": "ヘレス酢レゼルバ",
+      "shortDescription": "アメリカンオーク樽で長期熟成(2〜10年)されたPDO酢。より大きな芳香の複雑さと最低70g/Lの酸度。還元と仕上げに最適。",
+      "fullDescription": "ヘレス酢レゼルバは、PDO内の次の品質レベルを表しています。クリアデラスとソレラシステムで2〜10年間の強制熟成により、この酢は標準よりも著しく優れた芳香の複雑さを発展させます。アメリカンオーク樽—その多くは何世紀も前のもので、以前はオロロソ、アモンティリャード、またはペドロ・ヒメネスの熟成に使用されていました—は、酢に追加の風味の層を提供します:ロースト、スパイス、ナッツの香りが製品自体の酸味と統合されます。木材との長い接触とゆっくりとした制御された酸化は、酸味を丸くし、よりシルキーで刺激が少なくなります。これは、日常使用とオートキュイジーヌの間の移行酢です。",
+      "tastingNotes": {
+        "appearance": "中程度から濃いマホガニー色、琥珀色の反射。明るく、清澄で、濃密でグリセリン質の涙が濃度と長期熟成を示す。",
+        "nose": "複雑で進化した香り。ローストナッツ(クルミ、ヘーゼルナッツ)の香り、高貴な木材(オーク、杉)の香り、甘いスパイス(シナモン、クローブ)、軽いバルサミックの記憶、優雅でよく統合された酢の背景。熟成樽のタイプに応じて、キャラメルと甘草の香りが現れることがあります。",
+        "palate": "酸味は存在するが非常によく統合されており、丸く包み込むような。酸化熟成ワインを思わせる口の中の豊満な感覚。木材、ナッツ、スパイスの仕上げの記憶を持つ長く持続的な余韻。熟成のおかげで、最低70g/Lの酸度はバランスが取れていると認識されます。"
+      },
+      "pairings": {
+        "dishes": [
+          "酢還元ミキュイフォアグラ",
+          "温かい山羊チーズサラダ",
+          "パルメザンチーズ入り牛肉カルパッチョ",
+          "本マグロのタルタル",
+          "シグネチャーヤマウズラのエスカベッシュ",
+          "ロブスターサラダ",
+          "カンタブリアアンチョビ入りラフトマト",
+          "グリルマグロの腹身"
+        ],
+        "cuisineTechniques": [
+          "肉と野生肉のソースの還元",
+          "ローストミートのグレーズ",
+          "温かいサラダのシグネチャービネグレット",
+          "オートキュイジーヌエスカベッシュ",
+          "脂の多い魚のマリネ",
+          "熱い料理の生仕上げ",
+          "温かいエマルジョン",
+          "キャラメル化ベースのパンのデグラッセ"
+        ],
+        "ingredients": [
+          "フォアグラ",
+          "熟成および半熟成チーズ",
+          "本マグロおよび他の脂の多い魚",
+          "高品質赤身肉",
+          "赤い果実(イチゴ、ラズベリー)",
+          "プレミアムエクストラバージンオリーブオイル",
+          "黒トリュフ",
+          "ドングリ飼育イベリコハム"
+        ]
+      },
+      "serviceNotes": "二重用途酢:調理(還元、グレーズ)と生仕上げに優れています。プロの試飲では、小さなグラスで室温で提供します。料理用途では、芳香強度が高いため、正確に投与します。",
+      "culinaryUses": "プロのキッチン向けの中高級酢。その大きな複雑さは、熱が酸味を濃縮し柔らかくし、深みのあるソースを作成する還元に最適です。温かいサラダまたは高品質の材料(フォアグラ、シーフード、チーズ)のビネグレットに優れています。カルパッチョやタルタルの最後のタッチとして生で使用できます。投与量:適度に使用、その強度は標準よりも大きい。還元では、バランスの取れたグレーズを得るために元の体積の1/3に減らします。"
     }
   },
   
@@ -83,13 +391,15 @@
   
   "meta": {
     "createdAt": "2026-08-28T12:00:00Z",
-    "updatedAt": "2026-08-28T12:00:00Z",
+    "updatedAt": "2026-08-29T12:00:00Z",
     "verifiedAt": "2026-08-28T12:00:00Z",
     "verificationSources": [
       "https://www.vinagredejerez.org",
       "Consejo Regulador DOP Vinagre de Jerez"
     ],
-    "status": "verified"
+    "status": "verified",
+    "version": "1.1.0",
+    "i18nComplete": true
   },
   
   "relations": {

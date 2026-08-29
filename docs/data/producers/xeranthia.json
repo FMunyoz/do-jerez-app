@@ -3,7 +3,9 @@
   "_meta": {
     "version": "1.0.0",
     "createdAt": "2026-08-28",
+    "updatedAt": "2026-08-29",
     "createdBy": "agente-conocimiento-do-jerez",
+    "updatedBy": "agente-localizacion-i18n (traducción completa 8 idiomas)",
     "basedOn": "producers-mapping.json v0.2.0"
   },
 
@@ -28,6 +30,55 @@
       "history": "Xeranthia nace en 2017 a partir de las raíces vitivinícolas de la familia del fundador, dedicada al viñedo generación tras generación desde finales del siglo XIX en la finca 'Nuestra Señora de Palomares', ubicada en el prestigioso Pago de Añina. El proyecto representa la continuidad de una tradición familiar centenaria con una visión contemporánea, apostando por productos artesanales de alta calidad que reinterpretan el legado del Marco de Jerez.",
       
       "philosophy": "Bodega joven que apuesta por la comercialización de vinos de alta calidad aportando nuevos matices a los vinos del Marco de Jerez. El proyecto incluye un reconocimiento especial a las mujeres de la familia que han aportado con su trabajo al cultivo de la vid durante décadas, honrando así la memoria de generaciones de viticultoras."
+    },
+    "en": {
+      "description": "Young winery founded in 2017 by oenologist Antonio José Bustillo Pérez, specializing in high-quality artisan vermouth made with Sherry wines as a base. In addition to its main vermouth line, it produces a limited selection of Sherry wines with Denomination of Origin (Oloroso, Pedro Ximénez, Cream).",
+      
+      "history": "Xeranthia was born in 2017 from the winemaking roots of the founder's family, dedicated to the vineyard generation after generation since the late 19th century at the 'Nuestra Señora de Palomares' estate, located in the prestigious Pago de Añina. The project represents the continuity of a century-old family tradition with a contemporary vision, committed to high-quality artisan products that reinterpret the legacy of the Marco de Jerez.",
+      
+      "philosophy": "Young winery committed to marketing high-quality wines, bringing new nuances to the wines of the Marco de Jerez. The project includes special recognition of the women in the family who have contributed with their work to vine cultivation for decades, thus honoring the memory of generations of female winegrowers."
+    },
+    "fr": {
+      "description": "Jeune cave fondée en 2017 par l'œnologue Antonio José Bustillo Pérez, spécialisée dans le vermouth artisanal de haute qualité élaboré avec des vins de Jerez comme base. En plus de sa ligne principale de vermouths, elle produit une sélection limitée de vins de Jerez avec Dénomination d'Origine (Oloroso, Pedro Ximénez, Cream).",
+      
+      "history": "Xeranthia naît en 2017 à partir des racines viticoles de la famille du fondateur, dédiée au vignoble génération après génération depuis la fin du XIXe siècle dans le domaine 'Nuestra Señora de Palomares', situé dans le prestigieux Pago de Añina. Le projet représente la continuité d'une tradition familiale centenaire avec une vision contemporaine, misant sur des produits artisanaux de haute qualité qui réinterprètent l'héritage du Marco de Jerez.",
+      
+      "philosophy": "Jeune cave qui mise sur la commercialisation de vins de haute qualité en apportant de nouvelles nuances aux vins du Marco de Jerez. Le projet inclut une reconnaissance spéciale aux femmes de la famille qui ont contribué par leur travail à la culture de la vigne pendant des décennies, honorant ainsi la mémoire de générations de viticultrice."
+    },
+    "de": {
+      "description": "Junges Weingut, 2017 vom Önologen Antonio José Bustillo Pérez gegründet, spezialisiert auf hochwertigen handwerklichen Wermut, der mit Sherry-Weinen als Basis hergestellt wird. Neben seiner Hauptlinie von Wermut produziert es eine begrenzte Auswahl an Sherry-Weinen mit Herkunftsbezeichnung (Oloroso, Pedro Ximénez, Cream).",
+      
+      "history": "Xeranthia wurde 2017 aus den Weinbauwurzeln der Familie des Gründers geboren, die seit Ende des 19. Jahrhunderts Generation für Generation dem Weinberg auf dem Gut 'Nuestra Señora de Palomares' im prestigeträchtigen Pago de Añina gewidmet ist. Das Projekt repräsentiert die Kontinuität einer jahrhundertealten Familientradition mit zeitgenössischer Vision und setzt auf hochwertige handwerkliche Produkte, die das Erbe des Marco de Jerez neu interpretieren.",
+      
+      "philosophy": "Junges Weingut, das sich der Vermarktung hochwertiger Weine verschrieben hat und den Weinen des Marco de Jerez neue Nuancen verleiht. Das Projekt beinhaltet eine besondere Anerkennung der Frauen in der Familie, die mit ihrer Arbeit jahrzehntelang zum Weinbau beigetragen haben, und ehrt so das Andenken an Generationen von Winzerinnen."
+    },
+    "it": {
+      "description": "Giovane cantina fondata nel 2017 dall'enologo Antonio José Bustillo Pérez, specializzata in vermouth artigianale di alta qualità elaborato con vini di Jerez come base. Oltre alla sua linea principale di vermouth, produce una selezione limitata di vini di Jerez con Denominazione d'Origine (Oloroso, Pedro Ximénez, Cream).",
+      
+      "history": "Xeranthia nasce nel 2017 dalle radici vitivinicole della famiglia del fondatore, dedicata al vigneto generazione dopo generazione dalla fine del XIX secolo nella tenuta 'Nuestra Señora de Palomares', situata nel prestigioso Pago de Añina. Il progetto rappresenta la continuità di una tradizione familiare centenaria con una visione contemporanea, puntando su prodotti artigianali di alta qualità che reinterpretano l'eredità del Marco de Jerez.",
+      
+      "philosophy": "Giovane cantina che punta sulla commercializzazione di vini di alta qualità apportando nuove sfumature ai vini del Marco de Jerez. Il progetto include un riconoscimento speciale alle donne della famiglia che hanno contribuito con il loro lavoro alla coltivazione della vite per decenni, onorando così la memoria di generazioni di viticoltrice."
+    },
+    "pt": {
+      "description": "Adega jovem fundada em 2017 pelo enólogo Antonio José Bustillo Pérez, especializada em vermute artesanal de alta qualidade elaborado com vinhos de Jerez como base. Além da sua linha principal de vermutes, produz uma seleção limitada de vinhos de Jerez com Denominação de Origem (Oloroso, Pedro Ximénez, Cream).",
+      
+      "history": "Xeranthia nasce em 2017 a partir das raízes vitivinícolas da família do fundador, dedicada à vinha geração após geração desde finais do século XIX na quinta 'Nuestra Señora de Palomares', localizada no prestigioso Pago de Añina. O projeto representa a continuidade de uma tradição familiar centenária com uma visão contemporânea, apostando em produtos artesanais de alta qualidade que reinterpretam o legado do Marco de Jerez.",
+      
+      "philosophy": "Adega jovem que aposta na comercialização de vinhos de alta qualidade trazendo novos matizes aos vinhos do Marco de Jerez. O projeto inclui um reconhecimento especial às mulheres da família que contribuíram com o seu trabalho para o cultivo da vinha durante décadas, honrando assim a memória de gerações de viticultoras."
+    },
+    "ja": {
+      "description": "2017年にエノロゴ（醸造家）アントニオ・ホセ・ブスティージョ・ペレスによって設立された若いボデガで、シェリーワインをベースとした高品質の職人ベルモットを専門としている。主要なベルモットラインに加えて、原産地呼称付きのシェリーワイン（オロロソ、ペドロ・ヒメネス、クリーム）の限定セレクションを生産している。",
+      
+      "history": "Xeranthiaは、19世紀末から名声あるパゴ・デ・アニーナに位置する「ヌエストラ・セニョーラ・デ・パロマレス」農園で世代から世代へとブドウ畑に捧げられてきた創設者の家族のワイン造りのルーツから2017年に誕生した。このプロジェクトは、マルコ・デ・ヘレスの遺産を再解釈する高品質の職人製品に賭け、現代的なビジョンを持つ百年の家族の伝統の継続性を表している。",
+      
+      "philosophy": "マルコ・デ・ヘレスのワインに新しいニュアンスをもたらし、高品質のワインの商業化に賭ける若いボデガ。このプロジェクトには、何十年もブドウ栽培に貢献してきた家族の女性たちへの特別な認識が含まれており、世代のブドウ栽培者の記憶を称えている。"
+    },
+    "zh": {
+      "description": "2017年由酿酒师安东尼奥·何塞·布斯蒂略·佩雷斯创立的年轻酒庄，专门生产以赫雷斯葡萄酒为基础的高品质手工苦艾酒。除了其主要的苦艾酒系列外，还生产有限的原产地命名赫雷斯葡萄酒（奥洛罗索、佩德罗-希梅内斯、奶油）。",
+      
+      "history": "Xeranthia诞生于2017年，源于创始人家族的酿酒根源，自19世纪末以来，世代相传致力于位于著名的阿尼纳产区的"圣母帕洛马雷斯"庄园的葡萄园。该项目代表着百年家族传统的延续性与现代视野，致力于重新诠释马尔科-德赫雷斯遗产的高品质手工产品。",
+      
+      "philosophy": "年轻的酒庄致力于营销高品质葡萄酒，为马尔科-德赫雷斯的葡萄酒带来新的细微差别。该项目特别认可几十年来为葡萄种植贡献工作的家族女性，从而纪念几代女葡萄种植者的记忆。"
     }
   },
 
@@ -111,13 +162,13 @@
     "toneGuidelines": "Profesional, técnico, orientado a servicio y maridaje. Destacar el carácter artesanal y la historia familiar.",
     "i18nStatus": {
       "es": "completo",
-      "en": "pendiente",
-      "fr": "pendiente",
-      "de": "pendiente",
-      "pt": "pendiente",
-      "it": "pendiente",
-      "zh": "pendiente",
-      "ja": "pendiente"
+      "en": "completo",
+      "fr": "completo",
+      "de": "completo",
+      "pt": "completo",
+      "it": "completo",
+      "zh": "completo",
+      "ja": "completo"
     },
     "keyMessage": "Xeranthia representa la nueva generación de productores del Marco de Jerez: jóvenes, con raíces familiares profundas, que reinterpretan la tradición con productos artesanales de alta calidad."
   },
@@ -135,6 +186,97 @@
       ],
       "forSommeliers": "Xeranthia ofrece una propuesta diferenciada para cartas de vinos y coctelería. Sus vermouths artesanales (Blanco, Rojo, Reserva) son ideales para establecimientos que buscan productos de autor con historia y calidad excepcional. El Vermouth Reserva, envejecido en bota, es especialmente interesante para servicio de sobremesa o como base de cócteles premium. Los vinos de Jerez (Oloroso, PX, Cream) complementan la oferta con opciones de producción limitada.",
       "forChefs": "Los vermouths de Xeranthia abren posibilidades creativas tanto en coctelería como en cocina. El Vermouth Blanco puede utilizarse en preparaciones de mariscos y pescados; el Rojo en salsas para carnes y guisos; el Reserva como ingrediente de postres o en reducciones. Los vinos de Jerez de la casa (especialmente el PX) son excelentes para aplicaciones dulces y como acompañamiento de quesos curados."
+    },
+    "en": {
+      "distinctive": [
+        "New generation winery founded in 2017 with century-old family roots",
+        "Specialization in high-quality artisan vermouth (main product)",
+        "Also produces Sherry wines with DO: Oloroso, Pedro Ximénez, Cream",
+        "Own vineyard of 4 hectares in the prestigious Pago de Añina",
+        "Project with strong component of family memory and recognition of female winegrowers",
+        "Founded by oenologist (Antonio José Bustillo Pérez), guarantee of technical rigor",
+        "Historic 'Nuestra Señora de Palomares' estate with tradition since the late 19th century"
+      ],
+      "forSommeliers": "Xeranthia offers a differentiated proposal for wine lists and cocktail menus. Its artisan vermouths (White, Red, Reserva) are ideal for establishments seeking signature products with history and exceptional quality. The Vermouth Reserva, aged in cask, is especially interesting for after-dinner service or as a base for premium cocktails. The Sherry wines (Oloroso, PX, Cream) complement the offering with limited production options.",
+      "forChefs": "Xeranthia's vermouths open creative possibilities both in cocktails and cuisine. The White Vermouth can be used in seafood and fish preparations; the Red in sauces for meats and stews; the Reserva as a dessert ingredient or in reductions. The house Sherry wines (especially the PX) are excellent for sweet applications and as an accompaniment to aged cheeses."
+    },
+    "fr": {
+      "distinctive": [
+        "Cave de nouvelle génération fondée en 2017 avec des racines familiales centenaires",
+        "Spécialisation dans le vermouth artisanal de haute qualité (produit principal)",
+        "Produit également des vins de Jerez avec DO : Oloroso, Pedro Ximénez, Cream",
+        "Vignoble propre de 4 hectares dans le prestigieux Pago de Añina",
+        "Projet avec forte composante de mémoire familiale et reconnaissance des femmes viticultrice",
+        "Fondée par un œnologue (Antonio José Bustillo Pérez), garantie de rigueur technique",
+        "Domaine historique 'Nuestra Señora de Palomares' avec tradition depuis la fin du XIXe siècle"
+      ],
+      "forSommeliers": "Xeranthia offre une proposition différenciée pour les cartes de vins et de cocktails. Ses vermouths artisanaux (Blanc, Rouge, Reserva) sont idéaux pour les établissements recherchant des produits d'auteur avec histoire et qualité exceptionnelle. Le Vermouth Reserva, vieilli en fût, est particulièrement intéressant pour le service d'après-repas ou comme base de cocktails premium. Les vins de Jerez (Oloroso, PX, Cream) complètent l'offre avec des options de production limitée.",
+      "forChefs": "Les vermouths de Xeranthia ouvrent des possibilités créatives tant en cocktails qu'en cuisine. Le Vermouth Blanc peut être utilisé dans les préparations de fruits de mer et poissons ; le Rouge dans les sauces pour viandes et ragoûts ; le Reserva comme ingrédient de desserts ou dans les réductions. Les vins de Jerez de la maison (surtout le PX) sont excellents pour les applications sucrées et comme accompagnement de fromages affinés."
+    },
+    "de": {
+      "distinctive": [
+        "Weingut der neuen Generation, 2017 gegründet mit jahrhundertealten Familienwurzeln",
+        "Spezialisierung auf hochwertigen handwerklichen Wermut (Hauptprodukt)",
+        "Produziert auch Sherry-Weine mit DO: Oloroso, Pedro Ximénez, Cream",
+        "Eigener Weinberg von 4 Hektar im prestigeträchtigen Pago de Añina",
+        "Projekt mit starker Komponente des Familiengedächtnisses und Anerkennung weiblicher Winzerinnen",
+        "Gegründet von einem Önologen (Antonio José Bustillo Pérez), Garantie für technische Strenge",
+        "Historisches Gut 'Nuestra Señora de Palomares' mit Tradition seit Ende des 19. Jahrhunderts"
+      ],
+      "forSommeliers": "Xeranthia bietet einen differenzierten Vorschlag für Weinkarten und Cocktailmenüs. Seine handwerklichen Wermuts (Weiß, Rot, Reserva) sind ideal für Betriebe, die Signature-Produkte mit Geschichte und außergewöhnlicher Qualität suchen. Der Vermouth Reserva, im Fass gereift, ist besonders interessant für den After-Dinner-Service oder als Basis für Premium-Cocktails. Die Sherry-Weine (Oloroso, PX, Cream) ergänzen das Angebot mit Optionen begrenzter Produktion.",
+      "forChefs": "Die Wermuts von Xeranthia eröffnen kreative Möglichkeiten sowohl in Cocktails als auch in der Küche. Der weiße Wermut kann in Meeresfrüchte- und Fischzubereitungen verwendet werden; der rote in Saucen für Fleisch und Eintöpfe; der Reserva als Dessert-Zutat oder in Reduktionen. Die hauseigenen Sherry-Weine (besonders der PX) sind ausgezeichnet für süße Anwendungen und als Begleitung zu gereiftem Käse."
+    },
+    "it": {
+      "distinctive": [
+        "Cantina di nuova generazione fondata nel 2017 con radici familiari centenarie",
+        "Specializzazione in vermouth artigianale di alta qualità (prodotto principale)",
+        "Produce anche vini di Jerez con DO: Oloroso, Pedro Ximénez, Cream",
+        "Vigneto proprio di 4 ettari nel prestigioso Pago de Añina",
+        "Progetto con forte componente di memoria familiare e riconoscimento delle donne viticoltrice",
+        "Fondata da enologo (Antonio José Bustillo Pérez), garanzia di rigore tecnico",
+        "Tenuta storica 'Nuestra Señora de Palomares' con tradizione dalla fine del XIX secolo"
+      ],
+      "forSommeliers": "Xeranthia offre una proposta differenziata per carte dei vini e cocktail. I suoi vermouth artigianali (Bianco, Rosso, Reserva) sono ideali per locali che cercano prodotti d'autore con storia e qualità eccezionale. Il Vermouth Reserva, invecchiato in botte, è particolarmente interessante per il servizio dopocena o come base per cocktail premium. I vini di Jerez (Oloroso, PX, Cream) completano l'offerta con opzioni di produzione limitata.",
+      "forChefs": "I vermouth di Xeranthia aprono possibilità creative sia in cocktail che in cucina. Il Vermouth Bianco può essere utilizzato in preparazioni di frutti di mare e pesci; il Rosso in salse per carni e stufati; il Reserva come ingrediente di dessert o in riduzioni. I vini di Jerez della casa (specialmente il PX) sono eccellenti per applicazioni dolci e come accompagnamento a formaggi stagionati."
+    },
+    "pt": {
+      "distinctive": [
+        "Adega de nova geração fundada em 2017 com raízes familiares centenárias",
+        "Especialização em vermute artesanal de alta qualidade (produto principal)",
+        "Também produz vinhos de Jerez com DO: Oloroso, Pedro Ximénez, Cream",
+        "Vinha própria de 4 hectares no prestigioso Pago de Añina",
+        "Projeto com forte componente de memória familiar e reconhecimento das mulheres viticultoras",
+        "Fundada por enólogo (Antonio José Bustillo Pérez), garantia de rigor técnico",
+        "Quinta histórica 'Nuestra Señora de Palomares' com tradição desde finais do século XIX"
+      ],
+      "forSommeliers": "Xeranthia oferece uma proposta diferenciada para cartas de vinhos e cocktails. Os seus vermutes artesanais (Branco, Tinto, Reserva) são ideais para estabelecimentos que procuram produtos de autor com história e qualidade excepcional. O Vermute Reserva, envelhecido em bota, é especialmente interessante para serviço de sobremesa ou como base de cocktails premium. Os vinhos de Jerez (Oloroso, PX, Cream) complementam a oferta com opções de produção limitada.",
+      "forChefs": "Os vermutes de Xeranthia abrem possibilidades criativas tanto em coquetelaria como em cozinha. O Vermute Branco pode ser utilizado em preparações de mariscos e peixes; o Tinto em molhos para carnes e guisados; o Reserva como ingrediente de sobremesas ou em reduções. Os vinhos de Jerez da casa (especialmente o PX) são excelentes para aplicações doces e como acompanhamento de queijos curados."
+    },
+    "ja": {
+      "distinctive": [
+        "2017年に設立された新世代のボデガで、百年の家族のルーツを持つ",
+        "高品質の職人ベルモットの専門化（主要製品）",
+        "DO認定のシェリーワインも生産：オロロソ、ペドロ・ヒメネス、クリーム",
+        "名声あるパゴ・デ・アニーナに4ヘクタールの自社ブドウ畑",
+        "家族の記憶と女性ブドウ栽培者の認識の強い要素を持つプロジェクト",
+        "エノロゴ（アントニオ・ホセ・ブスティージョ・ペレス）によって設立、技術的厳格さの保証",
+        "19世紀末からの伝統を持つ歴史的な「ヌエストラ・セニョーラ・デ・パロマレス」農園"
+      ],
+      "forSommeliers": "Xeranthiaは、ワインリストとカクテルメニューのための差別化された提案を提供する。その職人ベルモット（白、赤、レゼルバ）は、歴史と卓越した品質を持つシグネチャー製品を求める施設に理想的。樽で熟成されたベルモット・レゼルバは、食後のサービスやプレミアムカクテルのベースとして特に興味深い。シェリーワイン（オロロソ、PX、クリーム）は、限定生産オプションで提供を補完する。",
+      "forChefs": "Xeranthiaのベルモットは、カクテルと料理の両方で創造的な可能性を開く。白ベルモットは魚介類と魚の調理に使用できる。赤は肉とシチューのソースに。レゼルバはデザートの材料や還元に。ハウスのシェリーワイン（特にPX）は、甘い応用と熟成チーズの伴奏として優れている。"
+    },
+    "zh": {
+      "distinctive": [
+        "2017年创立的新一代酒庄，拥有百年家族根源",
+        "专门生产高品质手工苦艾酒（主要产品）",
+        "也生产DO认证的赫雷斯葡萄酒：奥洛罗索、佩德罗-希梅内斯、奶油",
+        "在著名的阿尼纳产区拥有4公顷的自有葡萄园",
+        "具有强烈家族记忆和对女性葡萄种植者认可成分的项目",
+        "由酿酒师（安东尼奥·何塞·布斯蒂略·佩雷斯）创立，技术严谨的保证",
+        "自19世纪末以来具有传统的历史庄园"圣母帕洛马雷斯""
+      ],
+      "forSommeliers": "Xeranthia为酒单和鸡尾酒菜单提供差异化的建议。其手工苦艾酒（白、红、珍藏）非常适合寻求具有历史和卓越品质的招牌产品的场所。在桶中陈酿的苦艾酒珍藏对于餐后服务或作为高级鸡尾酒的基础特别有趣。赫雷斯葡萄酒（奥洛罗索、PX、奶油）以有限生产选项补充供应。",
+      "forChefs": "Xeranthia的苦艾酒在鸡尾酒和烹饪方面都开辟了创造性的可能性。白苦艾酒可用于海鲜和鱼类准备；红色用于肉类和炖菜的酱汁；珍藏作为甜点成分或还原。酒庄的赫雷斯葡萄酒（特别是PX）非常适合甜味应用和作为陈年奶酪的伴奏。"
     }
   },
 
