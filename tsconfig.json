@@ -13,6 +13,7 @@
   ],
   "exclude": [
     "node_modules",
-    "docs/data/producers"
+    "docs/data/producers",
+    "backend"
   ]
 }

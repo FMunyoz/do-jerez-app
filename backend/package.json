@@ -1,0 +1,36 @@
+{
+  "name": "do-jerez-backend",
+  "version": "1.0.0",
+  "description": "Backend API for DO Jerez App with Claude AI integration and RAG",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "tsx src/test-chat.ts"
+  },
+  "keywords": [
+    "sherry",
+    "jerez",
+    "claude",
+    "rag",
+    "api"
+  ],
+  "author": "DO Jerez Team",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "helmet": "^8.0.0",
+    "express-rate-limit": "^7.5.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

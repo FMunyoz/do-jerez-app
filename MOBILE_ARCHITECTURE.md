@@ -47,7 +47,8 @@
 **Estructura**:
 ```
 RootStack
-├── Catalog (inicial)
+├── Chat (inicial) ← PANTALLA PRINCIPAL
+├── Catalog (secundaria)
 ├── ProductDetail (push)
 └── LanguageSelector (modal-like)
 ```
@@ -71,6 +72,7 @@ RootStack
 
 **Uso actual**:
 - `languageStore`: Maneja el idioma seleccionado
+- `chatStore`: Maneja el historial de conversación con el asistente
 
 **Futuro**:
 - `favoritesStore`: Para productos favoritos
@@ -187,12 +189,12 @@ const styles = StyleSheet.create({
 **Decisión**: Separar lógica de presentación.
 
 **Ejemplos**:
-- **Presentacional**: `ProductCard`, `DisclaimerBox`, `LanguageSelector`
+- **Presentacional**: `ProductCard`, `DisclaimerBox`, `LanguageSelector`, `ChatBubble`, `ChatInput`
   - Solo reciben props
   - No acceden a stores
   - Reutilizables
   
-- **Contenedor**: `CatalogScreen`, `ProductDetailScreen`
+- **Contenedor**: `ChatScreen`, `CatalogScreen`, `ProductDetailScreen`
   - Acceden a stores
   - Manejan lógica de negocio
   - Componen componentes presentacionales
@@ -406,7 +408,8 @@ const searchProducts = (query: string, products: Product[]) => {
 - [ ] Animaciones de transición
 
 ### Fase 3: Funcionalidades Avanzadas
-- [ ] Chat con asistente IA
+- [x] Chat con asistente IA (pantalla principal)
+- [ ] Entrada de voz para el chat
 - [ ] Favoritos
 - [ ] Compartir fichas
 - [ ] Modo oscuro

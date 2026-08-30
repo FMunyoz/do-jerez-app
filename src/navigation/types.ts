@@ -5,6 +5,7 @@
  */
 
 export type RootStackParamList = {
+  Chat: undefined;
   Catalog: undefined;
   ProductDetail: { productId: string };
   LanguageSelector: undefined;

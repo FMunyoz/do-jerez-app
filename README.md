@@ -22,9 +22,54 @@ Este repositorio incluye en `.opencode/agents/` la configuración de los 12 agen
 
 `AGENTS.md` contiene las reglas fijas del proyecto que cualquier agente de IA que trabaje aquí (los nuestros u otros) debe respetar.
 
+## Estructura del proyecto
+
+```
+do-jerez-app/
+├── backend/              # Backend API con Claude AI + RAG
+│   ├── src/             # Código TypeScript
+│   ├── README.md        # Guía completa de instalación
+│   ├── ARCHITECTURE.md  # Arquitectura técnica
+│   ├── MOBILE_INTEGRATION.md  # Guía de integración
+│   └── DEPLOYMENT.md    # Guía de despliegue
+├── src/                 # App móvil React Native
+├── docs/                # Contenido verificado (JSON)
+│   ├── data/           # Productos, bodegas, glosario
+│   └── ia-conversacional/  # System prompt de Claude
+└── .opencode/          # Configuración de agentes
+
+```
+
+## Backend API
+
+El backend proporciona un **asistente conversacional experto en vinos de Jerez** con integración de Claude AI y sistema RAG.
+
+### Quick Start
+
+```bash
+cd backend
+npm install
+cp .env.example .env
+# Editar .env y añadir tu ANTHROPIC_API_KEY
+npm run dev
+```
+
+### Características
+
+- ✅ Endpoint de chat con Claude AI
+- ✅ Sistema RAG sobre contenido verificado
+- ✅ Multiidioma (8 idiomas)
+- ✅ API key segura (solo en backend)
+- ✅ Rate limiting y CORS
+- ✅ Listo para producción
+
+**Documentación completa**: [`backend/README.md`](./backend/README.md)
+
 ## Estado del proyecto
 
 **Fase 0 completada (2026-08-28):** Taxonomía de contenido definida por el agente `conocimiento-do-jerez`.
+
+**Backend completado (2026-08-30):** API con Claude AI + RAG lista para integración.
 
 ### Alcance de contenido definido
 
@@ -40,6 +85,15 @@ Este repositorio incluye en `.opencode/agents/` la configuración de los 12 agen
 - [`docs/schemas/`](./docs/schemas/) — JSON Schemas de fichas de producto y bodega
 - [`docs/data/producers-mapping.json`](./docs/data/producers-mapping.json) — Mapeo bodegas → productos
 
+### Documentación del backend
+
+- [`backend/README.md`](./backend/README.md) — Instalación y uso
+- [`backend/ARCHITECTURE.md`](./backend/ARCHITECTURE.md) — Arquitectura técnica
+- [`backend/MOBILE_INTEGRATION.md`](./backend/MOBILE_INTEGRATION.md) — Integración con React Native
+- [`backend/API_EXAMPLES.md`](./backend/API_EXAMPLES.md) — Ejemplos de API
+- [`backend/DEPLOYMENT.md`](./backend/DEPLOYMENT.md) — Despliegue a producción
+- [`backend/SUMMARY.md`](./backend/SUMMARY.md) — Resumen ejecutivo
+
 ### Siguiente paso
 
-Fase 1: El agente `verificacion-fuentes` debe contrastar los datos marcados como `[VERIFICAR]` contra fuentes oficiales (Consejo Regulador, webs de bodegas).
+Fase 1: Integrar el backend con la app móvil React Native (ver `backend/MOBILE_INTEGRATION.md`).
