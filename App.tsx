@@ -1,20 +1,16 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+/**
+ * App DO Jerez - Aplicación móvil experta en productos de la DO Jerez-Xérès-Sherry
+ * 
+ * Stack: React Native + Expo + TypeScript
+ * Navegación: React Navigation
+ * Estado: Zustand
+ * 
+ * Desarrollado para sommeliers y chefs profesionales.
+ */
+
+import React from 'react';
+import { RootNavigator } from './src/navigation/RootNavigator';
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
+  return <RootNavigator />;
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
