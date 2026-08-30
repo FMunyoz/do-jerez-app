@@ -1,0 +1,227 @@
+{
+  "glossary": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-29",
+    "category": "herramientas",
+    "terms": [
+      {
+        "id": "venencia",
+        "category": "herramientas",
+        "i18n": {
+          "es": {
+            "term": "Venencia",
+            "definition": "Instrumento tradicional para extraer muestras de vino de las botas sin perturbar el velo de flor. Consiste en un cilindro metálico o de bambú acoplado a un mango largo y flexible de ballena o varilla. El venenciador introduce la venencia por la boca de la bota, atravesando el velo de flor, y extrae el vino con un movimiento preciso para servirlo en catavinos desde altura.",
+            "etymology": "Del latín 'avenentia' (conveniencia), posiblemente por la comodidad que aporta para extraer muestras sin abrir la bota.",
+            "relatedTerms": ["bota", "catavino", "jarra", "velo-de-flor"],
+            "usage": "El venenciador profesional vierte el vino desde altura considerable (hasta un metro) para oxigenarlo ligeramente y realzar sus aromas."
+          },
+          "en": {
+            "term": "Venencia",
+            "definition": "Traditional instrument for drawing wine samples from casks without disturbing the flor veil. Consists of a metal or bamboo cylinder attached to a long, flexible whalebone or rod handle. The venenciador inserts the venencia through the cask bung, passing through the flor, and extracts wine with a precise movement to pour into catavinos from height.",
+            "relatedTerms": ["bota", "catavino", "jarra", "velo-de-flor"],
+            "usage": "The professional venenciador pours wine from considerable height (up to one metre) to lightly oxygenate it and enhance its aromas."
+          },
+          "fr": {
+            "term": "Venencia",
+            "definition": "Instrument traditionnel pour prélever des échantillons de vin des fûts sans perturber le voile de fleur. Composé d'un cylindre métallique ou en bambou fixé à un long manche flexible en fanon de baleine ou en tige. Le venenciador introduit la venencia par la bonde du fût, traversant le voile, et extrait le vin d'un mouvement précis pour le verser dans les catavinos depuis une certaine hauteur.",
+            "relatedTerms": ["bota", "catavino", "jarra", "velo-de-flor"],
+            "usage": "Le venenciador professionnel verse le vin depuis une hauteur considérable (jusqu'à un mètre) pour l'oxygéner légèrement et rehausser ses arômes."
+          },
+          "de": {
+            "term": "Venencia",
+            "definition": "Traditionelles Instrument zur Entnahme von Weinproben aus Fässern, ohne den Florhefe-Schleier zu stören. Besteht aus einem Metall- oder Bambuszylinder, der an einem langen, flexiblen Fischbein- oder Stabgriff befestigt ist. Der Venenciador führt die Venencia durch das Spundloch ein, durchdringt den Flor und entnimmt den Wein mit einer präzisen Bewegung, um ihn aus der Höhe in Catavinos zu gießen.",
+            "relatedTerms": ["bota", "catavino", "jarra", "velo-de-flor"],
+            "usage": "Der professionelle Venenciador gießt den Wein aus beträchtlicher Höhe (bis zu einem Meter), um ihn leicht zu belüften und seine Aromen zu verstärken."
+          },
+          "pt": {
+            "term": "Venencia",
+            "definition": "Instrumento tradicional para extrair amostras de vinho das pipas sem perturbar o véu de flor. Consiste num cilindro metálico ou de bambu acoplado a um cabo longo e flexível de barbatana de baleia ou vareta. O venenciador introduz a venencia pela boca da pipa, atravessando o véu de flor, e extrai o vinho com um movimento preciso para servir em catavinos desde altura.",
+            "relatedTerms": ["bota", "catavino", "jarra", "velo-de-flor"],
+            "usage": "O venenciador profissional verte o vinho desde altura considerável (até um metro) para oxigená-lo ligeiramente e realçar os seus aromas."
+          },
+          "it": {
+            "term": "Venencia",
+            "definition": "Strumento tradizionale per prelevare campioni di vino dalle botti senza disturbare il velo di flor. Consiste in un cilindro metallico o di bambù fissato a un lungo manico flessibile di osso di balena o bacchetta. Il venenciador inserisce la venencia attraverso il cocchiume della botte, attraversando il velo, ed estrae il vino con un movimento preciso per versarlo nei catavinos dall'alto.",
+            "relatedTerms": ["bota", "catavino", "jarra", "velo-de-flor"],
+            "usage": "Il venenciador professionista versa il vino da un'altezza considerevole (fino a un metro) per ossigenarlo leggermente ed esaltarne gli aromi."
+          },
+          "zh": {
+            "term": "维南西亚",
+            "definition": "用于从橡木桶中提取葡萄酒样品而不扰动酒花膜的传统工具。由金属或竹制圆筒连接长而柔韧的鲸骨或杆状手柄组成。维南西亚多尔将维南西亚从桶口插入，穿过酒花膜，以精准的动作提取葡萄酒，从高处倒入品酒杯中。",
+            "relatedTerms": ["bota", "catavino", "jarra", "velo-de-flor"],
+            "usage": "专业的维南西亚多尔从相当高的位置（最高一米）倒酒，使其轻微氧化并增强香气。"
+          },
+          "ja": {
+            "term": "ベネンシア",
+            "definition": "フロール膜を乱さずに樽からワインサンプルを採取するための伝統的な器具。金属または竹製の円筒に、長く柔軟な鯨骨または棒状のハンドルが取り付けられている。ベネンシアドールはベネンシアを樽の口から挿入し、フロールを通過させ、正確な動きでワインを抽出し、高い位置からカタビノに注ぐ。",
+            "relatedTerms": ["bota", "catavino", "jarra", "velo-de-flor"],
+            "usage": "プロのベネンシアドールは、ワインを軽く酸化させて香りを引き立てるため、かなりの高さ（最大1メートル）から注ぐ。"
+          }
+        }
+      },
+      {
+        "id": "bota",
+        "category": "herramientas",
+        "i18n": {
+          "es": {
+            "term": "Bota",
+            "definition": "Barrica de roble americano con capacidad de 600 litros [VERIFICAR] utilizada para la crianza de los vinos de Jerez en el sistema de criaderas y soleras. Se llena solo hasta cinco sextas partes de su capacidad para dejar espacio al velo de flor en la crianza biológica o permitir la oxigenación controlada en la crianza oxidativa. Las duelas se ensamblan con aros de hierro y la madera se tuesta para aportar compuestos aromáticos al vino.",
+            "etymology": "Del latín 'buttis' (tonel, recipiente).",
+            "relatedTerms": ["solera", "criaderas", "venencia"],
+            "notes": "Las botas se reutilizan durante décadas, enriqueciéndose con cada ciclo de crianza. Una bota bien mantenida puede estar en uso más de 100 años. [VERIFICAR]"
+          },
+          "en": {
+            "term": "Butt",
+            "definition": "American oak cask with a capacity of 600 litres [VERIFICAR] used for ageing Sherry wines in the criaderas and solera system. Filled only to five-sixths of capacity to leave room for the flor veil in biological ageing or allow controlled oxygenation in oxidative ageing. The staves are assembled with iron hoops and the wood is toasted to impart aromatic compounds to the wine.",
+            "relatedTerms": ["solera", "criaderas", "venencia"],
+            "notes": "Butts are reused for decades, becoming enriched with each ageing cycle. A well-maintained butt can remain in use for over 100 years. [VERIFICAR]"
+          },
+          "fr": {
+            "term": "Bota",
+            "definition": "Barrique de chêne américain d'une capacité de 600 litres [VERIFICAR] utilisée pour l'élevage des vins de Xérès dans le système de criaderas et solera. Remplie seulement aux cinq sixièmes de sa capacité pour laisser de l'espace au voile de fleur lors de l'élevage biologique ou permettre une oxygénation contrôlée lors de l'élevage oxydatif. Les douelles sont assemblées avec des cercles de fer et le bois est toasté pour apporter des composés aromatiques au vin.",
+            "relatedTerms": ["solera", "criaderas", "venencia"],
+            "notes": "Les botas sont réutilisées pendant des décennies, s'enrichissant à chaque cycle d'élevage. Une bota bien entretenue peut rester en service plus de 100 ans. [VERIFICAR]"
+          },
+          "de": {
+            "term": "Bota",
+            "definition": "Fass aus amerikanischer Eiche mit einem Fassungsvermögen von 600 Litern [VERIFICAR], das für die Reifung von Sherry-Weinen im Criaderas-und-Solera-System verwendet wird. Wird nur zu fünf Sechsteln gefüllt, um Platz für den Florhefe-Schleier bei der biologischen Reifung zu lassen oder eine kontrollierte Sauerstoffzufuhr bei der oxidativen Reifung zu ermöglichen. Die Dauben werden mit Eisenreifen zusammengefügt und das Holz wird getoastet, um dem Wein aromatische Verbindungen zu verleihen.",
+            "relatedTerms": ["solera", "criaderas", "venencia"],
+            "notes": "Botas werden jahrzehntelang wiederverwendet und reichern sich mit jedem Reifezyklus an. Ein gut gepflegtes Fass kann über 100 Jahre in Gebrauch bleiben. [VERIFICAR]"
+          },
+          "pt": {
+            "term": "Bota",
+            "definition": "Barrica de carvalho americano com capacidade de 600 litros [VERIFICAR] utilizada para a criação dos vinhos de Jerez no sistema de criaderas e solera. Enche-se apenas até cinco sextos da sua capacidade para deixar espaço ao véu de flor na criação biológica ou permitir a oxigenação controlada na criação oxidativa. As aduelas são montadas com arcos de ferro e a madeira é tostada para conferir compostos aromáticos ao vinho.",
+            "relatedTerms": ["solera", "criaderas", "venencia"],
+            "notes": "As botas são reutilizadas durante décadas, enriquecendo-se a cada ciclo de criação. Uma bota bem mantida pode permanecer em uso por mais de 100 anos. [VERIFICAR]"
+          },
+          "it": {
+            "term": "Bota",
+            "definition": "Botte di rovere americano con capacità di 600 litri [VERIFICAR] utilizzata per l'invecchiamento dei vini di Jerez nel sistema di criaderas e solera. Viene riempita solo fino a cinque sesti della sua capacità per lasciare spazio al velo di flor nell'invecchiamento biologico o permettere un'ossigenazione controllata nell'invecchiamento ossidativo. Le doghe sono assemblate con cerchi di ferro e il legno viene tostato per conferire composti aromatici al vino.",
+            "relatedTerms": ["solera", "criaderas", "venencia"],
+            "notes": "Le botte vengono riutilizzate per decenni, arricchendosi ad ogni ciclo di invecchiamento. Una bota ben mantenuta può rimanere in uso per oltre 100 anni. [VERIFICAR]"
+          },
+          "zh": {
+            "term": "博塔",
+            "definition": "容量为600升[VERIFICAR]的美国橡木桶，用于在克里亚德拉斯和索雷拉系统中陈酿雪利酒。仅装至容量的六分之五，以便在生物陈酿中为酒花膜留出空间，或在氧化陈酿中实现受控氧化。桶板用铁箍组装，木材经过烘烤以赋予葡萄酒芳香化合物。",
+            "relatedTerms": ["solera", "criaderas", "venencia"],
+            "notes": "博塔可重复使用数十年，每个陈酿周期都会使其更加丰富。保养良好的博塔可使用超过100年。[VERIFICAR]"
+          },
+          "ja": {
+            "term": "ボタ",
+            "definition": "クリアデラス・イ・ソレラシステムでシェリーワインの熟成に使用される、容量600リットル[VERIFICAR]のアメリカンオーク樽。生物学的熟成でフロール膜のスペースを確保するため、または酸化的熟成で制御された酸化を可能にするため、容量の6分の5までしか充填しない。樽板は鉄の輪で組み立てられ、木材はトーストされてワインに芳香化合物を与える。",
+            "relatedTerms": ["solera", "criaderas", "venencia"],
+            "notes": "ボタは数十年にわたって再利用され、熟成サイクルごとに豊かになる。適切に管理されたボタは100年以上使用できる。[VERIFICAR]"
+          }
+        }
+      },
+      {
+        "id": "catavino",
+        "category": "herramientas",
+        "i18n": {
+          "es": {
+            "term": "Catavino",
+            "definition": "Copa tradicional para la cata de vinos de Jerez, de forma tulipán con boca estrecha que concentra los aromas. Fabricada en cristal fino y transparente para apreciar el color del vino. Su capacidad reducida (aproximadamente 120-150 ml) [VERIFICAR] permite servir pequeñas cantidades y renovar frecuentemente el vino para mantenerlo fresco. El tallo corto facilita sujetar la copa sin calentar el vino.",
+            "relatedTerms": ["venencia", "jarra"],
+            "usage": "En cata profesional, se llena solo hasta un tercio de su capacidad para permitir agitar el vino y liberar aromas. Temperatura de servicio: Fino y Manzanilla 6-8°C; Amontillado y Palo Cortado 12-14°C; Oloroso 14-16°C. [VERIFICAR]"
+          },
+          "en": {
+            "term": "Catavino",
+            "definition": "Traditional tasting glass for Sherry wines, tulip-shaped with a narrow rim that concentrates aromas. Made of fine, transparent crystal to appreciate the wine's colour. Its reduced capacity (approximately 120-150 ml) [VERIFICAR] allows serving small quantities and frequently refreshing the wine to keep it fresh. The short stem makes it easy to hold the glass without warming the wine.",
+            "relatedTerms": ["venencia", "jarra"],
+            "usage": "In professional tasting, filled only to one third of capacity to allow swirling and releasing aromas. Serving temperature: Fino and Manzanilla 6-8°C; Amontillado and Palo Cortado 12-14°C; Oloroso 14-16°C. [VERIFICAR]"
+          },
+          "fr": {
+            "term": "Catavino",
+            "definition": "Verre traditionnel pour la dégustation des vins de Xérès, en forme de tulipe avec un bord étroit qui concentre les arômes. Fabriqué en cristal fin et transparent pour apprécier la couleur du vin. Sa capacité réduite (environ 120-150 ml) [VERIFICAR] permet de servir de petites quantités et de renouveler fréquemment le vin pour le maintenir frais. Le pied court facilite la prise en main sans réchauffer le vin.",
+            "relatedTerms": ["venencia", "jarra"],
+            "usage": "En dégustation professionnelle, rempli seulement au tiers de sa capacité pour permettre de faire tourner le vin et libérer les arômes. Température de service : Fino et Manzanilla 6-8°C ; Amontillado et Palo Cortado 12-14°C ; Oloroso 14-16°C. [VERIFICAR]"
+          },
+          "de": {
+            "term": "Catavino",
+            "definition": "Traditionelles Verkostungsglas für Sherry-Weine, tulpenförmig mit schmalem Rand, der die Aromen konzentriert. Aus feinem, transparentem Kristall gefertigt, um die Farbe des Weins zu würdigen. Das geringe Fassungsvermögen (ca. 120-150 ml) [VERIFICAR] ermöglicht das Servieren kleiner Mengen und häufiges Erneuern des Weins, um ihn frisch zu halten. Der kurze Stiel erleichtert das Halten des Glases, ohne den Wein zu erwärmen.",
+            "relatedTerms": ["venencia", "jarra"],
+            "usage": "Bei professionellen Verkostungen nur zu einem Drittel gefüllt, um das Schwenken und Freisetzen von Aromen zu ermöglichen. Serviertemperatur: Fino und Manzanilla 6-8°C; Amontillado und Palo Cortado 12-14°C; Oloroso 14-16°C. [VERIFICAR]"
+          },
+          "pt": {
+            "term": "Catavino",
+            "definition": "Copo tradicional para a prova de vinhos de Jerez, em forma de tulipa com boca estreita que concentra os aromas. Fabricado em cristal fino e transparente para apreciar a cor do vinho. A sua capacidade reduzida (aproximadamente 120-150 ml) [VERIFICAR] permite servir pequenas quantidades e renovar frequentemente o vinho para o manter fresco. O pé curto facilita segurar o copo sem aquecer o vinho.",
+            "relatedTerms": ["venencia", "jarra"],
+            "usage": "Em prova profissional, enche-se apenas até um terço da capacidade para permitir agitar o vinho e libertar aromas. Temperatura de serviço: Fino e Manzanilla 6-8°C; Amontillado e Palo Cortado 12-14°C; Oloroso 14-16°C. [VERIFICAR]"
+          },
+          "it": {
+            "term": "Catavino",
+            "definition": "Bicchiere tradizionale per la degustazione dei vini di Jerez, a forma di tulipano con bordo stretto che concentra gli aromi. Realizzato in cristallo fine e trasparente per apprezzare il colore del vino. La sua capacità ridotta (circa 120-150 ml) [VERIFICAR] permette di servire piccole quantità e rinnovare frequentemente il vino per mantenerlo fresco. Lo stelo corto facilita l'impugnatura senza riscaldare il vino.",
+            "relatedTerms": ["venencia", "jarra"],
+            "usage": "Nella degustazione professionale, riempito solo fino a un terzo della capacità per permettere di far roteare il vino e liberare gli aromi. Temperatura di servizio: Fino e Manzanilla 6-8°C; Amontillado e Palo Cortado 12-14°C; Oloroso 14-16°C. [VERIFICAR]"
+          },
+          "zh": {
+            "term": "卡塔维诺",
+            "definition": "品鉴雪利酒的传统酒杯，郁金香形状，窄口设计可聚集香气。由精细透明的水晶制成，便于欣赏葡萄酒的颜色。其较小的容量（约120-150毫升）[VERIFICAR]便于倒入少量葡萄酒并频繁更换以保持新鲜。短杯柄便于握持而不会使葡萄酒升温。",
+            "relatedTerms": ["venencia", "jarra"],
+            "usage": "专业品鉴时仅倒至三分之一容量，以便摇晃释放香气。侍酒温度：菲诺和曼萨尼亚6-8°C；阿蒙蒂亚多和帕洛科塔多12-14°C；奥罗索14-16°C。[VERIFICAR]"
+          },
+          "ja": {
+            "term": "カタビノ",
+            "definition": "シェリーワインのテイスティング用伝統的グラス。チューリップ型で、狭い縁がアロマを集中させる。ワインの色を鑑賞するため、繊細で透明なクリスタル製。小さな容量（約120-150ml）[VERIFICAR]により、少量を注ぎ、頻繁に新しいワインに替えて新鮮さを保つことができる。短いステムにより、ワインを温めずにグラスを持ちやすい。",
+            "relatedTerms": ["venencia", "jarra"],
+            "usage": "プロのテイスティングでは、ワインを回してアロマを解放できるよう、容量の3分の1までしか注がない。提供温度：フィノとマンサニーリャ6-8°C、アモンティリャードとパロ・コルタド12-14°C、オロロソ14-16°C。[VERIFICAR]"
+          }
+        }
+      },
+      {
+        "id": "jarra",
+        "category": "herramientas",
+        "i18n": {
+          "es": {
+            "term": "Jarra",
+            "definition": "Recipiente de cerámica vidriada o cristal utilizado para recibir el vino vertido desde la venencia antes de servirlo en los catavinos. Permite decantar brevemente el vino y facilita el servicio a múltiples comensales. En las bodegas del Marco de Jerez, la jarra tradicional suele ser de cerámica blanca con decoraciones azules típicas de la zona.",
+            "relatedTerms": ["venencia", "catavino", "bota"],
+            "usage": "El venenciador vierte el vino desde altura en la jarra, que actúa como recipiente intermedio antes de servir en copas individuales. Esto permite una ligera aireación adicional."
+          },
+          "en": {
+            "term": "Jarra",
+            "definition": "Glazed ceramic or crystal pitcher used to receive wine poured from the venencia before serving into catavinos. Allows brief decanting of the wine and facilitates service to multiple guests. In the Marco de Jerez bodegas, the traditional jarra is usually white ceramic with blue decorations typical of the region.",
+            "relatedTerms": ["venencia", "catavino", "bota"],
+            "usage": "The venenciador pours wine from height into the jarra, which acts as an intermediate vessel before serving into individual glasses. This allows slight additional aeration."
+          },
+          "fr": {
+            "term": "Jarra",
+            "definition": "Pichet en céramique émaillée ou en cristal utilisé pour recevoir le vin versé depuis la venencia avant de le servir dans les catavinos. Permet une brève décantation du vin et facilite le service à plusieurs convives. Dans les bodegas du Marco de Jerez, la jarra traditionnelle est généralement en céramique blanche avec des décorations bleues typiques de la région.",
+            "relatedTerms": ["venencia", "catavino", "bota"],
+            "usage": "Le venenciador verse le vin depuis une certaine hauteur dans la jarra, qui sert de récipient intermédiaire avant de servir dans les verres individuels. Cela permet une légère aération supplémentaire."
+          },
+          "de": {
+            "term": "Jarra",
+            "definition": "Glasierter Keramik- oder Kristallkrug, der verwendet wird, um den aus der Venencia gegossenen Wein aufzufangen, bevor er in Catavinos serviert wird. Ermöglicht ein kurzes Dekantieren des Weins und erleichtert das Servieren für mehrere Gäste. In den Bodegas des Marco de Jerez ist die traditionelle Jarra meist aus weißer Keramik mit für die Region typischen blauen Verzierungen.",
+            "relatedTerms": ["venencia", "catavino", "bota"],
+            "usage": "Der Venenciador gießt den Wein aus der Höhe in die Jarra, die als Zwischengefäß vor dem Servieren in einzelne Gläser dient. Dies ermöglicht eine leichte zusätzliche Belüftung."
+          },
+          "pt": {
+            "term": "Jarra",
+            "definition": "Recipiente de cerâmica vidrada ou cristal utilizado para receber o vinho vertido da venencia antes de servir nos catavinos. Permite decantar brevemente o vinho e facilita o serviço a múltiplos convivas. Nas adegas do Marco de Jerez, a jarra tradicional costuma ser de cerâmica branca com decorações azuis típicas da região.",
+            "relatedTerms": ["venencia", "catavino", "bota"],
+            "usage": "O venenciador verte o vinho desde altura na jarra, que atua como recipiente intermédio antes de servir em copos individuais. Isto permite uma ligeira arejamento adicional."
+          },
+          "it": {
+            "term": "Jarra",
+            "definition": "Brocca in ceramica smaltata o cristallo utilizzata per ricevere il vino versato dalla venencia prima di servirlo nei catavinos. Permette una breve decantazione del vino e facilita il servizio a più ospiti. Nelle bodegas del Marco de Jerez, la jarra tradizionale è solitamente in ceramica bianca con decorazioni blu tipiche della zona.",
+            "relatedTerms": ["venencia", "catavino", "bota"],
+            "usage": "Il venenciador versa il vino dall'alto nella jarra, che funge da recipiente intermedio prima di servire nei bicchieri individuali. Questo permette una leggera aerazione aggiuntiva."
+          },
+          "zh": {
+            "term": "哈拉",
+            "definition": "釉面陶瓷或水晶壶，用于接收从维南西亚倒出的葡萄酒，然后再倒入卡塔维诺中。可以短暂醒酒，便于为多位客人服务。在赫雷斯马可产区的酒窖中，传统的哈拉通常是白色陶瓷，带有该地区典型的蓝色装饰。",
+            "relatedTerms": ["venencia", "catavino", "bota"],
+            "usage": "维南西亚多尔从高处将葡萄酒倒入哈拉中，哈拉作为中间容器，然后再倒入各个酒杯。这可以使葡萄酒稍微透气。"
+          },
+          "ja": {
+            "term": "ハラ",
+            "definition": "ベネンシアから注がれたワインをカタビノに注ぐ前に受けるための、釉薬をかけた陶器またはクリスタル製のピッチャー。ワインを短時間デキャンタージュし、複数のゲストへのサービスを容易にする。マルコ・デ・ヘレスのボデガでは、伝統的なハラは通常、この地域特有の青い装飾が施された白い陶器製である。",
+            "relatedTerms": ["venencia", "catavino", "bota"],
+            "usage": "ベネンシアドールは高い位置からハラにワインを注ぎ、ハラは個々のグラスに注ぐ前の中間容器として機能する。これにより、わずかに追加の通気が可能になる。"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "glossary": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-29",
+    "category": "geografia",
+    "terms": [
+      {
+        "id": "marco-de-jerez",
+        "category": "geografia",
+        "i18n": {
+          "es": {
+            "term": "Marco de Jerez",
+            "definition": "Zona geográfica delimitada donde se producen los vinos amparados por las Denominaciones de Origen 'Jerez-Xérès-Sherry' y 'Manzanilla-Sanlúcar de Barrameda'. Comprende municipios de las provincias de Cádiz y Sevilla, con tres núcleos principales de crianza: Jerez de la Frontera, El Puerto de Santa María y Sanlúcar de Barrameda. El clima atlántico, los suelos de albariza y la tradición bodeguera centenaria definen este terroir único.",
+            "etymology": "El término 'marco' proviene del concepto de demarcación o delimitación territorial.",
+            "relatedTerms": ["albariza", "levante", "poniente"],
+            "notes": "La superficie total del Marco de Jerez y los municipios exactos que lo componen están definidos por el Consejo Regulador. [VERIFICAR]"
+          },
+          "en": {
+            "term": "Sherry Triangle",
+            "definition": "The delimited geographical zone where wines protected by the 'Jerez-Xérès-Sherry' and 'Manzanilla-Sanlúcar de Barrameda' Denominations of Origin are produced. It comprises municipalities in the provinces of Cádiz and Seville, with three main ageing centres: Jerez de la Frontera, El Puerto de Santa María, and Sanlúcar de Barrameda. The Atlantic climate, albariza soils, and centuries-old winemaking tradition define this unique terroir.",
+            "relatedTerms": ["albariza", "levante", "poniente"],
+            "notes": "The total area of the Marco de Jerez and the exact municipalities it comprises are defined by the Consejo Regulador. [VERIFICAR]"
+          },
+          "fr": {
+            "term": "Marco de Jerez",
+            "definition": "Zone géographique délimitée où sont produits les vins protégés par les Appellations d'Origine 'Jerez-Xérès-Sherry' et 'Manzanilla-Sanlúcar de Barrameda'. Elle comprend des communes des provinces de Cadix et Séville, avec trois centres principaux d'élevage : Jerez de la Frontera, El Puerto de Santa María et Sanlúcar de Barrameda. Le climat atlantique, les sols d'albariza et la tradition viticole centenaire définissent ce terroir unique.",
+            "relatedTerms": ["albariza", "levante", "poniente"]
+          },
+          "de": {
+            "term": "Marco de Jerez",
+            "definition": "Das abgegrenzte geografische Gebiet, in dem die durch die Herkunftsbezeichnungen 'Jerez-Xérès-Sherry' und 'Manzanilla-Sanlúcar de Barrameda' geschützten Weine erzeugt werden. Es umfasst Gemeinden in den Provinzen Cádiz und Sevilla mit drei Hauptreifungszentren: Jerez de la Frontera, El Puerto de Santa María und Sanlúcar de Barrameda. Das atlantische Klima, die Albariza-Böden und die jahrhundertealte Weinbautradition prägen dieses einzigartige Terroir.",
+            "relatedTerms": ["albariza", "levante", "poniente"]
+          },
+          "pt": {
+            "term": "Marco de Jerez",
+            "definition": "Zona geográfica delimitada onde se produzem os vinhos protegidos pelas Denominações de Origem 'Jerez-Xérès-Sherry' e 'Manzanilla-Sanlúcar de Barrameda'. Compreende municípios das províncias de Cádiz e Sevilha, com três núcleos principais de criação: Jerez de la Frontera, El Puerto de Santa María e Sanlúcar de Barrameda. O clima atlântico, os solos de albariza e a tradição vinícola centenária definem este terroir único.",
+            "relatedTerms": ["albariza", "levante", "poniente"]
+          },
+          "it": {
+            "term": "Marco de Jerez",
+            "definition": "Zona geografica delimitata dove si producono i vini protetti dalle Denominazioni di Origine 'Jerez-Xérès-Sherry' e 'Manzanilla-Sanlúcar de Barrameda'. Comprende comuni delle province di Cadice e Siviglia, con tre centri principali di invecchiamento: Jerez de la Frontera, El Puerto de Santa María e Sanlúcar de Barrameda. Il clima atlantico, i suoli di albariza e la tradizione enologica centenaria definiscono questo terroir unico.",
+            "relatedTerms": ["albariza", "levante", "poniente"]
+          },
+          "zh": {
+            "term": "赫雷斯产区",
+            "definition": "生产受'赫雷斯-谢里-雪利'和'曼萨尼亚-桑卢卡尔德巴拉梅达'原产地命名保护的葡萄酒的划定地理区域。该区域包括加的斯省和塞维利亚省的多个市镇，有三个主要的陈酿中心：赫雷斯德拉弗龙特拉、圣玛丽亚港和桑卢卡尔德巴拉梅达。大西洋气候、阿尔巴利萨土壤和百年酿酒传统共同定义了这一独特的风土。",
+            "relatedTerms": ["albariza", "levante", "poniente"]
+          },
+          "ja": {
+            "term": "マルコ・デ・ヘレス",
+            "definition": "「ヘレス・シェレス・シェリー」および「マンサニーリャ・サンルーカル・デ・バラメダ」原産地呼称で保護されたワインが生産される画定された地理的地域。カディス県とセビリア県の自治体を含み、3つの主要な熟成拠点がある：ヘレス・デ・ラ・フロンテーラ、エル・プエルト・デ・サンタ・マリア、サンルーカル・デ・バラメダ。大西洋性気候、アルバリサ土壌、そして数世紀にわたるワイン造りの伝統がこのユニークなテロワールを形成している。",
+            "relatedTerms": ["albariza", "levante", "poniente"]
+          }
+        }
+      },
+      {
+        "id": "albariza",
+        "category": "geografia",
+        "i18n": {
+          "es": {
+            "term": "Albariza",
+            "definition": "Suelo blanco calcáreo característico del Marco de Jerez, compuesto principalmente por carbonato cálcico, arcilla y sílice de origen marino (diatomeas). Su color blanco refleja la luz solar, reduciendo el estrés térmico de la vid. Posee una extraordinaria capacidad de retención hídrica: absorbe las lluvias invernales y forma una costra superficial en verano que minimiza la evaporación, liberando humedad gradualmente a las raíces durante la sequía estival.",
+            "etymology": "Del latín 'albus' (blanco), por su característico color blanquecino.",
+            "relatedTerms": ["marco-de-jerez", "asoleo"],
+            "notes": "La albariza puede contener hasta un 40% de carbonato cálcico. [VERIFICAR]"
+          },
+          "en": {
+            "term": "Albariza",
+            "definition": "The characteristic white chalky soil of the Marco de Jerez, composed mainly of calcium carbonate, clay, and silica of marine origin (diatoms). Its white colour reflects sunlight, reducing heat stress on the vines. It has an extraordinary water retention capacity: it absorbs winter rains and forms a surface crust in summer that minimises evaporation, gradually releasing moisture to the roots during the summer drought.",
+            "relatedTerms": ["marco-de-jerez", "asoleo"],
+            "notes": "Albariza can contain up to 40% calcium carbonate. [VERIFICAR]"
+          },
+          "fr": {
+            "term": "Albariza",
+            "definition": "Sol blanc calcaire caractéristique du Marco de Jerez, composé principalement de carbonate de calcium, d'argile et de silice d'origine marine (diatomées). Sa couleur blanche réfléchit la lumière du soleil, réduisant le stress thermique de la vigne. Il possède une capacité de rétention d'eau extraordinaire : il absorbe les pluies hivernales et forme une croûte superficielle en été qui minimise l'évaporation, libérant progressivement l'humidité aux racines pendant la sécheresse estivale.",
+            "relatedTerms": ["marco-de-jerez", "asoleo"]
+          },
+          "de": {
+            "term": "Albariza",
+            "definition": "Der charakteristische weiße Kalkboden des Marco de Jerez, hauptsächlich bestehend aus Kalziumkarbonat, Ton und Kieselsäure marinen Ursprungs (Kieselalgen). Seine weiße Farbe reflektiert das Sonnenlicht und reduziert den Hitzestress der Reben. Er besitzt eine außergewöhnliche Wasserspeicherkapazität: Er absorbiert die Winterregen und bildet im Sommer eine Oberflächenkruste, die die Verdunstung minimiert und während der Sommertrockenheit allmählich Feuchtigkeit an die Wurzeln abgibt.",
+            "relatedTerms": ["marco-de-jerez", "asoleo"]
+          },
+          "pt": {
+            "term": "Albariza",
+            "definition": "Solo branco calcário característico do Marco de Jerez, composto principalmente por carbonato de cálcio, argila e sílica de origem marinha (diatomáceas). A sua cor branca reflete a luz solar, reduzindo o stress térmico da videira. Possui uma extraordinária capacidade de retenção hídrica: absorve as chuvas de inverno e forma uma crosta superficial no verão que minimiza a evaporação, libertando humidade gradualmente às raízes durante a seca estival.",
+            "relatedTerms": ["marco-de-jerez", "asoleo"]
+          },
+          "it": {
+            "term": "Albariza",
+            "definition": "Suolo bianco calcareo caratteristico del Marco de Jerez, composto principalmente da carbonato di calcio, argilla e silice di origine marina (diatomee). Il suo colore bianco riflette la luce solare, riducendo lo stress termico della vite. Possiede una straordinaria capacità di ritenzione idrica: assorbe le piogge invernali e forma una crosta superficiale in estate che minimizza l'evaporazione, rilasciando gradualmente umidità alle radici durante la siccità estiva.",
+            "relatedTerms": ["marco-de-jerez", "asoleo"]
+          },
+          "zh": {
+            "term": "阿尔巴利萨",
+            "definition": "赫雷斯产区特有的白色石灰质土壤，主要由碳酸钙、粘土和海洋来源的二氧化硅（硅藻）组成。其白色能反射阳光，减少葡萄藤的热应激。具有非凡的保水能力：吸收冬季降雨，在夏季形成表面硬壳以减少蒸发，在夏季干旱期间逐渐向根部释放水分。",
+            "relatedTerms": ["marco-de-jerez", "asoleo"]
+          },
+          "ja": {
+            "term": "アルバリサ",
+            "definition": "マルコ・デ・ヘレス特有の白い石灰質土壌で、主に炭酸カルシウム、粘土、海洋起源のケイ素（珪藻）で構成される。白い色は太陽光を反射し、ブドウの木の熱ストレスを軽減する。驚異的な保水能力を持ち、冬の雨を吸収し、夏には表面に殻を形成して蒸発を最小限に抑え、夏の干ばつ期に根に徐々に水分を放出する。",
+            "relatedTerms": ["marco-de-jerez", "asoleo"]
+          }
+        }
+      },
+      {
+        "id": "levante",
+        "category": "geografia",
+        "i18n": {
+          "es": {
+            "term": "Levante",
+            "definition": "Viento cálido y seco procedente del este/sureste que sopla en el Marco de Jerez, especialmente intenso en verano. Eleva las temperaturas y reduce la humedad ambiental, acelerando la maduración de la uva y concentrando los azúcares. En las bodegas, el levante puede afectar al velo de flor si la humedad desciende demasiado, por lo que las bodegas tradicionales están diseñadas para mitigar su efecto.",
+            "etymology": "Del latín 'levare' (levantar), referido al punto cardinal donde 'se levanta' el sol.",
+            "relatedTerms": ["poniente", "marco-de-jerez", "velo-de-flor"]
+          },
+          "en": {
+            "term": "Levante",
+            "definition": "A warm, dry wind from the east/southeast that blows in the Marco de Jerez, particularly intense in summer. It raises temperatures and reduces ambient humidity, accelerating grape ripening and concentrating sugars. In the bodegas, the levante can affect the flor veil if humidity drops too low, which is why traditional bodegas are designed to mitigate its effect.",
+            "relatedTerms": ["poniente", "marco-de-jerez", "velo-de-flor"]
+          },
+          "fr": {
+            "term": "Levante",
+            "definition": "Vent chaud et sec provenant de l'est/sud-est qui souffle dans le Marco de Jerez, particulièrement intense en été. Il élève les températures et réduit l'humidité ambiante, accélérant la maturation du raisin et concentrant les sucres. Dans les bodegas, le levante peut affecter le voile de fleur si l'humidité descend trop, c'est pourquoi les bodegas traditionnelles sont conçues pour atténuer son effet.",
+            "relatedTerms": ["poniente", "marco-de-jerez", "velo-de-flor"]
+          },
+          "de": {
+            "term": "Levante",
+            "definition": "Ein warmer, trockener Wind aus Ost/Südost, der im Marco de Jerez weht und im Sommer besonders intensiv ist. Er erhöht die Temperaturen und senkt die Luftfeuchtigkeit, beschleunigt die Traubenreife und konzentriert die Zucker. In den Bodegas kann der Levante den Florhefe-Schleier beeinträchtigen, wenn die Luftfeuchtigkeit zu stark sinkt, weshalb traditionelle Bodegas so konzipiert sind, dass sie seine Wirkung abmildern.",
+            "relatedTerms": ["poniente", "marco-de-jerez", "velo-de-flor"]
+          },
+          "pt": {
+            "term": "Levante",
+            "definition": "Vento quente e seco proveniente de leste/sudeste que sopra no Marco de Jerez, particularmente intenso no verão. Eleva as temperaturas e reduz a humidade ambiente, acelerando a maturação da uva e concentrando os açúcares. Nas adegas, o levante pode afetar o véu de flor se a humidade descer demasiado, razão pela qual as adegas tradicionais são concebidas para mitigar o seu efeito.",
+            "relatedTerms": ["poniente", "marco-de-jerez", "velo-de-flor"]
+          },
+          "it": {
+            "term": "Levante",
+            "definition": "Vento caldo e secco proveniente da est/sud-est che soffia nel Marco de Jerez, particolarmente intenso in estate. Alza le temperature e riduce l'umidità ambientale, accelerando la maturazione dell'uva e concentrando gli zuccheri. Nelle cantine, il levante può influenzare il velo di flor se l'umidità scende troppo, motivo per cui le cantine tradizionali sono progettate per mitigarne l'effetto.",
+            "relatedTerms": ["poniente", "marco-de-jerez", "velo-de-flor"]
+          },
+          "zh": {
+            "term": "莱万特风",
+            "definition": "从东/东南方向吹来的温暖干燥的风，在赫雷斯产区尤其在夏季特别强烈。它提高温度并降低环境湿度，加速葡萄成熟并浓缩糖分。在酒窖中，如果湿度下降过低，莱万特风会影响酒花膜，因此传统酒窖的设计旨在减轻其影响。",
+            "relatedTerms": ["poniente", "marco-de-jerez", "velo-de-flor"]
+          },
+          "ja": {
+            "term": "レバンテ",
+            "definition": "マルコ・デ・ヘレスに吹く東/南東からの温かく乾燥した風で、特に夏に強い。気温を上昇させ、周囲の湿度を下げ、ブドウの成熟を早め、糖分を濃縮する。ボデガでは、湿度が下がりすぎるとフロール膜に影響を与える可能性があるため、伝統的なボデガはその影響を軽減するよう設計されている。",
+            "relatedTerms": ["poniente", "marco-de-jerez", "velo-de-flor"]
+          }
+        }
+      },
+      {
+        "id": "poniente",
+        "category": "geografia",
+        "i18n": {
+          "es": {
+            "term": "Poniente",
+            "definition": "Viento húmedo y fresco procedente del oeste/suroeste, del Atlántico, que sopla en el Marco de Jerez. Aporta humedad y modera las temperaturas, siendo fundamental para el mantenimiento del velo de flor en las bodegas. Las bodegas tradicionales orientan sus ventanas hacia el poniente para captar esta brisa marina y mantener condiciones óptimas de humedad relativa (60-70%) para la crianza biológica.",
+            "etymology": "Del latín 'ponere' (poner), referido al punto cardinal donde 'se pone' el sol.",
+            "relatedTerms": ["levante", "marco-de-jerez", "velo-de-flor"],
+            "notes": "La humedad relativa óptima para el velo de flor oscila entre 60-70%. [VERIFICAR]"
+          },
+          "en": {
+            "term": "Poniente",
+            "definition": "A humid, cool wind from the west/southwest, from the Atlantic, that blows in the Marco de Jerez. It provides moisture and moderates temperatures, being essential for maintaining the flor veil in the bodegas. Traditional bodegas orient their windows towards the poniente to capture this sea breeze and maintain optimal relative humidity conditions (60-70%) for biological ageing.",
+            "relatedTerms": ["levante", "marco-de-jerez", "velo-de-flor"],
+            "notes": "The optimal relative humidity for the flor veil ranges between 60-70%. [VERIFICAR]"
+          },
+          "fr": {
+            "term": "Poniente",
+            "definition": "Vent humide et frais provenant de l'ouest/sud-ouest, de l'Atlantique, qui souffle dans le Marco de Jerez. Il apporte de l'humidité et modère les températures, étant fondamental pour le maintien du voile de fleur dans les bodegas. Les bodegas traditionnelles orientent leurs fenêtres vers le poniente pour capter cette brise marine et maintenir des conditions optimales d'humidité relative (60-70%) pour l'élevage biologique.",
+            "relatedTerms": ["levante", "marco-de-jerez", "velo-de-flor"]
+          },
+          "de": {
+            "term": "Poniente",
+            "definition": "Ein feuchter, kühler Wind aus West/Südwest, vom Atlantik, der im Marco de Jerez weht. Er bringt Feuchtigkeit und mäßigt die Temperaturen und ist grundlegend für die Erhaltung des Florhefe-Schleiers in den Bodegas. Traditionelle Bodegas richten ihre Fenster nach dem Poniente aus, um diese Meeresbrise einzufangen und optimale relative Luftfeuchtigkeitsbedingungen (60-70%) für die biologische Reifung zu erhalten.",
+            "relatedTerms": ["levante", "marco-de-jerez", "velo-de-flor"]
+          },
+          "pt": {
+            "term": "Poniente",
+            "definition": "Vento húmido e fresco proveniente de oeste/sudoeste, do Atlântico, que sopra no Marco de Jerez. Fornece humidade e modera as temperaturas, sendo fundamental para a manutenção do véu de flor nas adegas. As adegas tradicionais orientam as suas janelas para o poniente para captar esta brisa marítima e manter condições ótimas de humidade relativa (60-70%) para a criação biológica.",
+            "relatedTerms": ["levante", "marco-de-jerez", "velo-de-flor"]
+          },
+          "it": {
+            "term": "Poniente",
+            "definition": "Vento umido e fresco proveniente da ovest/sud-ovest, dall'Atlantico, che soffia nel Marco de Jerez. Apporta umidità e modera le temperature, essendo fondamentale per il mantenimento del velo di flor nelle cantine. Le cantine tradizionali orientano le loro finestre verso il poniente per catturare questa brezza marina e mantenere condizioni ottimali di umidità relativa (60-70%) per l'invecchiamento biologico.",
+            "relatedTerms": ["levante", "marco-de-jerez", "velo-de-flor"]
+          },
+          "zh": {
+            "term": "波尼恩特风",
+            "definition": "从西/西南方向、大西洋吹来的湿润凉爽的风，在赫雷斯产区吹拂。它带来湿气并调节温度，对于维持酒窖中的酒花膜至关重要。传统酒窖将窗户朝向波尼恩特风方向，以捕捉这股海风，保持生物陈酿所需的最佳相对湿度条件（60-70%）。",
+            "relatedTerms": ["levante", "marco-de-jerez", "velo-de-flor"]
+          },
+          "ja": {
+            "term": "ポニエンテ",
+            "definition": "マルコ・デ・ヘレスに吹く大西洋からの西/南西からの湿った涼しい風。湿気をもたらし気温を和らげ、ボデガでのフロール膜の維持に不可欠である。伝統的なボデガは、この海風を取り込み、生物学的熟成に最適な相対湿度条件（60-70%）を維持するために、窓をポニエンテに向けて配置している。",
+            "relatedTerms": ["levante", "marco-de-jerez", "velo-de-flor"]
+          }
+        }
+      },
+      {
+        "id": "asoleo",
+        "category": "geografia",
+        "i18n": {
+          "es": {
+            "term": "Asoleo",
+            "definition": "Técnica tradicional de secado de las uvas al sol sobre esteras de esparto (redores) antes de la vinificación, practicada especialmente con las variedades Pedro Ximénez y Moscatel. Las uvas se extienden en los pagos de albariza, donde el suelo blanco refleja el calor y acelera la deshidratación. El proceso concentra los azúcares y desarrolla aromas de pasificación (higos, dátiles, miel). Dura entre 7 y 21 días según las condiciones climáticas.",
+            "etymology": "Del verbo 'asolear', exponer al sol.",
+            "relatedTerms": ["albariza", "marco-de-jerez"],
+            "notes": "La duración del asoleo varía según la variedad de uva y las condiciones meteorológicas. [VERIFICAR]"
+          },
+          "en": {
+            "term": "Asoleo",
+            "definition": "Traditional technique of sun-drying grapes on esparto grass mats (redores) before vinification, practised especially with Pedro Ximénez and Moscatel varieties. The grapes are spread out in the albariza vineyard plots, where the white soil reflects heat and accelerates dehydration. The process concentrates sugars and develops raisining aromas (figs, dates, honey). It lasts between 7 and 21 days depending on weather conditions.",
+            "relatedTerms": ["albariza", "marco-de-jerez"],
+            "notes": "The duration of asoleo varies according to grape variety and weather conditions. [VERIFICAR]"
+          },
+          "fr": {
+            "term": "Asoleo",
+            "definition": "Technique traditionnelle de séchage des raisins au soleil sur des nattes de sparte (redores) avant la vinification, pratiquée notamment avec les cépages Pedro Ximénez et Moscatel. Les raisins sont étalés dans les parcelles d'albariza, où le sol blanc réfléchit la chaleur et accélère la déshydratation. Le processus concentre les sucres et développe des arômes de passerillage (figues, dattes, miel). Il dure entre 7 et 21 jours selon les conditions météorologiques.",
+            "relatedTerms": ["albariza", "marco-de-jerez"]
+          },
+          "de": {
+            "term": "Asoleo",
+            "definition": "Traditionelle Technik des Sonnentrocknens der Trauben auf Esparto-Grasmatten (Redores) vor der Vinifizierung, besonders bei den Sorten Pedro Ximénez und Moscatel praktiziert. Die Trauben werden auf den Albariza-Weinbergsparzellen ausgebreitet, wo der weiße Boden die Wärme reflektiert und die Dehydrierung beschleunigt. Der Prozess konzentriert die Zucker und entwickelt Rosinenaromen (Feigen, Datteln, Honig). Er dauert je nach Wetterbedingungen zwischen 7 und 21 Tagen.",
+            "relatedTerms": ["albariza", "marco-de-jerez"]
+          },
+          "pt": {
+            "term": "Asoleo",
+            "definition": "Técnica tradicional de secagem das uvas ao sol sobre esteiras de esparto (redores) antes da vinificação, praticada especialmente com as castas Pedro Ximénez e Moscatel. As uvas são estendidas nas parcelas de albariza, onde o solo branco reflete o calor e acelera a desidratação. O processo concentra os açúcares e desenvolve aromas de passificação (figos, tâmaras, mel). Dura entre 7 e 21 dias conforme as condições meteorológicas.",
+            "relatedTerms": ["albariza", "marco-de-jerez"]
+          },
+          "it": {
+            "term": "Asoleo",
+            "definition": "Tecnica tradizionale di essiccazione delle uve al sole su stuoie di sparto (redores) prima della vinificazione, praticata soprattutto con le varietà Pedro Ximénez e Moscatel. Le uve vengono stese nelle parcelle di albariza, dove il suolo bianco riflette il calore e accelera la disidratazione. Il processo concentra gli zuccheri e sviluppa aromi di appassimento (fichi, datteri, miele). Dura tra 7 e 21 giorni a seconda delle condizioni meteorologiche.",
+            "relatedTerms": ["albariza", "marco-de-jerez"]
+          },
+          "zh": {
+            "term": "阿索莱奥",
+            "definition": "在酿酒前将葡萄在埃斯帕托草垫（雷多雷斯）上晒干的传统技术，特别用于佩德罗·希梅内斯和莫斯卡特尔品种。葡萄铺展在阿尔巴利萨葡萄园地块上，白色土壤反射热量并加速脱水。这一过程浓缩糖分并发展出葡萄干化的香气（无花果、枣、蜂蜜）。根据天气条件，持续7至21天。",
+            "relatedTerms": ["albariza", "marco-de-jerez"]
+          },
+          "ja": {
+            "term": "アソレオ",
+            "definition": "醸造前にエスパルト草のマット（レドーレス）の上でブドウを天日干しする伝統的な技法で、特にペドロ・ヒメネスとモスカテル品種で行われる。ブドウはアルバリサの畑に広げられ、白い土壌が熱を反射して脱水を促進する。このプロセスは糖分を濃縮し、干しブドウの香り（イチジク、デーツ、蜂蜜）を発達させる。気象条件により7〜21日間続く。",
+            "relatedTerms": ["albariza", "marco-de-jerez"]
+          }
+        }
+      }
+    ]
+  }
+}

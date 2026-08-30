@@ -1,0 +1,338 @@
+{
+  "glossary": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-29",
+    "category": "crianza",
+    "terms": [
+      {
+        "id": "solera",
+        "category": "crianza",
+        "i18n": {
+          "es": {
+            "term": "Solera",
+            "definition": "Fila inferior de botas (barricas de roble americano de 600 litros) en el sistema de criaderas y soleras, de donde se extrae el vino para su embotellado. Contiene el vino de mayor edad y complejidad del sistema.",
+            "etymology": "Del latín 'solum' (suelo), por su posición en contacto con el suelo de la bodega.",
+            "relatedTerms": ["criaderas", "saca", "rocio"]
+          },
+          "en": {
+            "term": "Solera",
+            "definition": "The bottom row of casks (600-litre American oak butts) in the criaderas and solera system, from which wine is drawn for bottling. Contains the oldest and most complex wine in the system.",
+            "relatedTerms": ["criaderas", "saca", "rocio"]
+          },
+          "fr": {
+            "term": "Solera",
+            "definition": "Rangée inférieure de fûts (barriques de chêne américain de 600 litres) dans le système de criaderas et solera, d'où le vin est soutiré pour la mise en bouteille. Contient le vin le plus âgé et le plus complexe du système.",
+            "relatedTerms": ["criaderas", "saca", "rocio"]
+          },
+          "de": {
+            "term": "Solera",
+            "definition": "Die unterste Fassreihe (600-Liter-Fässer aus amerikanischer Eiche) im Criaderas-und-Solera-System, aus der der Wein zur Abfüllung entnommen wird. Enthält den ältesten und komplexesten Wein des Systems.",
+            "relatedTerms": ["criaderas", "saca", "rocio"]
+          },
+          "pt": {
+            "term": "Solera",
+            "definition": "Fila inferior de pipas (barricas de carvalho americano de 600 litros) no sistema de criaderas e solera, de onde se extrai o vinho para engarrafamento. Contém o vinho mais antigo e complexo do sistema.",
+            "relatedTerms": ["criaderas", "saca", "rocio"]
+          },
+          "it": {
+            "term": "Solera",
+            "definition": "Fila inferiore di botti (barrique di rovere americano da 600 litri) nel sistema di criaderas e solera, da cui si estrae il vino per l'imbottigliamento. Contiene il vino più vecchio e complesso del sistema.",
+            "relatedTerms": ["criaderas", "saca", "rocio"]
+          },
+          "zh": {
+            "term": "索雷拉",
+            "definition": "索雷拉陈酿系统中最底层的橡木桶（600升美国橡木桶），用于提取装瓶的葡萄酒。包含系统中年份最久、最复杂的葡萄酒。",
+            "relatedTerms": ["criaderas", "saca", "rocio"]
+          },
+          "ja": {
+            "term": "ソレラ",
+            "definition": "クリアデラス・イ・ソレラシステムにおける最下段の樽列（600リットルのアメリカンオーク樽）。瓶詰め用のワインはここから抜き取られる。システム内で最も熟成が進んだ複雑なワインを含む。",
+            "relatedTerms": ["criaderas", "saca", "rocio"]
+          }
+        }
+      },
+      {
+        "id": "criaderas",
+        "category": "crianza",
+        "i18n": {
+          "es": {
+            "term": "Criaderas",
+            "definition": "Filas superiores de botas en el sistema de criaderas y soleras, situadas por encima de la solera. Se numeran de abajo hacia arriba: primera criadera (la más cercana a la solera), segunda criadera, etc. Cada nivel contiene vino progresivamente más joven.",
+            "etymology": "Del verbo 'criar', referido a la crianza o envejecimiento del vino.",
+            "relatedTerms": ["solera", "rocio", "saca"]
+          },
+          "en": {
+            "term": "Criaderas",
+            "definition": "Upper rows of casks in the criaderas and solera system, positioned above the solera. Numbered from bottom to top: first criadera (closest to solera), second criadera, etc. Each level contains progressively younger wine.",
+            "relatedTerms": ["solera", "rocio", "saca"]
+          },
+          "fr": {
+            "term": "Criaderas",
+            "definition": "Rangées supérieures de fûts dans le système de criaderas et solera, situées au-dessus de la solera. Numérotées de bas en haut : première criadera (la plus proche de la solera), deuxième criadera, etc. Chaque niveau contient un vin progressivement plus jeune.",
+            "relatedTerms": ["solera", "rocio", "saca"]
+          },
+          "de": {
+            "term": "Criaderas",
+            "definition": "Obere Fassreihen im Criaderas-und-Solera-System, oberhalb der Solera angeordnet. Von unten nach oben nummeriert: erste Criadera (der Solera am nächsten), zweite Criadera usw. Jede Ebene enthält zunehmend jüngeren Wein.",
+            "relatedTerms": ["solera", "rocio", "saca"]
+          },
+          "pt": {
+            "term": "Criaderas",
+            "definition": "Filas superiores de pipas no sistema de criaderas e solera, situadas acima da solera. Numeradas de baixo para cima: primeira criadera (a mais próxima da solera), segunda criadera, etc. Cada nível contém vinho progressivamente mais jovem.",
+            "relatedTerms": ["solera", "rocio", "saca"]
+          },
+          "it": {
+            "term": "Criaderas",
+            "definition": "File superiori di botti nel sistema di criaderas e solera, posizionate sopra la solera. Numerate dal basso verso l'alto: prima criadera (la più vicina alla solera), seconda criadera, ecc. Ogni livello contiene vino progressivamente più giovane.",
+            "relatedTerms": ["solera", "rocio", "saca"]
+          },
+          "zh": {
+            "term": "克里亚德拉斯",
+            "definition": "索雷拉陈酿系统中位于索雷拉上方的橡木桶层。从下往上编号：第一层克里亚德拉（最接近索雷拉）、第二层克里亚德拉等。每层包含逐渐年轻的葡萄酒。",
+            "relatedTerms": ["solera", "rocio", "saca"]
+          },
+          "ja": {
+            "term": "クリアデラス",
+            "definition": "クリアデラス・イ・ソレラシステムにおいてソレラの上に位置する樽列。下から上へ番号が付けられる：第1クリアデラ（ソレラに最も近い）、第2クリアデラなど。各段には順次若いワインが入っている。",
+            "relatedTerms": ["solera", "rocio", "saca"]
+          }
+        }
+      },
+      {
+        "id": "velo-de-flor",
+        "category": "crianza",
+        "i18n": {
+          "es": {
+            "term": "Velo de flor",
+            "definition": "Capa de levaduras del género Saccharomyces que se forma espontáneamente sobre la superficie del vino en las botas parcialmente llenas. Protege al vino de la oxidación y le confiere características organolépticas únicas: notas de almendra, pan y levadura. Esencial para la crianza biológica de Finos y Manzanillas.",
+            "etymology": "Llamado 'flor' por su aspecto blanquecino y esponjoso que recuerda a una flor flotante.",
+            "relatedTerms": ["crianza-biologica", "crianza-oxidativa"],
+            "notes": "El velo requiere condiciones específicas: temperatura entre 15-20°C, humedad relativa alta y graduación alcohólica de 15-15,5% vol. [VERIFICAR]"
+          },
+          "en": {
+            "term": "Flor",
+            "definition": "A layer of Saccharomyces yeasts that forms spontaneously on the wine surface in partially filled casks. Protects the wine from oxidation and imparts unique organoleptic characteristics: almond, bread, and yeast notes. Essential for the biological ageing of Fino and Manzanilla sherries.",
+            "relatedTerms": ["crianza-biologica", "crianza-oxidativa"],
+            "notes": "The flor requires specific conditions: temperature between 15-20°C, high relative humidity, and alcohol content of 15-15.5% ABV. [VERIFICAR]"
+          },
+          "fr": {
+            "term": "Voile de fleur",
+            "definition": "Couche de levures du genre Saccharomyces qui se forme spontanément à la surface du vin dans les fûts partiellement remplis. Protège le vin de l'oxydation et lui confère des caractéristiques organoleptiques uniques : notes d'amande, de pain et de levure. Essentielle pour l'élevage biologique des Finos et Manzanillas.",
+            "relatedTerms": ["crianza-biologica", "crianza-oxidativa"]
+          },
+          "de": {
+            "term": "Florhefe",
+            "definition": "Eine Schicht von Saccharomyces-Hefen, die sich spontan auf der Weinoberfläche in teilweise gefüllten Fässern bildet. Schützt den Wein vor Oxidation und verleiht ihm einzigartige organoleptische Eigenschaften: Mandel-, Brot- und Hefenoten. Wesentlich für die biologische Reifung von Fino und Manzanilla.",
+            "relatedTerms": ["crianza-biologica", "crianza-oxidativa"]
+          },
+          "pt": {
+            "term": "Véu de flor",
+            "definition": "Camada de leveduras do género Saccharomyces que se forma espontaneamente na superfície do vinho em pipas parcialmente cheias. Protege o vinho da oxidação e confere-lhe características organolépticas únicas: notas de amêndoa, pão e levedura. Essencial para a criação biológica de Finos e Manzanillas.",
+            "relatedTerms": ["crianza-biologica", "crianza-oxidativa"]
+          },
+          "it": {
+            "term": "Velo di flor",
+            "definition": "Strato di lieviti del genere Saccharomyces che si forma spontaneamente sulla superficie del vino nelle botti parzialmente riempite. Protegge il vino dall'ossidazione e gli conferisce caratteristiche organolettiche uniche: note di mandorla, pane e lievito. Essenziale per l'invecchiamento biologico di Fino e Manzanilla.",
+            "relatedTerms": ["crianza-biologica", "crianza-oxidativa"]
+          },
+          "zh": {
+            "term": "酒花膜",
+            "definition": "一层酵母菌（酿酒酵母属）自然形成于部分装满的橡木桶中的酒液表面。保护葡萄酒免受氧化，并赋予其独特的感官特征：杏仁、面包和酵母的香气。是菲诺和曼萨尼亚雪利酒生物陈酿的关键。",
+            "relatedTerms": ["crianza-biologica", "crianza-oxidativa"]
+          },
+          "ja": {
+            "term": "フロール",
+            "definition": "部分的に満たされた樽内のワイン表面に自然発生するサッカロミセス属酵母の膜。ワインを酸化から守り、アーモンド、パン、酵母といった独特の風味特性を与える。フィノとマンサニーリャの生物学的熟成に不可欠。",
+            "relatedTerms": ["crianza-biologica", "crianza-oxidativa"]
+          }
+        }
+      },
+      {
+        "id": "crianza-biologica",
+        "category": "crianza",
+        "i18n": {
+          "es": {
+            "term": "Crianza biológica",
+            "definition": "Método de envejecimiento del vino bajo el velo de flor, característico de los vinos Fino y Manzanilla. El vino permanece protegido del oxígeno por la capa de levaduras, desarrollando un perfil aromático fresco, con notas de almendra, manzana verde y levadura. El vino mantiene su color pálido y su carácter ligero.",
+            "relatedTerms": ["velo-de-flor", "crianza-oxidativa", "solera"]
+          },
+          "en": {
+            "term": "Biological ageing",
+            "definition": "Wine ageing method under the flor veil, characteristic of Fino and Manzanilla sherries. The wine remains protected from oxygen by the yeast layer, developing a fresh aromatic profile with almond, green apple, and yeast notes. The wine retains its pale colour and light character.",
+            "relatedTerms": ["velo-de-flor", "crianza-oxidativa", "solera"]
+          },
+          "fr": {
+            "term": "Élevage biologique",
+            "definition": "Méthode de vieillissement du vin sous voile de fleur, caractéristique des vins Fino et Manzanilla. Le vin reste protégé de l'oxygène par la couche de levures, développant un profil aromatique frais avec des notes d'amande, de pomme verte et de levure. Le vin conserve sa couleur pâle et son caractère léger.",
+            "relatedTerms": ["velo-de-flor", "crianza-oxidativa", "solera"]
+          },
+          "de": {
+            "term": "Biologische Reifung",
+            "definition": "Weinreifungsmethode unter dem Florhefe-Schleier, charakteristisch für Fino und Manzanilla. Der Wein bleibt durch die Hefeschicht vor Sauerstoff geschützt und entwickelt ein frisches Aromaprofil mit Mandel-, Grünapfel- und Hefenoten. Der Wein behält seine blasse Farbe und seinen leichten Charakter.",
+            "relatedTerms": ["velo-de-flor", "crianza-oxidativa", "solera"]
+          },
+          "pt": {
+            "term": "Criação biológica",
+            "definition": "Método de envelhecimento do vinho sob o véu de flor, característico dos vinhos Fino e Manzanilla. O vinho permanece protegido do oxigénio pela camada de leveduras, desenvolvendo um perfil aromático fresco com notas de amêndoa, maçã verde e levedura. O vinho mantém a sua cor pálida e carácter leve.",
+            "relatedTerms": ["velo-de-flor", "crianza-oxidativa", "solera"]
+          },
+          "it": {
+            "term": "Invecchiamento biologico",
+            "definition": "Metodo di invecchiamento del vino sotto il velo di flor, caratteristico dei vini Fino e Manzanilla. Il vino rimane protetto dall'ossigeno dallo strato di lieviti, sviluppando un profilo aromatico fresco con note di mandorla, mela verde e lievito. Il vino mantiene il suo colore pallido e il suo carattere leggero.",
+            "relatedTerms": ["velo-de-flor", "crianza-oxidativa", "solera"]
+          },
+          "zh": {
+            "term": "生物陈酿",
+            "definition": "在酒花膜下陈酿葡萄酒的方法，是菲诺和曼萨尼亚雪利酒的特征。葡萄酒在酵母层的保护下与氧气隔绝，形成清新的香气特征，带有杏仁、青苹果和酵母的气息。葡萄酒保持浅淡的颜色和轻盈的特性。",
+            "relatedTerms": ["velo-de-flor", "crianza-oxidativa", "solera"]
+          },
+          "ja": {
+            "term": "生物学的熟成",
+            "definition": "フロール膜の下でワインを熟成させる方法で、フィノとマンサニーリャに特徴的。ワインは酵母層によって酸素から保護され、アーモンド、青リンゴ、酵母のノートを持つフレッシュな香りのプロファイルを発達させる。ワインは淡い色と軽やかな性格を保つ。",
+            "relatedTerms": ["velo-de-flor", "crianza-oxidativa", "solera"]
+          }
+        }
+      },
+      {
+        "id": "crianza-oxidativa",
+        "category": "crianza",
+        "i18n": {
+          "es": {
+            "term": "Crianza oxidativa",
+            "definition": "Método de envejecimiento del vino en contacto controlado con el oxígeno, sin velo de flor. Característico de los vinos Oloroso, Palo Cortado y de los Amontillados en su segunda fase de crianza. El vino desarrolla colores más oscuros (ámbar a caoba) y aromas de frutos secos, especias y notas tostadas.",
+            "relatedTerms": ["crianza-biologica", "velo-de-flor", "solera"]
+          },
+          "en": {
+            "term": "Oxidative ageing",
+            "definition": "Wine ageing method with controlled oxygen contact, without flor. Characteristic of Oloroso, Palo Cortado, and Amontillado sherries in their second ageing phase. The wine develops darker colours (amber to mahogany) and aromas of dried fruits, spices, and toasted notes.",
+            "relatedTerms": ["crianza-biologica", "velo-de-flor", "solera"]
+          },
+          "fr": {
+            "term": "Élevage oxydatif",
+            "definition": "Méthode de vieillissement du vin en contact contrôlé avec l'oxygène, sans voile de fleur. Caractéristique des vins Oloroso, Palo Cortado et des Amontillados dans leur deuxième phase d'élevage. Le vin développe des couleurs plus foncées (ambre à acajou) et des arômes de fruits secs, d'épices et de notes grillées.",
+            "relatedTerms": ["crianza-biologica", "velo-de-flor", "solera"]
+          },
+          "de": {
+            "term": "Oxidative Reifung",
+            "definition": "Weinreifungsmethode mit kontrolliertem Sauerstoffkontakt, ohne Florhefe. Charakteristisch für Oloroso, Palo Cortado und Amontillado in ihrer zweiten Reifephase. Der Wein entwickelt dunklere Farben (Bernstein bis Mahagoni) und Aromen von Trockenfrüchten, Gewürzen und Röstnoten.",
+            "relatedTerms": ["crianza-biologica", "velo-de-flor", "solera"]
+          },
+          "pt": {
+            "term": "Criação oxidativa",
+            "definition": "Método de envelhecimento do vinho em contacto controlado com o oxigénio, sem véu de flor. Característico dos vinhos Oloroso, Palo Cortado e dos Amontillados na sua segunda fase de criação. O vinho desenvolve cores mais escuras (âmbar a mogno) e aromas de frutos secos, especiarias e notas tostadas.",
+            "relatedTerms": ["crianza-biologica", "velo-de-flor", "solera"]
+          },
+          "it": {
+            "term": "Invecchiamento ossidativo",
+            "definition": "Metodo di invecchiamento del vino a contatto controllato con l'ossigeno, senza velo di flor. Caratteristico dei vini Oloroso, Palo Cortado e degli Amontillado nella loro seconda fase di invecchiamento. Il vino sviluppa colori più scuri (ambra a mogano) e aromi di frutta secca, spezie e note tostate.",
+            "relatedTerms": ["crianza-biologica", "velo-de-flor", "solera"]
+          },
+          "zh": {
+            "term": "氧化陈酿",
+            "definition": "葡萄酒在受控的氧气接触下陈酿的方法，没有酒花膜。是奥罗索、帕洛科塔多以及阿蒙蒂亚多第二阶段陈酿的特征。葡萄酒呈现更深的颜色（琥珀色至红木色），带有干果、香料和烘烤的香气。",
+            "relatedTerms": ["crianza-biologica", "velo-de-flor", "solera"]
+          },
+          "ja": {
+            "term": "酸化的熟成",
+            "definition": "フロールなしで、制御された酸素接触下でワインを熟成させる方法。オロロソ、パロ・コルタド、およびアモンティリャードの第二熟成段階に特徴的。ワインはより濃い色（琥珀色からマホガニー色）を発達させ、ドライフルーツ、スパイス、トーストのアロマを持つ。",
+            "relatedTerms": ["crianza-biologica", "velo-de-flor", "solera"]
+          }
+        }
+      },
+      {
+        "id": "saca",
+        "category": "crianza",
+        "i18n": {
+          "es": {
+            "term": "Saca",
+            "definition": "Operación de extracción de una porción de vino de la solera para su embotellado o para refrescar otra solera. Se extrae únicamente una fracción del contenido de cada bota (nunca más de un tercio) para mantener la continuidad y homogeneidad del sistema. La frecuencia y volumen de las sacas está regulada por el Consejo Regulador. [VERIFICAR]",
+            "etymology": "Del verbo 'sacar', referido a la extracción del vino.",
+            "relatedTerms": ["solera", "rocio", "criaderas"]
+          },
+          "en": {
+            "term": "Saca",
+            "definition": "The operation of drawing a portion of wine from the solera for bottling or to refresh another solera. Only a fraction of each cask's contents is drawn (never more than one third) to maintain the system's continuity and homogeneity. The frequency and volume of sacas is regulated by the Consejo Regulador. [VERIFICAR]",
+            "relatedTerms": ["solera", "rocio", "criaderas"]
+          },
+          "fr": {
+            "term": "Saca",
+            "definition": "Opération de soutirage d'une portion de vin de la solera pour la mise en bouteille ou pour rafraîchir une autre solera. Seule une fraction du contenu de chaque fût est soutirée (jamais plus d'un tiers) pour maintenir la continuité et l'homogénéité du système. La fréquence et le volume des sacas sont réglementés par le Consejo Regulador. [VERIFICAR]",
+            "relatedTerms": ["solera", "rocio", "criaderas"]
+          },
+          "de": {
+            "term": "Saca",
+            "definition": "Die Entnahme eines Teils des Weins aus der Solera zur Abfüllung oder zur Auffrischung einer anderen Solera. Es wird nur ein Bruchteil des Inhalts jedes Fasses entnommen (nie mehr als ein Drittel), um die Kontinuität und Homogenität des Systems zu erhalten. Häufigkeit und Volumen der Sacas werden vom Consejo Regulador reguliert. [VERIFICAR]",
+            "relatedTerms": ["solera", "rocio", "criaderas"]
+          },
+          "pt": {
+            "term": "Saca",
+            "definition": "Operação de extração de uma porção de vinho da solera para engarrafamento ou para refrescar outra solera. Extrai-se apenas uma fração do conteúdo de cada pipa (nunca mais de um terço) para manter a continuidade e homogeneidade do sistema. A frequência e volume das sacas é regulada pelo Consejo Regulador. [VERIFICAR]",
+            "relatedTerms": ["solera", "rocio", "criaderas"]
+          },
+          "it": {
+            "term": "Saca",
+            "definition": "Operazione di estrazione di una porzione di vino dalla solera per l'imbottigliamento o per rinfrescare un'altra solera. Si estrae solo una frazione del contenuto di ogni botte (mai più di un terzo) per mantenere la continuità e l'omogeneità del sistema. La frequenza e il volume delle sacas sono regolati dal Consejo Regulador. [VERIFICAR]",
+            "relatedTerms": ["solera", "rocio", "criaderas"]
+          },
+          "zh": {
+            "term": "萨卡",
+            "definition": "从索雷拉中提取部分葡萄酒用于装瓶或补充另一个索雷拉的操作。每个橡木桶只提取一部分（不超过三分之一），以保持系统的连续性和均匀性。萨卡的频率和数量由监管委员会规定。[VERIFICAR]",
+            "relatedTerms": ["solera", "rocio", "criaderas"]
+          },
+          "ja": {
+            "term": "サカ",
+            "definition": "瓶詰めまたは別のソレラの補充のために、ソレラからワインの一部を抜き取る作業。システムの連続性と均一性を維持するため、各樽の内容物の一部のみ（3分の1を超えない）が抜き取られる。サカの頻度と量は規制委員会によって規定されている。[VERIFICAR]",
+            "relatedTerms": ["solera", "rocio", "criaderas"]
+          }
+        }
+      },
+      {
+        "id": "rocio",
+        "category": "crianza",
+        "i18n": {
+          "es": {
+            "term": "Rocío",
+            "definition": "Operación de adición de vino más joven a las criaderas para reponer el volumen extraído en la saca. El vino de cada nivel se trasiega al nivel inferior: de la segunda criadera a la primera, de la primera a la solera. El vino más joven (sobretablas o añada) entra por la criadera superior. Esta operación asegura el rejuvenecimiento constante del sistema.",
+            "etymology": "Llamado así por la forma delicada en que se vierte el vino, como el rocío que cae suavemente.",
+            "relatedTerms": ["saca", "criaderas", "solera"]
+          },
+          "en": {
+            "term": "Rocío",
+            "definition": "The operation of adding younger wine to the criaderas to replenish the volume drawn during the saca. Wine from each level is racked to the level below: from second criadera to first, from first to solera. The youngest wine (sobretablas or vintage) enters through the top criadera. This operation ensures the constant rejuvenation of the system.",
+            "relatedTerms": ["saca", "criaderas", "solera"]
+          },
+          "fr": {
+            "term": "Rocío",
+            "definition": "Opération d'ajout de vin plus jeune aux criaderas pour reconstituer le volume soutiré lors de la saca. Le vin de chaque niveau est soutiré vers le niveau inférieur : de la deuxième criadera à la première, de la première à la solera. Le vin le plus jeune (sobretablas ou millésime) entre par la criadera supérieure. Cette opération assure le rajeunissement constant du système.",
+            "relatedTerms": ["saca", "criaderas", "solera"]
+          },
+          "de": {
+            "term": "Rocío",
+            "definition": "Die Zugabe von jüngerem Wein zu den Criaderas, um das bei der Saca entnommene Volumen aufzufüllen. Wein aus jeder Ebene wird in die darunterliegende Ebene umgefüllt: von der zweiten Criadera zur ersten, von der ersten zur Solera. Der jüngste Wein (Sobretablas oder Jahrgang) tritt durch die oberste Criadera ein. Diese Operation gewährleistet die ständige Verjüngung des Systems.",
+            "relatedTerms": ["saca", "criaderas", "solera"]
+          },
+          "pt": {
+            "term": "Rocío",
+            "definition": "Operação de adição de vinho mais jovem às criaderas para repor o volume extraído na saca. O vinho de cada nível é trasfegado para o nível inferior: da segunda criadera para a primeira, da primeira para a solera. O vinho mais jovem (sobretablas ou colheita) entra pela criadera superior. Esta operação assegura o rejuvenescimento constante do sistema.",
+            "relatedTerms": ["saca", "criaderas", "solera"]
+          },
+          "it": {
+            "term": "Rocío",
+            "definition": "Operazione di aggiunta di vino più giovane alle criaderas per reintegrare il volume estratto durante la saca. Il vino di ogni livello viene travasato al livello inferiore: dalla seconda criadera alla prima, dalla prima alla solera. Il vino più giovane (sobretablas o annata) entra dalla criadera superiore. Questa operazione assicura il costante ringiovanimento del sistema.",
+            "relatedTerms": ["saca", "criaderas", "solera"]
+          },
+          "zh": {
+            "term": "罗西奥",
+            "definition": "向克里亚德拉斯添加较年轻葡萄酒以补充萨卡提取量的操作。每层的葡萄酒被转移到下一层：从第二层克里亚德拉到第一层，从第一层到索雷拉。最年轻的葡萄酒（索布雷塔布拉斯或年份酒）从最上层的克里亚德拉进入。这一操作确保系统的持续更新。",
+            "relatedTerms": ["saca", "criaderas", "solera"]
+          },
+          "ja": {
+            "term": "ロシオ",
+            "definition": "サカで抜き取った量を補充するために、クリアデラスに若いワインを加える作業。各段のワインは下の段に移される：第2クリアデラから第1へ、第1からソレラへ。最も若いワイン（ソブレタブラスまたはヴィンテージ）は最上段のクリアデラから入る。この作業によりシステムの絶え間ない若返りが保証される。",
+            "relatedTerms": ["saca", "criaderas", "solera"]
+          }
+        }
+      }
+    ]
+  }
+}

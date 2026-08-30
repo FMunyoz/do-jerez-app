@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://do-jerez-app.com/schemas/glossary.schema.json",
+  "title": "Glossary Schema",
+  "description": "Schema for the technical glossary of Jerez terms",
+  "type": "object",
+  "required": ["glossary"],
+  "properties": {
+    "glossary": {
+      "type": "object",
+      "required": ["version", "lastUpdated", "terms"],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$",
+          "description": "Semantic version of the glossary"
+        },
+        "lastUpdated": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of last update (YYYY-MM-DD)"
+        },
+        "terms": {
+          "type": "array",
+          "description": "Array of glossary terms",
+          "items": {
+            "$ref": "#/definitions/term"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "term": {
+      "type": "object",
+      "required": ["id", "category", "i18n"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Unique identifier for the term (kebab-case)"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "crianza",
+            "elaboracion",
+            "uvas",
+            "procesos",
+            "herramientas",
+            "clasificacion",
+            "geografia",
+            "clima",
+            "suelos"
+          ],
+          "description": "Category of the term"
+        },
+        "i18n": {
+          "type": "object",
+          "required": ["es", "en", "fr", "de", "pt", "it", "zh", "ja"],
+          "properties": {
+            "es": { "$ref": "#/definitions/termTranslation" },
+            "en": { "$ref": "#/definitions/termTranslation" },
+            "fr": { "$ref": "#/definitions/termTranslation" },
+            "de": { "$ref": "#/definitions/termTranslation" },
+            "pt": { "$ref": "#/definitions/termTranslation" },
+            "it": { "$ref": "#/definitions/termTranslation" },
+            "zh": { "$ref": "#/definitions/termTranslation" },
+            "ja": { "$ref": "#/definitions/termTranslation" }
+          }
+        }
+      }
+    },
+    "termTranslation": {
+      "type": "object",
+      "required": ["term", "definition"],
+      "properties": {
+        "term": {
+          "type": "string",
+          "description": "The term in this language"
+        },
+        "definition": {
+          "type": "string",
+          "description": "Definition of the term in this language"
+        },
+        "etymology": {
+          "type": "string",
+          "description": "Etymology or origin of the term (optional)"
+        },
+        "relatedTerms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "IDs of related terms"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Additional notes or context (optional)"
+        }
+      }
+    }
+  }
+}

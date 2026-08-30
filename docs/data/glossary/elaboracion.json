@@ -1,0 +1,245 @@
+{
+  "glossary": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-29",
+    "category": "elaboracion",
+    "terms": [
+      {
+        "id": "encabezado",
+        "category": "elaboracion",
+        "i18n": {
+          "es": {
+            "term": "Encabezado / Fortificación",
+            "definition": "Adición de alcohol vínico (aguardiente de vino) al mosto o vino base para elevar su graduación alcohólica. En el Marco de Jerez, se encabeza a 15-15,5% vol. para vinos destinados a crianza biológica (Fino, Manzanilla) y a 17-18% vol. para crianza oxidativa (Oloroso). Este proceso detiene la fermentación residual y determina el estilo final del vino. [VERIFICAR]",
+            "etymology": "Del término 'cabeza', referido a la parte superior o más fuerte del destilado.",
+            "relatedTerms": ["mosto", "crianza-biologica", "crianza-oxidativa"]
+          },
+          "en": {
+            "term": "Fortification",
+            "definition": "Addition of grape spirit (wine alcohol) to the must or base wine to raise its alcohol content. In the Jerez region, wines are fortified to 15-15.5% ABV for biological ageing (Fino, Manzanilla) and to 17-18% ABV for oxidative ageing (Oloroso). This process stops residual fermentation and determines the wine's final style. [VERIFICAR]",
+            "relatedTerms": ["mosto", "crianza-biologica", "crianza-oxidativa"]
+          },
+          "fr": {
+            "term": "Mutage / Fortification",
+            "definition": "Ajout d'alcool vinique (eau-de-vie de vin) au moût ou au vin de base pour augmenter son degré alcoolique. Dans le Marco de Jerez, on mute à 15-15,5% vol. pour les vins destinés à l'élevage biologique (Fino, Manzanilla) et à 17-18% vol. pour l'élevage oxydatif (Oloroso). Ce processus arrête la fermentation résiduelle et détermine le style final du vin. [VERIFICAR]",
+            "relatedTerms": ["mosto", "crianza-biologica", "crianza-oxidativa"]
+          },
+          "de": {
+            "term": "Aufspritung / Fortifikation",
+            "definition": "Zugabe von Weinalkohol (Weinbrand) zum Most oder Grundwein, um den Alkoholgehalt zu erhöhen. Im Marco de Jerez wird auf 15-15,5% vol. für biologische Reifung (Fino, Manzanilla) und auf 17-18% vol. für oxidative Reifung (Oloroso) aufgespritet. Dieser Prozess stoppt die Restgärung und bestimmt den endgültigen Stil des Weins. [VERIFICAR]",
+            "relatedTerms": ["mosto", "crianza-biologica", "crianza-oxidativa"]
+          },
+          "pt": {
+            "term": "Aguardentação / Fortificação",
+            "definition": "Adição de álcool vínico (aguardente de vinho) ao mosto ou vinho base para elevar o seu teor alcoólico. No Marco de Jerez, aguardenta-se a 15-15,5% vol. para vinhos destinados a criação biológica (Fino, Manzanilla) e a 17-18% vol. para criação oxidativa (Oloroso). Este processo interrompe a fermentação residual e determina o estilo final do vinho. [VERIFICAR]",
+            "relatedTerms": ["mosto", "crianza-biologica", "crianza-oxidativa"]
+          },
+          "it": {
+            "term": "Fortificazione",
+            "definition": "Aggiunta di alcol vinico (acquavite di vino) al mosto o al vino base per aumentarne la gradazione alcolica. Nel Marco de Jerez, si fortifica a 15-15,5% vol. per i vini destinati all'invecchiamento biologico (Fino, Manzanilla) e a 17-18% vol. per l'invecchiamento ossidativo (Oloroso). Questo processo arresta la fermentazione residua e determina lo stile finale del vino. [VERIFICAR]",
+            "relatedTerms": ["mosto", "crianza-biologica", "crianza-oxidativa"]
+          },
+          "zh": {
+            "term": "加强 / 强化",
+            "definition": "向葡萄汁或基酒中添加葡萄蒸馏酒（白兰地）以提高酒精度。在赫雷斯产区，生物陈酿（菲诺、曼萨尼亚）的葡萄酒加强至15-15.5%，氧化陈酿（奥罗索）的葡萄酒加强至17-18%。此过程终止残余发酵并决定葡萄酒的最终风格。[VERIFICAR]",
+            "relatedTerms": ["mosto", "crianza-biologica", "crianza-oxidativa"]
+          },
+          "ja": {
+            "term": "酒精強化",
+            "definition": "ブドウ蒸留酒（ワインスピリッツ）をマストまたはベースワインに添加してアルコール度数を上げる工程。ヘレス地区では、生物学的熟成用（フィノ、マンサニーリャ）は15-15.5%に、酸化的熟成用（オロロソ）は17-18%に強化される。この工程により残糖発酵が停止し、ワインの最終スタイルが決定される。[VERIFICAR]",
+            "relatedTerms": ["mosto", "crianza-biologica", "crianza-oxidativa"]
+          }
+        }
+      },
+      {
+        "id": "mosto",
+        "category": "elaboracion",
+        "i18n": {
+          "es": {
+            "term": "Mosto",
+            "definition": "Zumo de uva recién prensado, antes de iniciar la fermentación alcohólica. En el Marco de Jerez, el mosto de primera prensada (mosto yema o de primera) se destina a los vinos de mayor calidad. Se obtiene principalmente de la variedad Palomino Fino, aunque también se utilizan Pedro Ximénez y Moscatel para vinos dulces.",
+            "etymology": "Del latín 'mustum' (vino nuevo, fresco).",
+            "relatedTerms": ["encabezado", "mosto-concentrado-rectificado"]
+          },
+          "en": {
+            "term": "Must",
+            "definition": "Freshly pressed grape juice, before alcoholic fermentation begins. In the Jerez region, first-press must (mosto yema or primera) is destined for the highest quality wines. It is obtained mainly from the Palomino Fino variety, although Pedro Ximénez and Moscatel are also used for sweet wines.",
+            "relatedTerms": ["encabezado", "mosto-concentrado-rectificado"]
+          },
+          "fr": {
+            "term": "Moût",
+            "definition": "Jus de raisin fraîchement pressé, avant le début de la fermentation alcoolique. Dans le Marco de Jerez, le moût de première presse (mosto yema ou primera) est destiné aux vins de la plus haute qualité. Il est obtenu principalement du cépage Palomino Fino, bien que le Pedro Ximénez et le Moscatel soient également utilisés pour les vins doux.",
+            "relatedTerms": ["encabezado", "mosto-concentrado-rectificado"]
+          },
+          "de": {
+            "term": "Most",
+            "definition": "Frisch gepresster Traubensaft vor Beginn der alkoholischen Gärung. Im Marco de Jerez wird der Most der ersten Pressung (Mosto Yema oder Primera) für die hochwertigsten Weine verwendet. Er wird hauptsächlich aus der Rebsorte Palomino Fino gewonnen, obwohl Pedro Ximénez und Moscatel auch für Süßweine verwendet werden.",
+            "relatedTerms": ["encabezado", "mosto-concentrado-rectificado"]
+          },
+          "pt": {
+            "term": "Mosto",
+            "definition": "Sumo de uva recém-prensado, antes de iniciar a fermentação alcoólica. No Marco de Jerez, o mosto de primeira prensagem (mosto yema ou primera) destina-se aos vinhos de maior qualidade. Obtém-se principalmente da variedade Palomino Fino, embora também se utilizem Pedro Ximénez e Moscatel para vinhos doces.",
+            "relatedTerms": ["encabezado", "mosto-concentrado-rectificado"]
+          },
+          "it": {
+            "term": "Mosto",
+            "definition": "Succo d'uva appena spremuto, prima dell'inizio della fermentazione alcolica. Nel Marco de Jerez, il mosto di prima spremitura (mosto yema o primera) è destinato ai vini di più alta qualità. Si ottiene principalmente dalla varietà Palomino Fino, sebbene Pedro Ximénez e Moscatel siano utilizzati anche per i vini dolci.",
+            "relatedTerms": ["encabezado", "mosto-concentrado-rectificado"]
+          },
+          "zh": {
+            "term": "葡萄汁 / 原汁",
+            "definition": "新鲜压榨的葡萄汁，在酒精发酵开始之前。在赫雷斯产区，初榨葡萄汁（mosto yema或primera）用于酿造最高品质的葡萄酒。主要来自帕洛米诺菲诺葡萄品种，佩德罗希梅内斯和麝香葡萄也用于酿造甜酒。",
+            "relatedTerms": ["encabezado", "mosto-concentrado-rectificado"]
+          },
+          "ja": {
+            "term": "モスト（果汁）",
+            "definition": "アルコール発酵が始まる前の、搾りたてのブドウ果汁。ヘレス地区では、一番搾りのモスト（モスト・イェマまたはプリメラ）が最高品質のワインに使用される。主にパロミノ・フィノ種から得られるが、甘口ワインにはペドロ・ヒメネスやモスカテルも使用される。",
+            "relatedTerms": ["encabezado", "mosto-concentrado-rectificado"]
+          }
+        }
+      },
+      {
+        "id": "mosto-concentrado-rectificado",
+        "category": "elaboracion",
+        "i18n": {
+          "es": {
+            "term": "Mosto concentrado rectificado (MCR)",
+            "definition": "Edulcorante natural obtenido por concentración del mosto de uva, eliminando aromas y sabores varietales para obtener un producto neutro rico en azúcares. Se utiliza en el Marco de Jerez para ajustar el dulzor de vinos como Cream, Medium y Pale Cream, aportando dulzor sin modificar el perfil aromático del vino base.",
+            "relatedTerms": ["mosto", "encabezado"],
+            "notes": "Autorizado por el Consejo Regulador para el ajuste de dulzor en determinadas categorías de vinos de Jerez. [VERIFICAR]"
+          },
+          "en": {
+            "term": "Rectified concentrated must (RCM)",
+            "definition": "Natural sweetener obtained by concentrating grape must, removing varietal aromas and flavours to obtain a neutral product rich in sugars. Used in the Jerez region to adjust the sweetness of wines such as Cream, Medium, and Pale Cream, adding sweetness without modifying the base wine's aromatic profile.",
+            "relatedTerms": ["mosto", "encabezado"],
+            "notes": "Authorised by the Consejo Regulador for sweetness adjustment in certain Sherry wine categories. [VERIFICAR]"
+          },
+          "fr": {
+            "term": "Moût concentré rectifié (MCR)",
+            "definition": "Édulcorant naturel obtenu par concentration du moût de raisin, en éliminant les arômes et saveurs variétales pour obtenir un produit neutre riche en sucres. Utilisé dans le Marco de Jerez pour ajuster la douceur des vins comme le Cream, Medium et Pale Cream, apportant du sucre sans modifier le profil aromatique du vin de base.",
+            "relatedTerms": ["mosto", "encabezado"]
+          },
+          "de": {
+            "term": "Rektifiziertes Traubenmostkonzentrat (RTK)",
+            "definition": "Natürliches Süßungsmittel, das durch Konzentration von Traubenmost gewonnen wird, wobei Sortenaromen und -geschmack entfernt werden, um ein neutrales, zuckerreiches Produkt zu erhalten. Im Marco de Jerez verwendet, um die Süße von Weinen wie Cream, Medium und Pale Cream anzupassen, ohne das Aromaprofil des Grundweins zu verändern.",
+            "relatedTerms": ["mosto", "encabezado"]
+          },
+          "pt": {
+            "term": "Mosto concentrado retificado (MCR)",
+            "definition": "Edulcorante natural obtido por concentração do mosto de uva, eliminando aromas e sabores varietais para obter um produto neutro rico em açúcares. Utilizado no Marco de Jerez para ajustar a doçura de vinhos como Cream, Medium e Pale Cream, conferindo doçura sem modificar o perfil aromático do vinho base.",
+            "relatedTerms": ["mosto", "encabezado"]
+          },
+          "it": {
+            "term": "Mosto concentrato rettificato (MCR)",
+            "definition": "Dolcificante naturale ottenuto dalla concentrazione del mosto d'uva, eliminando aromi e sapori varietali per ottenere un prodotto neutro ricco di zuccheri. Utilizzato nel Marco de Jerez per regolare la dolcezza di vini come Cream, Medium e Pale Cream, apportando dolcezza senza modificare il profilo aromatico del vino base.",
+            "relatedTerms": ["mosto", "encabezado"]
+          },
+          "zh": {
+            "term": "精馏浓缩葡萄汁 (MCR)",
+            "definition": "通过浓缩葡萄汁获得的天然甜味剂，去除品种香气和风味，得到富含糖分的中性产品。在赫雷斯产区用于调整Cream、Medium和Pale Cream等葡萄酒的甜度，在不改变基酒香气特征的情况下增加甜味。",
+            "relatedTerms": ["mosto", "encabezado"]
+          },
+          "ja": {
+            "term": "精留濃縮果汁（MCR）",
+            "definition": "ブドウ果汁を濃縮し、品種由来の香りと風味を除去して得られる天然甘味料。糖分が豊富な中性の製品となる。ヘレス地区では、クリーム、ミディアム、ペール・クリームなどのワインの甘さを調整するために使用され、ベースワインの香りのプロファイルを変えずに甘みを加える。",
+            "relatedTerms": ["mosto", "encabezado"]
+          }
+        }
+      },
+      {
+        "id": "clarificacion",
+        "category": "elaboracion",
+        "i18n": {
+          "es": {
+            "term": "Clarificación",
+            "definition": "Proceso de limpieza del vino para eliminar partículas en suspensión (levaduras muertas, proteínas, taninos) y obtener un vino límpido y brillante. En el Marco de Jerez se emplean tradicionalmente clarificantes como la bentonita (arcilla), la albúmina de huevo o la gelatina, que arrastran las impurezas al fondo del depósito.",
+            "relatedTerms": ["trasiego", "mosto"],
+            "notes": "La clarificación puede realizarse antes o después de la crianza, según el tipo de vino."
+          },
+          "en": {
+            "term": "Fining / Clarification",
+            "definition": "Wine cleaning process to remove suspended particles (dead yeasts, proteins, tannins) and obtain a clear, bright wine. In the Jerez region, traditional fining agents such as bentonite (clay), egg albumin, or gelatine are used, which drag impurities to the bottom of the tank.",
+            "relatedTerms": ["trasiego", "mosto"]
+          },
+          "fr": {
+            "term": "Clarification / Collage",
+            "definition": "Processus de nettoyage du vin pour éliminer les particules en suspension (levures mortes, protéines, tanins) et obtenir un vin limpide et brillant. Dans le Marco de Jerez, on utilise traditionnellement des agents de collage comme la bentonite (argile), l'albumine d'œuf ou la gélatine, qui entraînent les impuretés au fond de la cuve.",
+            "relatedTerms": ["trasiego", "mosto"]
+          },
+          "de": {
+            "term": "Klärung / Schönung",
+            "definition": "Weinreinigungsprozess zur Entfernung von Schwebeteilchen (abgestorbene Hefen, Proteine, Tannine), um einen klaren, glänzenden Wein zu erhalten. Im Marco de Jerez werden traditionell Schönungsmittel wie Bentonit (Ton), Eieralbumin oder Gelatine verwendet, die Verunreinigungen auf den Tankboden ziehen.",
+            "relatedTerms": ["trasiego", "mosto"]
+          },
+          "pt": {
+            "term": "Clarificação",
+            "definition": "Processo de limpeza do vinho para eliminar partículas em suspensão (leveduras mortas, proteínas, taninos) e obter um vinho límpido e brilhante. No Marco de Jerez utilizam-se tradicionalmente clarificantes como a bentonite (argila), a albumina de ovo ou a gelatina, que arrastam as impurezas para o fundo do depósito.",
+            "relatedTerms": ["trasiego", "mosto"]
+          },
+          "it": {
+            "term": "Chiarifica / Clarificazione",
+            "definition": "Processo di pulizia del vino per eliminare le particelle in sospensione (lieviti morti, proteine, tannini) e ottenere un vino limpido e brillante. Nel Marco de Jerez si utilizzano tradizionalmente chiarificanti come la bentonite (argilla), l'albumina d'uovo o la gelatina, che trascinano le impurità sul fondo del serbatoio.",
+            "relatedTerms": ["trasiego", "mosto"]
+          },
+          "zh": {
+            "term": "澄清",
+            "definition": "清洁葡萄酒的过程，去除悬浮颗粒（死酵母、蛋白质、单宁），使葡萄酒清澈明亮。在赫雷斯产区，传统上使用膨润土（黏土）、蛋清或明胶等澄清剂，将杂质沉淀到容器底部。",
+            "relatedTerms": ["trasiego", "mosto"]
+          },
+          "ja": {
+            "term": "清澄化",
+            "definition": "ワインから浮遊粒子（死んだ酵母、タンパク質、タンニン）を除去し、透明で輝きのあるワインを得るための清浄化工程。ヘレス地区では伝統的にベントナイト（粘土）、卵白、ゼラチンなどの清澄剤が使用され、不純物をタンクの底に沈殿させる。",
+            "relatedTerms": ["trasiego", "mosto"]
+          }
+        }
+      },
+      {
+        "id": "trasiego",
+        "category": "elaboracion",
+        "i18n": {
+          "es": {
+            "term": "Trasiego",
+            "definition": "Operación de separar el vino limpio de los sedimentos (lías) depositados en el fondo del recipiente, trasvasándolo a otro depósito o barrica. En el Marco de Jerez, el trasiego es fundamental tanto en la elaboración inicial como en el sistema de criaderas y soleras, donde forma parte del proceso de rocío.",
+            "etymology": "Del latín 'transicare' (pasar de un lado a otro).",
+            "relatedTerms": ["clarificacion", "rocio", "solera"]
+          },
+          "en": {
+            "term": "Racking",
+            "definition": "Operation of separating clear wine from sediments (lees) deposited at the bottom of the container, transferring it to another tank or cask. In the Jerez region, racking is fundamental both in initial winemaking and in the criaderas and solera system, where it forms part of the rocío process.",
+            "relatedTerms": ["clarificacion", "rocio", "solera"]
+          },
+          "fr": {
+            "term": "Soutirage",
+            "definition": "Opération de séparation du vin clair des sédiments (lies) déposés au fond du récipient, en le transvasant dans une autre cuve ou barrique. Dans le Marco de Jerez, le soutirage est fondamental tant dans l'élaboration initiale que dans le système de criaderas et solera, où il fait partie du processus de rocío.",
+            "relatedTerms": ["clarificacion", "rocio", "solera"]
+          },
+          "de": {
+            "term": "Abstich / Umfüllen",
+            "definition": "Vorgang der Trennung des klaren Weins von den am Boden des Behälters abgelagerten Sedimenten (Hefe), durch Umfüllen in einen anderen Tank oder ein anderes Fass. Im Marco de Jerez ist der Abstich sowohl bei der anfänglichen Weinbereitung als auch im Criaderas-und-Solera-System grundlegend, wo er Teil des Rocío-Prozesses ist.",
+            "relatedTerms": ["clarificacion", "rocio", "solera"]
+          },
+          "pt": {
+            "term": "Trasfega",
+            "definition": "Operação de separar o vinho limpo dos sedimentos (borras) depositados no fundo do recipiente, trasvasando-o para outro depósito ou barrica. No Marco de Jerez, a trasfega é fundamental tanto na elaboração inicial como no sistema de criaderas e solera, onde faz parte do processo de rocío.",
+            "relatedTerms": ["clarificacion", "rocio", "solera"]
+          },
+          "it": {
+            "term": "Travaso",
+            "definition": "Operazione di separazione del vino limpido dai sedimenti (fecce) depositati sul fondo del recipiente, trasferendolo in un altro serbatoio o botte. Nel Marco de Jerez, il travaso è fondamentale sia nella vinificazione iniziale che nel sistema di criaderas e solera, dove fa parte del processo di rocío.",
+            "relatedTerms": ["clarificacion", "rocio", "solera"]
+          },
+          "zh": {
+            "term": "倒桶 / 换桶",
+            "definition": "将清澈的葡萄酒与沉淀在容器底部的沉淀物（酒泥）分离，转移到另一个容器或橡木桶中的操作。在赫雷斯产区，倒桶在初始酿造和索雷拉陈酿系统中都是基本操作，是罗西奥过程的一部分。",
+            "relatedTerms": ["clarificacion", "rocio", "solera"]
+          },
+          "ja": {
+            "term": "澱引き（ラッキング）",
+            "definition": "容器の底に沈殿した澱（リー）から清澄なワインを分離し、別のタンクや樽に移す作業。ヘレス地区では、澱引きは初期のワイン醸造とクリアデラス・イ・ソレラシステムの両方で基本的な工程であり、ロシオ工程の一部を構成する。",
+            "relatedTerms": ["clarificacion", "rocio", "solera"]
+          }
+        }
+      }
+    ]
+  }
+}

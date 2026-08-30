@@ -1,0 +1,160 @@
+{
+  "glossary": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-08-29",
+    "category": "uvas",
+    "terms": [
+      {
+        "id": "palomino",
+        "category": "uvas",
+        "i18n": {
+          "es": {
+            "term": "Palomino",
+            "definition": "Variedad de uva blanca autóctona que constituye la base de todos los vinos secos del Marco de Jerez (Fino, Manzanilla, Amontillado, Oloroso, Palo Cortado). Representa aproximadamente el 95% del viñedo de la DO. [VERIFICAR] Produce mostos de acidez moderada y bajo contenido en azúcares reductores, ideales para la crianza biológica y oxidativa. También conocida como Palomino Fino o Listán.",
+            "etymology": "Según la tradición, debe su nombre a Fernán Yáñez Palomino, caballero de Alfonso X que trajo la variedad a la región. [VERIFICAR]",
+            "relatedTerms": ["albariza", "velo-de-flor", "crianza-biologica"],
+            "notes": "Prospera especialmente en suelos de albariza, donde las raíces penetran profundamente para acceder a la humedad retenida."
+          },
+          "en": {
+            "term": "Palomino",
+            "definition": "Indigenous white grape variety that forms the base of all dry Sherry wines (Fino, Manzanilla, Amontillado, Oloroso, Palo Cortado). Represents approximately 95% of the DO vineyard area. [VERIFICAR] Produces musts with moderate acidity and low residual sugar content, ideal for both biological and oxidative ageing. Also known as Palomino Fino or Listán.",
+            "relatedTerms": ["albariza", "velo-de-flor", "crianza-biologica"],
+            "notes": "Thrives particularly in albariza soils, where roots penetrate deeply to access retained moisture."
+          },
+          "fr": {
+            "term": "Palomino",
+            "definition": "Cépage blanc autochtone qui constitue la base de tous les vins de Xérès secs (Fino, Manzanilla, Amontillado, Oloroso, Palo Cortado). Représente environ 95% du vignoble de la DO. [VERIFICAR] Produit des moûts d'acidité modérée et à faible teneur en sucres résiduels, idéaux pour l'élevage biologique et oxydatif. Également connu sous le nom de Palomino Fino ou Listán.",
+            "relatedTerms": ["albariza", "velo-de-flor", "crianza-biologica"]
+          },
+          "de": {
+            "term": "Palomino",
+            "definition": "Einheimische weiße Rebsorte, die die Grundlage aller trockenen Sherry-Weine bildet (Fino, Manzanilla, Amontillado, Oloroso, Palo Cortado). Macht etwa 95% der DO-Rebfläche aus. [VERIFICAR] Erzeugt Moste mit moderater Säure und niedrigem Restzuckergehalt, ideal für biologische und oxidative Reifung. Auch bekannt als Palomino Fino oder Listán.",
+            "relatedTerms": ["albariza", "velo-de-flor", "crianza-biologica"]
+          },
+          "pt": {
+            "term": "Palomino",
+            "definition": "Variedade de uva branca autóctone que constitui a base de todos os vinhos de Jerez secos (Fino, Manzanilla, Amontillado, Oloroso, Palo Cortado). Representa aproximadamente 95% da área de vinha da DO. [VERIFICAR] Produz mostos de acidez moderada e baixo teor de açúcares residuais, ideais para a criação biológica e oxidativa. Também conhecida como Palomino Fino ou Listán.",
+            "relatedTerms": ["albariza", "velo-de-flor", "crianza-biologica"]
+          },
+          "it": {
+            "term": "Palomino",
+            "definition": "Varietà di uva bianca autoctona che costituisce la base di tutti i vini Sherry secchi (Fino, Manzanilla, Amontillado, Oloroso, Palo Cortado). Rappresenta circa il 95% della superficie vitata della DO. [VERIFICAR] Produce mosti di acidità moderata e basso contenuto di zuccheri residui, ideali per l'invecchiamento biologico e ossidativo. Conosciuta anche come Palomino Fino o Listán.",
+            "relatedTerms": ["albariza", "velo-de-flor", "crianza-biologica"]
+          },
+          "zh": {
+            "term": "帕洛米诺",
+            "definition": "原产白葡萄品种，是所有干型雪利酒（菲诺、曼萨尼亚、阿蒙蒂亚多、奥罗索、帕洛科塔多）的基础。约占原产地命名葡萄园面积的95%。[VERIFICAR] 产出酸度适中、残糖含量低的葡萄汁，非常适合生物陈酿和氧化陈酿。也称为帕洛米诺菲诺或利斯坦。",
+            "relatedTerms": ["albariza", "velo-de-flor", "crianza-biologica"]
+          },
+          "ja": {
+            "term": "パロミノ",
+            "definition": "すべての辛口シェリー（フィノ、マンサニーリャ、アモンティリャード、オロロソ、パロ・コルタド）の基礎となる土着の白ブドウ品種。DO葡萄園面積の約95%を占める。[VERIFICAR] 適度な酸度と低い残糖を持つ果汁を生産し、生物学的熟成と酸化的熟成の両方に理想的。パロミノ・フィノまたはリスタンとも呼ばれる。",
+            "relatedTerms": ["albariza", "velo-de-flor", "crianza-biologica"]
+          }
+        }
+      },
+      {
+        "id": "pedro-ximenez",
+        "category": "uvas",
+        "i18n": {
+          "es": {
+            "term": "Pedro Ximénez",
+            "definition": "Variedad de uva blanca utilizada para elaborar los vinos dulces naturales más concentrados del Marco de Jerez. Las uvas se someten a 'asoleo' (secado al sol sobre esteras de esparto) para pasificarlas y concentrar sus azúcares antes de la vinificación. El vino resultante es denso, de color ébano, con aromas de pasas, higos, dátiles, café y regaliz. También se usa para elaborar el Brandy de Jerez y para endulzar otros vinos mediante cabeceo.",
+            "etymology": "Según la leyenda, la variedad fue traída de Alemania (del Rin) por un soldado llamado Peter Siemens, cuyo nombre se españolizó. [VERIFICAR]",
+            "relatedTerms": ["asoleo", "moscatel", "cream"],
+            "notes": "Abreviado frecuentemente como PX en etiquetas y cartas de vinos."
+          },
+          "en": {
+            "term": "Pedro Ximénez",
+            "definition": "White grape variety used to produce the most concentrated naturally sweet wines of the Sherry region. The grapes undergo 'asoleo' (sun-drying on esparto grass mats) to raisinate them and concentrate their sugars before vinification. The resulting wine is dense, ebony-coloured, with aromas of raisins, figs, dates, coffee, and liquorice. Also used to produce Brandy de Jerez and to sweeten other wines through blending.",
+            "relatedTerms": ["asoleo", "moscatel", "cream"],
+            "notes": "Frequently abbreviated as PX on labels and wine lists."
+          },
+          "fr": {
+            "term": "Pedro Ximénez",
+            "definition": "Cépage blanc utilisé pour élaborer les vins doux naturels les plus concentrés de la région de Xérès. Les raisins subissent l'« asoleo » (séchage au soleil sur des nattes de sparte) pour les passeriller et concentrer leurs sucres avant la vinification. Le vin obtenu est dense, de couleur ébène, avec des arômes de raisins secs, figues, dattes, café et réglisse. Également utilisé pour élaborer le Brandy de Jerez et pour adoucir d'autres vins par assemblage.",
+            "relatedTerms": ["asoleo", "moscatel", "cream"],
+            "notes": "Fréquemment abrégé en PX sur les étiquettes et les cartes des vins."
+          },
+          "de": {
+            "term": "Pedro Ximénez",
+            "definition": "Weiße Rebsorte zur Herstellung der konzentriertesten natürlichen Süßweine der Sherry-Region. Die Trauben werden dem 'Asoleo' unterzogen (Sonnentrocknung auf Esparto-Grasmatten), um sie zu rosinen und ihre Zucker vor der Vinifikation zu konzentrieren. Der resultierende Wein ist dicht, ebenholzfarben, mit Aromen von Rosinen, Feigen, Datteln, Kaffee und Lakritze. Wird auch zur Herstellung von Brandy de Jerez und zum Süßen anderer Weine durch Verschnitt verwendet.",
+            "relatedTerms": ["asoleo", "moscatel", "cream"],
+            "notes": "Häufig als PX auf Etiketten und Weinkarten abgekürzt."
+          },
+          "pt": {
+            "term": "Pedro Ximénez",
+            "definition": "Variedade de uva branca utilizada para elaborar os vinhos doces naturais mais concentrados da região de Jerez. As uvas são submetidas ao 'asoleo' (secagem ao sol em esteiras de esparto) para passificá-las e concentrar os seus açúcares antes da vinificação. O vinho resultante é denso, de cor ébano, com aromas de passas, figos, tâmaras, café e alcaçuz. Também é usado para elaborar o Brandy de Jerez e para adoçar outros vinhos através de loteamento.",
+            "relatedTerms": ["asoleo", "moscatel", "cream"],
+            "notes": "Frequentemente abreviado como PX em rótulos e cartas de vinhos."
+          },
+          "it": {
+            "term": "Pedro Ximénez",
+            "definition": "Varietà di uva bianca utilizzata per produrre i vini dolci naturali più concentrati della regione di Sherry. Le uve vengono sottoposte all'« asoleo » (essiccazione al sole su stuoie di sparto) per appassirle e concentrare i loro zuccheri prima della vinificazione. Il vino risultante è denso, color ebano, con aromi di uvetta, fichi, datteri, caffè e liquirizia. Utilizzato anche per produrre il Brandy de Jerez e per addolcire altri vini mediante assemblaggio.",
+            "relatedTerms": ["asoleo", "moscatel", "cream"],
+            "notes": "Frequentemente abbreviato come PX su etichette e carte dei vini."
+          },
+          "zh": {
+            "term": "佩德罗·希梅内斯",
+            "definition": "用于酿造雪利产区最浓缩天然甜酒的白葡萄品种。葡萄经过"阿索莱奥"工艺（在西班牙草席上晒干）使其变成葡萄干并在酿造前浓缩糖分。酿成的酒浓稠，呈乌木色，带有葡萄干、无花果、枣、咖啡和甘草的香气。也用于酿造赫雷斯白兰地，以及通过调配为其他葡萄酒增甜。",
+            "relatedTerms": ["asoleo", "moscatel", "cream"],
+            "notes": "在酒标和酒单上常缩写为PX。"
+          },
+          "ja": {
+            "term": "ペドロ・ヒメネス",
+            "definition": "シェリー地方で最も濃縮された天然甘口ワインを造るために使用される白ブドウ品種。ブドウは「アソレオ」（エスパルト草のマットの上で天日干し）を経て干しブドウ化し、醸造前に糖分を濃縮する。出来上がったワインは濃厚で黒檀色、レーズン、イチジク、デーツ、コーヒー、リコリスのアロマを持つ。ブランデー・デ・ヘレスの製造や、ブレンドによる他のワインの甘味付けにも使用される。",
+            "relatedTerms": ["asoleo", "moscatel", "cream"],
+            "notes": "ラベルやワインリストではPXと略されることが多い。"
+          }
+        }
+      },
+      {
+        "id": "moscatel",
+        "category": "uvas",
+        "i18n": {
+          "es": {
+            "term": "Moscatel",
+            "definition": "Variedad de uva blanca aromática (Moscatel de Alejandría) cultivada principalmente en la zona de Chipiona, dentro del Marco de Jerez. Como el Pedro Ximénez, se somete a asoleo para concentrar azúcares. Produce vinos dulces naturales de color ámbar a caoba, con intenso perfil aromático: notas florales (azahar, jazmín), cítricos confitados, miel y especias dulces. Menos denso que el PX, con mayor frescura aromática.",
+            "relatedTerms": ["pedro-ximenez", "asoleo", "cream"],
+            "notes": "La variedad Moscatel de Alejandría es también conocida como Muscat of Alexandria internacionalmente."
+          },
+          "en": {
+            "term": "Moscatel",
+            "definition": "Aromatic white grape variety (Muscat of Alexandria) grown primarily in the Chipiona area within the Sherry region. Like Pedro Ximénez, it undergoes sun-drying to concentrate sugars. Produces naturally sweet wines ranging from amber to mahogany in colour, with an intense aromatic profile: floral notes (orange blossom, jasmine), candied citrus, honey, and sweet spices. Less dense than PX, with greater aromatic freshness.",
+            "relatedTerms": ["pedro-ximenez", "asoleo", "cream"]
+          },
+          "fr": {
+            "term": "Moscatel",
+            "definition": "Cépage blanc aromatique (Muscat d'Alexandrie) cultivé principalement dans la zone de Chipiona, au sein de la région de Xérès. Comme le Pedro Ximénez, il subit un séchage au soleil pour concentrer les sucres. Produit des vins doux naturels de couleur ambre à acajou, avec un profil aromatique intense : notes florales (fleur d'oranger, jasmin), agrumes confits, miel et épices douces. Moins dense que le PX, avec une plus grande fraîcheur aromatique.",
+            "relatedTerms": ["pedro-ximenez", "asoleo", "cream"]
+          },
+          "de": {
+            "term": "Moscatel",
+            "definition": "Aromatische weiße Rebsorte (Muskateller von Alexandria), die hauptsächlich im Gebiet von Chipiona innerhalb der Sherry-Region angebaut wird. Wie Pedro Ximénez wird sie sonnengetrocknet, um die Zucker zu konzentrieren. Erzeugt natürliche Süßweine von Bernstein- bis Mahagonifarbe mit intensivem Aromaprofil: florale Noten (Orangenblüte, Jasmin), kandierte Zitrusfrüchte, Honig und süße Gewürze. Weniger dicht als PX, mit größerer aromatischer Frische.",
+            "relatedTerms": ["pedro-ximenez", "asoleo", "cream"]
+          },
+          "pt": {
+            "term": "Moscatel",
+            "definition": "Variedade de uva branca aromática (Moscatel de Alexandria) cultivada principalmente na zona de Chipiona, dentro da região de Jerez. Como o Pedro Ximénez, é submetida a secagem ao sol para concentrar os açúcares. Produz vinhos doces naturais de cor âmbar a mogno, com perfil aromático intenso: notas florais (flor de laranjeira, jasmim), citrinos cristalizados, mel e especiarias doces. Menos denso que o PX, com maior frescura aromática.",
+            "relatedTerms": ["pedro-ximenez", "asoleo", "cream"]
+          },
+          "it": {
+            "term": "Moscatel",
+            "definition": "Varietà di uva bianca aromatica (Moscato di Alessandria) coltivata principalmente nella zona di Chipiona, all'interno della regione di Sherry. Come il Pedro Ximénez, viene sottoposta ad appassimento al sole per concentrare gli zuccheri. Produce vini dolci naturali di colore ambra-mogano, con un intenso profilo aromatico: note floreali (fiori d'arancio, gelsomino), agrumi canditi, miele e spezie dolci. Meno denso del PX, con maggiore freschezza aromatica.",
+            "relatedTerms": ["pedro-ximenez", "asoleo", "cream"]
+          },
+          "zh": {
+            "term": "莫斯卡特",
+            "definition": "芳香型白葡萄品种（亚历山大麝香葡萄），主要种植在雪利产区内的奇皮奥纳地区。与佩德罗·希梅内斯一样，经过日晒干燥以浓缩糖分。酿造出琥珀色至红木色的天然甜酒，具有浓郁的芳香特征：花香（橙花、茉莉）、蜜饯柑橘、蜂蜜和甜香料。比PX密度低，芳香更清新。",
+            "relatedTerms": ["pedro-ximenez", "asoleo", "cream"]
+          },
+          "ja": {
+            "term": "モスカテル",
+            "definition": "シェリー地方内のチピオナ地区で主に栽培されるアロマティックな白ブドウ品種（マスカット・オブ・アレキサンドリア）。ペドロ・ヒメネスと同様に、糖分を濃縮するために天日干しされる。琥珀色からマホガニー色の天然甘口ワインを生産し、強烈なアロマプロファイルを持つ：フローラルノート（オレンジブロッサム、ジャスミン）、砂糖漬けの柑橘類、蜂蜜、甘いスパイス。PXより密度が低く、アロマの爽やかさが際立つ。",
+            "relatedTerms": ["pedro-ximenez", "asoleo", "cream"]
+          }
+        }
+      }
+    ]
+  }
+}
