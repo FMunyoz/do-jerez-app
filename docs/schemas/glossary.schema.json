@@ -49,11 +49,9 @@
             "procesos",
             "herramientas",
             "clasificacion",
-            "geografia",
-            "clima",
-            "suelos"
+            "geografia"
           ],
-          "description": "Category of the term"
+          "description": "Category of the term (clima y suelos fusionados en geografia)"
         },
         "i18n": {
           "type": "object",

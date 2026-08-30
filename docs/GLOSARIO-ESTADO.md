@@ -2,7 +2,8 @@
 
 **Fecha de última actualización:** 30 de agosto de 2026  
 **Responsable:** @conocimiento-do-jerez + @qa-testing  
-**Estado:** ⚠️ **FASE 1 COMPLETADA - 4 CATEGORÍAS PENDIENTES**
+**Decisión de alcance:** ✅ **OPCIÓN C - INCREMENTAL**  
+**Estado:** ✅ **FASE 1 COMPLETADA - FASE 2 PENDIENTE (NO BLOQUEANTE)**
 
 ---
 
@@ -10,11 +11,12 @@
 
 | Métrica | Valor | Estado |
 |---------|-------|--------|
-| **Términos implementados** | 24 | ✅ |
-| **Idiomas por término** | 8 (100%) | ✅ |
-| **Categorías implementadas** | 5/9 (55.6%) | ⚠️ |
-| **Categorías pendientes** | 4/9 (44.4%) | ⚠️ |
+| **Términos Fase 1** | 24 | ✅ COMPLETADO |
+| **Idiomas por término** | 8 (100%) | ✅ VERIFICADO |
+| **Categorías Fase 1** | 5/7 (71.4%) | ✅ COMPLETADO |
+| **Términos Fase 2** | ~7-9 (estimado) | 📋 PENDIENTE |
 | **Calidad de traducciones** | Verificada | ✅ |
+| **Bloqueante para desarrollo** | NO | ✅ |
 
 ---
 
@@ -41,25 +43,40 @@
 
 ---
 
-## ⚠️ Fase 2: PENDIENTE (4 categorías)
+## 📋 Fase 2: PENDIENTE (NO BLOQUEANTE)
 
-### Categorías Pendientes de Implementar
+### Decisión de Alcance (30/08/2026)
 
-Las siguientes categorías están **definidas en el schema** (`docs/schemas/glossary.schema.json`) pero **NO tienen términos implementados**:
+**Decisión de Federico:** Opción C - Alcance Incremental
 
-1. ❌ **procesos** - Procesos específicos de elaboración
-   - Ejemplos sugeridos: fermentación, clarificación, trasiego, etc.
+**Análisis de solapamiento realizado:**
+- ❌ **"clima"** y **"suelos"** → Ya cubiertos en **"geografia"**
+  - levante, poniente → Ya en geografia
+  - albariza → Ya en geografia
+  - **Acción:** Categorías fusionadas en el schema (clima y suelos eliminados)
 
-2. ❌ **clasificacion** - Clasificación de vinos (tipos, estilos)
-   - Ejemplos sugeridos: vino generoso, vino dulce natural, VORS, VOS, etc.
+**Schema actualizado:** 7 categorías totales (en lugar de 9)
 
-3. ❌ **clima** - Términos climáticos específicos del Marco de Jerez
-   - Ejemplos sugeridos: levante (ya en geografía), poniente (ya en geografía), humedad relativa, etc.
+### Términos Genuinamente Nuevos para Fase 2
 
-4. ❌ **suelos** - Tipos de suelos (además de albariza)
-   - Ejemplos sugeridos: barro, arena, albariza (ya en geografía), etc.
+**Categoría: geografia** (2 términos adicionales)
+1. ❌ **barro** - Tipo de suelo del Marco de Jerez
+2. ❌ **arena** - Tipo de suelo del Marco de Jerez
 
-**Nota:** Algunas de estas categorías pueden tener solapamiento con las ya implementadas (ej: "levante" y "poniente" están en geografía, pero podrían estar también en clima).
+**Categoría: procesos** (3-4 términos)
+3. ❌ **fermentacion** - Proceso de transformación del mosto
+4. ❌ **trasiego** - Proceso de traslado de vino entre botas
+5. ❌ (otros procesos según @conocimiento-do-jerez)
+
+**Categoría: clasificacion** (3 términos)
+6. ❌ **vino-generoso** - Clasificación de vinos secos de crianza biológica/oxidativa
+7. ❌ **vino-dulce-natural** - Clasificación de vinos dulces sin fortificar
+8. ❌ **vino-de-licor** - Clasificación de vinos dulces fortificados
+
+**Estimación Fase 2:** ~7-9 términos × 8 idiomas = **~56-72 definiciones**
+
+**Prioridad:** Media (no bloqueante para desarrollo)  
+**Timing:** Antes del release público
 
 ---
 
@@ -83,49 +100,42 @@ Las siguientes categorías están **definidas en el schema** (`docs/schemas/glos
 
 ---
 
-## 📋 Decisión de Alcance Requerida
+## ✅ Decisión de Alcance Tomada (30/08/2026)
 
-**Pregunta para Federico:**
+**Decisión:** ✅ **Opción C - Alcance Incremental**
 
-¿Cuál es el alcance final del glosario?
+**Justificación:**
+- Fase 1 (24 términos) es suficiente para desarrollo e integración
+- Fase 2 reducida a términos genuinamente nuevos (~7-9 términos)
+- No bloqueante: permite avanzar con app y asistente IA
+- Se completa antes del release público
 
-**Opción A: Alcance Mínimo (actual)**
-- Mantener solo las 5 categorías implementadas (24 términos)
-- Marcar las 4 categorías pendientes como "fuera de alcance"
-- Actualizar el schema para eliminar las categorías no implementadas
-
-**Opción B: Alcance Completo**
-- Implementar las 4 categorías pendientes
-- Definir cuántos términos por categoría
-- Delegar a @conocimiento-do-jerez + @localizacion-i18n
-- Estimar: ~15-20 términos adicionales × 8 idiomas = ~120-160 definiciones
-
-**Opción C: Alcance Incremental**
-- Mantener el alcance actual como "Fase 1"
-- Planificar "Fase 2" para más adelante (antes del release)
-- Mantener el schema con las 9 categorías para futuro
+**Acciones realizadas:**
+- ✅ Schema actualizado: categorías "clima" y "suelos" fusionadas en "geografia"
+- ✅ Fase 2 recalculada: de ~15-20 términos a ~7-9 términos
+- ✅ Documentación actualizada con alcance claro
 
 ---
 
-## 🚀 Próximos Pasos (según decisión de alcance)
+## 🚀 Próximos Pasos
 
-### Si Opción A (Alcance Mínimo):
-1. Actualizar `glossary.schema.json` para eliminar categorías no implementadas
-2. Marcar el glosario como "COMPLETADO" en la documentación
-3. Proceder con la integración en la app y el asistente IA
+### Inmediato (Ahora)
+1. ✅ **Probar la app móvil en el teléfono de Federico** (PRIORIDAD MÁXIMA)
+   - Seguir instrucciones en `MOBILE_APP_SETUP.md`
+   - Usar checklist en `TESTING_CHECKLIST.md`
+   - Dar feedback sobre UX, colores, legibilidad
 
-### Si Opción B (Alcance Completo):
-1. @conocimiento-do-jerez: Definir términos para las 4 categorías pendientes
-2. @localizacion-i18n: Traducir nuevos términos a 8 idiomas
-3. @verificacion-fuentes: Verificar datos factuales
-4. @qa-testing: Verificar completitud de traducciones
-5. Marcar como "COMPLETADO" cuando las 9 categorías estén implementadas
+### Corto Plazo (Próximas 2 Semanas)
+2. Integrar glosario Fase 1 en la app móvil
+3. Integrar glosario Fase 1 en el asistente IA (RAG)
+4. Trabajar en imágenes reales de productos
 
-### Si Opción C (Alcance Incremental):
-1. Marcar Fase 1 como "COMPLETADA" (24 términos, 5 categorías)
-2. Documentar Fase 2 como "PLANIFICADA" (4 categorías pendientes)
-3. Proceder con la integración usando el contenido actual
-4. Planificar Fase 2 antes del release público
+### Medio Plazo (Antes del Release)
+5. **Fase 2 del glosario** (~7-9 términos nuevos)
+   - @conocimiento-do-jerez: Definir términos
+   - @localizacion-i18n: Traducir a 8 idiomas
+   - @verificacion-fuentes: Verificar datos
+   - @qa-testing: Verificar completitud
 
 ---
 
@@ -143,10 +153,14 @@ Las siguientes categorías están **definidas en el schema** (`docs/schemas/glos
 
 - [x] Los 24 términos tienen 8 idiomas completos (verificado por @qa-testing)
 - [x] Todos los archivos JSON son válidos (verificado por @qa-testing)
-- [x] El alcance actual (5 categorías) NO es el alcance final definido en el schema (9 categorías)
-- [ ] **PENDIENTE:** Decisión de Federico sobre el alcance final
+- [x] Schema actualizado: 7 categorías (clima y suelos fusionados en geografia)
+- [x] Decisión de alcance tomada: Opción C - Incremental
+- [x] Fase 1 COMPLETADA (24 términos, 5 categorías)
+- [x] Fase 2 PLANIFICADA (~7-9 términos, 2 categorías nuevas)
+- [x] NO bloqueante para desarrollo
 
 ---
 
 **Última actualización:** 30 de agosto de 2026  
-**Próxima revisión:** Después de la decisión de alcance
+**Próxima acción:** Probar app móvil en teléfono de Federico  
+**Próxima revisión del glosario:** Antes del release público (Fase 2)
