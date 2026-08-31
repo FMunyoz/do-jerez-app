@@ -11,8 +11,7 @@ export class ClaudeService {
   private client: Anthropic;
   private model: string;
   private maxTokens: number;
-  private temperature: number;
-  private topP: number;
+  private effort: 'low' | 'medium' | 'high' | 'xhigh' | 'max';
   private systemPrompt: string;
 
   constructor() {
@@ -26,11 +25,12 @@ export class ClaudeService {
       apiKey: apiKey,
     });
 
-    // Configuration as per system-prompt-v1.md section 2.2
-    this.model = process.env.CLAUDE_MODEL || 'claude-sonnet-4-20250514';
+    // Configuration for Claude 5 models (temperature and top_p are deprecated)
+    this.model = process.env.CLAUDE_MODEL || 'claude-sonnet-5';
     this.maxTokens = parseInt(process.env.CLAUDE_MAX_TOKENS || '1024');
-    this.temperature = parseFloat(process.env.CLAUDE_TEMPERATURE || '0.3');
-    this.topP = parseFloat(process.env.CLAUDE_TOP_P || '0.9');
+    // Effort replaces temperature: low/medium/high/xhigh/max
+    // 'medium' is roughly equivalent to the old temperature=0.3
+    this.effort = (process.env.CLAUDE_EFFORT as any) || 'medium';
 
     // Load system prompt
     this.systemPrompt = this.loadSystemPrompt();
@@ -176,12 +176,13 @@ Responde en ${this.getLanguageName(language)}.`;
         }
       ];
 
-      // Call Claude API
+      // Call Claude API (Claude 5 models use output_config.effort instead of temperature)
       const response = await this.client.messages.create({
         model: this.model,
         max_tokens: this.maxTokens,
-        temperature: this.temperature,
-        top_p: this.topP,
+        output_config: {
+          effort: this.effort
+        },
         system: fullSystemPrompt,
         messages: messages
       });
